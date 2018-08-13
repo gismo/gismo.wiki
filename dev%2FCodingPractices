@@ -1,0 +1,560 @@
+[[PageOutline]]
+
+= Coding practices =
+
+== General guidelines ==
+
+* We use the C++ standard library and the [http://eigen.tuxfamily.org/ Eigen] library for matrices and linear algebra.
+
+* Try to fit your work in the general framework of Gismo, and derive your classes from the existing Core classes.
+
+* Provide all required virtual member functions needed for your derived class.
+
+* Add Doxygen comments to all of your functions and classes. PLEASE READ DoxygenGuide for the most basic Doxygen syntax.
+
+* Put your name on the header of your files.
+
+* Do not change the files of others, but ask them to do the change you want.
+
+* Returning big matrices: there are two conventions for this, see the section below.
+
+* Don't use `using namespace` in headers. Since Gismo is almost all headers, this means that we should only use it in examples and tests. If you need to use e.g. `std::vector`, it is better to always use the prefix `std::`, or at least add `using std::vector` in your class scope.
+
+
+== Memory handling in Gismo ==
+
+The following are some guidelines on how to handle memory in Gismo in order to avoid memory leaks.
+
+=== Avoid pointers ===
+
+Try to avoid passing or returning naked pointers whenever possible. Instead, pass objects by reference when you can. Similarly, accessor methods should return by reference. There are only two use cases for passing or returning raw pointers in Gismo: (1) passing a newly allocated object to a class so that it can take ownership of it (but, see also the `give()` mechanism); (2) returning a newly allocated object from a function (`auto_ptr`s are in some sense better and already in use in some places). Other uses do still exist, but they will be phased out over time. This is to ensure memory safety wherever possible.
+
+[http://blog.emptycrate.com/node/354 Some further reading on avoiding pointers.]
+
+=== Avoid `new`/`delete` ===
+
+Try to use explicit dynamic allocation only when absolutely necessary.
+For instance, if you need to use a local matrix object, do not write
+{{{
+void foo()
+{
+  gsMatrix<double> *m = new gsMatrix<double>(3, 3);
+  ...
+  delete m;
+}
+}}}
+This is both verbose and prone to memory leaks.
+Instead, simply write
+{{{
+void foo()
+{
+  gsMatrix<double> m(3, 3);
+  ...
+}
+}}}
+Here there is no chance that the memory will not be freed. Also, you can access `m` directly without having to use `*m` or `m->...`.
+
+This will even work if you have to pass the matrix to, e.g., a new geometry; see the section on `give()`.
+
+
+=== Returning big matrices ===
+
+Gismo has two conventions for returning big matrices from functions. One is the `_into` convention: many library functions have a version
+suffixed with `_into` which takes a reference to a `gsMatrix` as its last parameter. The output matrix is then directly filled into this
+last argument.
+
+Example:
+{{{
+  geo.eval_into(u, result);  // evaluate geometry at all columns of u and store the result in the given matrix
+}}}
+
+The second is the `uPtr` convention. All matrix types contain a `::uPtr` typedef which is a smart pointer; currently, it is defined as a `std::auto_ptr`.
+Functions which return newly allocated matrices should return them as their corresponding `uPtr` type.
+You can access the return value like a normal pointer by using `->` or dereferencing it, and it will be freed automatically
+when you are done with it, or you can store it in a new `uPtr` variable to keep it around a bit longer.
+Finally, there is also a convenience feature: if you want to permanently store the returned matrix, you can
+simply assign the `uPtr` directly to a matrix object, and its contents will be moved into this matrix object (without copying).
+
+Examples:
+{{{
+  std::cout << geo.eval(u)->col(0);  // evaluate geometry at u and print value at first point
+  gsMatrix<double> v = geo.eval(u);  // evaluate geometry at u and store the result in v
+}}}
+
+Many standard Gismo functions support both conventions, as you can see from the above examples (`eval()` and `eval_into()`),
+so you can use whichever is more convenient for you.
+Note that if you are calling one of these functions in a loop and the result always has the same size, then the `_into` convention
+is much more efficient since the result matrix is only allocated once. Otherwise, performance is roughly the same.
+
+If you are writing new library code, please try to adhere to one or both of these conventions whenever possible.
+
+
+=== Passing big matrices ===
+
+Often, you will want to pass a matrix to a function which will either only read it or read and modify it. In these cases,
+standard references work just fine: use `const gsMatrix<T>&` or  `gsMatrix<T>&`.
+One thing to be aware of is that the object that you pass to such functions should really be a `gsMatrix<T>` object
+and not, say, a `gsVector` or an Eigen expression like `m.row(i)`, `m.col(j)`, `m.block(...)`:
+in these cases, Eigen will silently make a copy if the functions accepts a `const gsMatrix<T>&`.
+
+In some other situations, you first create a matrix and then want to use it to initialize a new object.
+A standard example is creating a `gsGeometry` object from a `gsBasis` and a coefficient matrix.
+{{{
+  gsMatrix<T> C;
+  // ... set up the matrix C here ...
+  gsGeometry<T> * geo = basis.makeGeometry( C );
+}}}
+The above will work perfectly fine. However, be aware that the new geometry object has to make a copy
+of the coefficient matrix `C` since it cannot know what you will do with `C`.
+If you want to avoid this copy, there is a special syntax you can use:
+{{{
+  gsGeometry<T> * geo = basis.makeGeometry( give(C) );
+  // C is empty now!
+}}}
+The use of the `give()` function tells `makeGeometry` that you no longer need the matrix `C`
+and it is therefore safe to put the contents of `C` directly into the new geometry without
+performing any copies. Of course, this means that you cannot keep using `C` after this call,
+and in fact it will be an empty matrix!
+
+This syntax currently works on `makeGeometry` and most geometry constructors. It is easy to
+extend existing classes to allow this syntax, so if you need something like this for a particular
+class, send a mail to the Gismo mailing list!
+
+
+== Debugging messages and assertion system ==
+
+For debugging and messages include the file:
+
+{{{
+#include <gsUtils/gsDebug.h>
+}}}
+
+In that file 3 "streams" are defined, so you can use in your code:
+
+{{{
+gsWarn <<"some warning.\n";
+
+gsInfo <<"some info.\n";
+
+gsDebug <<"some debug message.\n";
+}}}
+
+in order to display messages.
+
+Displaying whatever is streamed to gsWarn and gsInfo is controlled by  the cmake system switches:
+{{{
+GISMO_LOGGING_WARN
+
+GISMO_LOGGING_INFO
+}}}
+
+which are ON by default, so by default the gsWarns and gsInfo are displayed.
+
+When you building in Debug mode, also the messages pushed to gsDebug are displayed; in Release mode they are discarded.
+
+
+The purpose of this system is that you can still fill your code with descriptive messages and then you don't have to remove the comments when they are annoying, just switch the respective option on or off.
+
+For debugging, you can also use assertions (also defined in gsDebug), containing a message of your choice in the case that the condition in the assertion fails:
+For example here is a function from gsGeometry.h which is using an assertion:
+{{{
+    /// Returns the j-th coordinate of the i-th coefficient of the geometry
+    T & coef(const index_t & i, const index_t & j)
+        {
+            GISMO_ASSERT( (i < m_coefs.rows() && j < m_coefs.rows() ),
+                          "Coefficient or coordinate which is out of range requested.");
+            return m_coefs(i,j);
+        }
+}}}
+Everytime that coef(i,j) is called for some invalid indices i and j, the message will be displayed and the program will terminate. This helps a lot in finding bugs in your code.
+
+
+
+
+
+
+
+== Index type and comparison of variables ==
+
+Indices have several types, the most usual are int, unsigned, std::size_t and index_t.
+The last is the index type used in Eigen, and may differ from system to system.
+When comparing variables (i.e., when using comparison operators <, > and so on), the variables on both sides should have the same type, so that there is no ambiguity on the result of the comparison.
+
+A frequent situation is comparing within a for loop, for example:
+{{{
+void printNumbers(int howMany)
+{ 
+    for ( unsigned i=0; i<howMany ; i++)
+        std::cout<< i <<" ";
+}
+}}}
+will produce a warning of comparison between signed and unsigned
+integers, since n is "int" and i "unsigned".
+
+The good way is:
+{{{
+void printNumbers(int howMany)
+{ 
+    for ( int i=0; i<howMany ; i++)
+        std::cout<< i <<" ";
+}
+}}}
+
+Sometimes bugs may occur because of improper comparisons, so using indices consistently, i.e., comparing the same things is a good practice.
+
+Similarly, if matrix is either gsMatrix or gsVector use
+{{{
+for ( index_t i=0; i< matrix.cols() ; i++)
+for ( index_t i=0; i< matrix.rows() ; i++)
+for ( index_t i=0; i< matrix.size() ; i++)
+}}}
+
+and for vect having type std::vector use:
+{{{
+for ( std::size_t i=0; i< vect.size() ; i++)
+}}}
+
+If you really need to convert between types, see [../FreqAsked#Howtoconvertbetweenunsignedintsize_tandindex_t this answer in FAQ]
+for the proper way of doing this.
+
+
+
+== Memory leaks and the `safe()` function ==
+
+**UPDATE:** Gismo is now much better behaved with respect to memory leaks. Also, much fewer naked pointers
+are returned from functions. The `safe()` function is still in the library, however it should now only
+be used in rare circumstances!
+
+Gismo returns many results as newly allocated pointers and as such is quite prone to memory leaks.
+Consider this example from the Gauss assembler:
+{{{
+  // evaluate right-hand side at the geometry points
+  gsMatrix<T> * rhsVals =  rhs.eval(* this->geometry()->eval(ngrid) );
+}}}
+The `eval()` method of `gsGeometry` returns a new `gsMatrix<T>*`, which is then dereferenced and passed
+as input to the evaluation method of the right-hand side function.
+But this new matrix is never deallocated -- it's a memory leak.
+One way to fix it is like this:
+{{{
+  gsMatrix<T> * points = this->geometry()->eval(ngrid);
+  gsMatrix<T> * rhsVals =  rhs.eval(* points );
+  delete points;
+}}}
+The matrix is now properly freed. However, this is clumsy to write and hard to read since it triples the
+number of lines.
+Therefore, a new function `safe()` was introduced which helps with this problem.
+We can simply modify the original code to read
+{{{
+  gsMatrix<T> * rhsVals =  rhs.eval(*safe( this->geometry()->eval(ngrid) ));
+}}}
+The only change is that the fresh pointer was wrapped in a call to `safe`.
+It will now be properly freed after use automatically.
+The `safe` function is implemented in `<gsUtils/gsMemory.hpp>` as a simple templated inline
+function which converts a raw pointer to a `std::auto_ptr`.
+It has no runtime overhead in an optimized release build.
+Feel free to use it in your own code to plug such memory leaks.
+
+
+
+== Finding memory leaks with Valgrind ==
+
+''Note: Valgrind checks are now done on all examples and tests automatically by CDash! Check the CDash link
+on the front page to get the latest memory error statistics.''
+
+''Note: Under Windows, a similar tool is available in [http://www.drmemory.org/ Dr. Memory].''
+
+So we now how to plug memory leaks, but how to find them? An excellent tool for this,
+unfortunately only available on Linux, is [http://valgrind.org Valgrind].
+It's already installed on many Linux machines, otherwise ask your sysadmin.
+To use it, simply start one of your programs using Valgrind, e.g.,
+{{{
+$ valgrind poisson2d_example
+}}}
+The program will run as usual (although much slower, so don't use large examples),
+and in the end Valgrind will display memory statistics. Most importantly, it will
+show you how much of the allocated memory was not freed by the program. These
+are memory leaks. If Valgrind has detected such leaks, you can run it again with
+{{{
+$ valgrind --leak-check=full poisson2d_example
+}}}
+and it will tell you exactly in which function and at which source code line the non-deallocated memory
+was allocated.
+
+Valgrind will also find many other bugs related to memory management, e.g., access to uninitialized
+memory, access to already deallocated memory, double deallocations, etc.
+It's always a good idea to run your code under it, it will help you to find many bugs.
+
+
+== Finding performance bottlenecks with Callgrind ==
+
+When your code runs slower than you want it to, don't start blindly optimizing: first find out
+why it runs slowly. A profiler will tell you exactly which functions and even source lines
+take how much time. A very good profiler on Linux is [http://valgrind.org/docs/manual/cl-manual.html Callgrind],
+also a part of the Valgrind suite. On Windows, you can, for instance, use [http://www.codersnotes.com/sleepy Sleepy];
+it's much less powerful, but will at least tell you the basics.
+
+First of all, only profile release builds; the data from debug builds will be mostly useless since
+they are unoptimized.
+To use Callgrind, start your program like this:
+{{{
+$ valgrind --tool=callgrind poisson2d_example
+}}}
+This will create an output file like `callgrind.out.<pid>`.
+Open the visual tool [http://kcachegrind.sourceforge.net/html/Home.html KCacheGrind] and tell it
+to open this output file.
+You will now see a whole lot of information which can be quite overwhelming at first.
+Just to get you started, on the left-hand side of the screen you have a list of all functions
+in your program, and you can sort them either by 'Self' time, i.e., how much time was spent in the
+function itself, or by 'Inclusive' time, i.e., how much time was spent in this function and all
+its child functions.
+On the right you get many more details on your currently selected function, like who called it
+how many times, how many times it called which other functions, a call graph, and so on.
+
+You can find a longer tutorial [https://lbtwiki.cern.ch/bin/view/Online/Kcachegrind here].
+
+
+== Use statically sized matrices ==
+
+Eigen supports both dynamically and statically sized matrices. Whenever you work with relatively small
+matrices whose size you know at compile time, use static matrices. You can declare them like this:
+{{{
+  gsMatrix<T, 3, 3> mat;
+}}}
+This will create a 3x3 matrix with entries of type `T`.
+Using static matrices has two main performance benefits:
+* The matrix can be allocated on the stack, avoiding expensive heap allocations.
+* Eigen can optimize many algorithms when it knows the matrix size; for instance, computing the
+  inverse or determinant of a statically sized 3x3 or 4x4 matrix is much faster than for a general
+  dynamic matrix. It can also unroll loops in matrix additions, products, and other such operations.
+
+
+== Use `noalias()` to avoid temporaries in matrix products ==
+
+Say you have three matrices, `A`, `B`, and `C`, and you want to compute the product of `B` and `C`
+and store it into `A`. (This tip also applies when you compute a matrix-vector product.)
+The obvious way to do it is to write
+{{{
+  A = B * C;
+}}}
+This will work, but it will first create a temporary matrix, store the product into it, and then
+copy this temporary into `A`. The reason is that Eigen assumes that the matrix `A` could also occur
+on the right-hand side, so it cannot be updated on the fly.
+To avoid this temporary, we need to tell Eigen explicitly that this is not the case:
+{{{
+  A.noalias() = B * C;
+}}}
+This will be faster since it stores the result directly into `A`. It can make a large difference
+if you call this in some tight loop.
+
+Of course, you shouldn't do this if `A` does indeed occur on the right-hand side: the right code is then
+{{{
+  A = A * B;
+}}}
+If this is executed in a loop, you might however want to provide the temporary yourself to save re-allocating
+it in every pass:
+{{{
+  gsMatrix<T> tmp;
+  for (int i = 0; i < 1000; ++i)
+  {
+    tmp.noalias() = A * B;
+    A = tmp;
+  }
+}}}
+If the matrices are statically sized, this is less of a concern.
+
+You can find more information on aliasing in Eigen [http://eigen.tuxfamily.org/dox/TopicLazyEvaluation.html here].
+
+== Reshaping vectors as matrixes ==
+
+It is possible to use the coefficients in a vector as a matrix.
+
+{{{
+int main (int argc, char** args)
+{
+gsVector<T> A(9);
+A<<0,1,2,3,4,5,6,7,8;
+
+gsAsMatrix<T> B( A.data(), 3,3);
+
+gsAsConstMatrix<T> C( A.data(), 3,3);
+
+cout<<"\nB is:\n"<<B<<endl;
+cout<<"\nC is:\n"<<C<<endl;
+return 0;
+}
+}}}
+
+Output is 
+
+{{{
+B is:
+0 3 6
+1 4 7
+2 5 8
+
+C is:
+0 3 6
+1 4 7
+2 5 8
+}}}
+
+== Templates ==
+
+Templates are a way to avoid the need to rewrite similar code many times.
+Basically they are a model with parameters that the compiler can replace with actual information.
+
+For example
+{{{
+template <int num>
+int add (int x) {return x+num;}
+
+template <>
+int add<1> (int x);
+
+template <>
+int add<2> (int x);
+}}}
+
+Is (apart from slight change in function names) equivalent to
+{{{
+
+int add1 (int x) {return 1+x}
+
+int add2 (int x) {return 1+x}
+}}}
+
+In the above example {{{
+int add (int x) {return x+num;}
+}}}
+is the declaration of the template and 
+{{{
+template <>
+int add<1> (int x);
+
+template <>
+int add<2> (int x);
+}}}
+are instantiation of the template, i.e. the pseudo-code is replaced by actual code.
+
+Instantiation can be implicit, that means that the compiler can decide autonomously to instantiate a template.
+For instance in the following code
+{{{
+template <int num>
+int add (int x) {return x+num;}
+
+int func (int x, int y)
+{
+  return add<5>(x)*add<3>(y);
+}
+}}}
+the compiler automatically generates and compiles the functions
+{{{
+int add5 (int x) {return 5+x}
+
+int add3 (int x) {return 3+x}
+}}}
+
+This can slow down the compilation because the compiler can decide to instantiate the same template with the same parameter when compiling different files, and thus compiling the same functions many times.
+This is not important for simple functions as the ones above, but it is better to avoid it for complex code.
+
+To avoid this problem we use the following strategy:
+*write a my_file_name.h file with only a declaration, but without definition
+{{{
+template <int num>
+int add (int x);
+}}}
+this prevents automatic instantiation
+*write the actual templated code in my_file_name.hpp
+{{{
+template <int num>
+int add (int x){return x+num;}
+}}}
+*write a my_file_name_.cpp.in to force compilation of the required instances
+{{{
+TEMPLATE_INST int add<5> (int x);
+TEMPLATE_INST int add<3> (int x);
+}}}
+All files must be in the same folder of the library. To get a real world example look for instance at the triplet gsCore/gsFunction...
+
+== Member variables ==
+
+Variables of your class should typically be private. To prevent them from accidental changes. From the very beginning. While it is a question of less than five minutes to write
+{{{
+private:
+    int m_number;
+public:
+    inline int getNumber()
+    {
+        return m_number;
+    }
+    inline void setNumber( int newValue )
+    {
+        m_number = newValue;
+    }
+}}}
+when you create your new class (and it has a negligible overhead when writing your code), it could take several hours of careful surgical work to convert a public variable to private later.
+
+Keeping your variable private can prevent a lot of hard-to-spot bugs: with the getter and setter functions you know exactly who and when changes the value. This is important already from the beginning, when the code often changes.
+
+Making the variable public just because you are lazy to write these 11 lines (with some TODO comment to remind you that you want to change it later) is a BAD practice. Don't do it.
+
+=== Extra points ===
+
+* Member variables in G+Smo are prefixed with {{{m_}}}.
+* Member functions in G+Smo should have {{{camelNames()}}}.
+* Name the setter and getter functions of your {{{m_variable}}} {{{setVariable()}}} and {{{getVariable()}}} to easily remember their names.
+* Use {{{inline}}} if you're concerned with efficiency.
+
+== SVN file properties ==
+
+Sometimes it happens (it seems particularly likely when you are adding files to SVN from inside the Qtcreator) that the files get a property {{{svn:mime-type}}}. We do not want to have them now.
+
+=== How to check the properties ===
+Whenever you add a file to SVN, check whether it has this property by
+{{{
+$ svn proplist gsYourFile.cpp
+}}}
+If it prints nothing, you are done.
+Else you get a message looking like
+{{{
+Properties on 'gsYourFile.cpp':
+  svn:mime-type
+}}}
+More action is required then.
+
+=== How to delete the properties ===
+Type
+{{{
+$ svn pdel svn:mime-type gsYourFile.cpp
+}}}
+to delete the properties. You should get a message like
+{{{
+property 'svn:mime-type' deleted from 'gsYourFile.cpp'.
+}}}
+Now you can safely commit:
+{{{
+$ svn commit -m "New file (without properties)."
+}}}
+(You need to commit the change to the server.)
+
+=== Tipps & Tricks ===
+
+* You can use shortcuts: {{{svn plist}}} or even {{{svn pl}}} for {{{svn proplist}}}; {{{svn pdel}}} or {{{svn pd}}} for {{{svn propdel}}}. You can get more shortcuts by typing
+{{{
+$ svn help
+}}}
+* You can check several files simultaneously:
+{{{
+$ cd pathToYourFolder
+$ svn pl *
+}}}
+* If you're too lazy to check before deleting:
+{{{
+$ cd pathToYourFolder
+$ svn pd svn:mime-type *
+}}}
+For the files that didn't have the property before you get messages like
+{{{
+Attempting to delete nonexistent property 'svn:mime-type' on 'gsYourFile.cpp'
+}}}
+* If you are really interested in the topic, have a look at [http://svnbook.red-bean.com/en/1.7/svn.advanced.props.html].

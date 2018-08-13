@@ -1,0 +1,88 @@
+= Information for working with !GitHub =
+
+
+
+== Changing the default SVN repository clone to the git ==
+
+Before all, delete the folder trunk/stable (or move it somewhere else, if you have precious local changes!)
+
+inside the /trunk folder do one of the following commands:
+
+{{{
+sh update.sh --clonehttp
+}}}
+or
+{{{
+sh update.sh --clonessh
+}}}
+depending on whether you use github through HTTPS or SSH.
+
+This will replace the "stable" folder with a git repository in trunk/stable.
+Later on, you can update both the SVN and git parts with the command
+
+{{{
+sh update.sh
+}}}
+
+== Making a pull request to the stable branch ==
+
+The [https://github.com/orgs/gismo/people members] of the G+Smo organization in !GitHub can create branches in the [https://github.com/gismo/gismo G+Smo] repository.
+
+Adding code to the stable branch requires issuing a pull request.
+
+Here is a practical workflow for making some changins and issuing a pull request:
+
+
+* 1 - Update first
+
+{{{
+git pull
+git checkout stable
+}}}
+
+* 2 - Make a new branch
+
+{{{
+git checkout -b SomeChanges
+git status
+}}}
+
+* 3 - The git status shows your changed files, now we can commit them to the new branch
+
+{{{
+git add /file1 /file2
+git commit -m"Updates/fixes in files.."
+}}}
+
+* 4 - Push the new branch to the server
+
+{{{
+git push -u origin SomeChanges
+}}}
+
+* 5 - On https://github.com/gismo/gismo go to the new branch and make a
+  Pull request by pressing the green button. In the meantime you can go back to the stable branch by
+
+{{{
+git checkout stable
+}}}
+
+* 6 - Then I will look at the changes and possibly ask some fixes. You can
+  do more commits, and they will be part of the pull request automatically
+
+{{{
+git checkout SomeChanges
+git add /file3
+git commit -m"more changes"
+git push
+}}}
+* 7 - When the pull request is approved you can to "Squash and merge" and collect all your commits to a single commit which will done in stable branch.
+
+  !GitHub offers you a button to delete the branch !SomeChanges, since it is now merged to stable, so you may press it.
+
+  Finally you can obtain your changes in stable by:
+
+{{{
+git checkout stable
+git pull
+}}}

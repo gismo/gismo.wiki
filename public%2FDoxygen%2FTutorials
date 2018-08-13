@@ -1,0 +1,37 @@
+== Tutorials ==
+{{{
+#!html
+<style type="text/css">
+html{
+  height: 100%;
+}
+body {
+  overflow: hidden;
+  height: 100%;
+  min-height: 100%;
+}
+#main {
+    height: calc(100% - 101px);
+}
+#wikipage {
+    padding-left: 10px;
+    height: 100%;
+}
+.wikipage {
+    padding-left: 0px;
+    height: 100%;
+}
+#content {
+    height: 100%;
+}
+#gismodoc1 { }
+#content h1{display:none;}
+#content h2{display:none;}
+#footer    {display:none;}
+#ctxtnav   {display:none;}
+#altlinks  {display:none;}
+</style>
+
+<iframe id="gismodoc1" name="gismodoc1" frameborder="0" height="100%" width="100%" src="https://people.ricam.oeaw.ac.at/a.mantzaflaris/gismodoc/Tutorials.html"></iframe> 
+
+}}}

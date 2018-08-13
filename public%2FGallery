@@ -1,0 +1,200 @@
+[[TOC(heading=Main menu, depth=2, public*)]]
+
+= '''Gallery''' =
+
+In the following we demonstrate some features of the library, developed within the [http://gs.jku.at NFN Geometry + Simulation].
+
+== Domain parameterization ==
+
+The parameterization of surfaces described by their boundary curves is a common process in computer-aided design.
+For IGA, the ability to obtain exact, non-singular parameterizations of not only surfaces but also volumes and bulks is a prerequisite.
+
+{{{#!imagebox
+The Geometry + Simulation logo represented as a multi-patch trivariate cubic spline domain.
+
+The multipatch model consists of 31 volumetric tensor-product B-spline patches.
+
+For a live WebGL demo [http://gs.jku.at/gs_gismo.shtml click here]
+
+[[Image(g_plus_s_3d.png, 300px)]]
+}}}
+
+{{{#!imagebox
+Left: Parameter lines of a regular parameterization of Austria with THB-splines
+
+Right: THB-mesh of a domain representing the (rotated) state of Indiana.
+
+ Adaptively refined THB-splines allow a high resolution in areas with many details, as well as a coarse representation of straight parts of the boundary
+
+[http://www.sciencedirect.com/science/article/pii/S0167839615000370 Falini et. al.], [http://www.gs.jku.at/pubs/domainParameterization.pdf tech. report]
+
+[[Image(austria.png, height=200px)]][[Image(indiana_THB_mesh_BW.png, height=200px)]]
+}}}
+
+{{{#!imagebox
+Four examples showing parameterization of Multi-Patch domains for Isogeometric Analysis using Patch Adjacency Graphs.
+
+[http://www.sciencedirect.com/science/article/pii/S0010448516300483 Buchegger et. al.], [http://www.gs.jku.at/pubs/NFNreport44.pdf tech. report]
+
+[[Image(Param-Jet.png, height=300px)]] [[Image(Param-Hammer.png, height=300px)]]
+[[Image(Param-Muffin.png, height=300px)]] [[Image(Param-Car.png, height=150px)]]
+}}}
+
+== Fitting ==
+..
+
+{{{#!imagebox
+The THB-spline surface and control grid obtained by fitting of point data measured from a turbine blade.
+
+[[Image(af01_zoom_front.png , height=240px)]]
+}}}
+
+{{{#!imagebox
+The surface obtained by fitting point data using the standard B-spline technology often suffers from oscillations (left). 
+
+This problem can be solved using THB-splines (right)
+[http://www.sciencedirect.com/science/article/pii/S1524070314000241 Kiss et al.]
+
+[[Image(osc_zoom_04.png, height=240px)]][[Image(no_osc_zoom_04.png, height=240px)]]
+}}}
+
+
+{{{#!imagebox
+The animations shows different interpolation of a function representing a steep cliff along a parametrized curve using HLR and prescribed refinement.
+
+As time progress the number of refinement levels is increased, from 0 to 11. The oscillations are caused by the choice of the interpolation points: a fixed number per mesh element.
+
+[http://www.sciencedirect.com/science/article/pii/S0167839615000801 Bressan et. al.], [http://www.gs.jku.at/pubs/NFNreport23.pdf tech. report]
+
+{{{
+#!html
+ <iframe width="420" height="315"
+src="https://www.youtube.com/embed/jRWgjemHsig?autoplay=0">
+</iframe> 
+}}}
+
+}}}
+
+== Solving PDEs ==
+
+..
+
+{{{#!imagebox
+
+Isogeometric Analysis on a 2D turbline blade.
+
+From M.Sc. thesis "Isogeometric Analysis for Compressible Flows with Application in Turbomachinery" [http://repository.tudelft.nl/view/ir/uuid%3A0570c58a-4366-4fee-8ceb-73808529fd2d Jaeschke, A.M.], TU Delft
+
+[[Image(turbine_blade.jpg, height=240px)]]
+}}}
+
+{{{#!imagebox
+A G-shaped volume domain. We solve a diffusion problem with adaptively refined THB-splines. 
+
+The color corresponds to the value of the solution of the problem. Four levels of adaptive refinement are used here. 
+
+The refinement is driven by a residual error estimator and is concentrated to the regions of activity of the solution.
+
+The parametric element mesh with elements are colored according to the hierarchical level of refinement. Giannelli et al. [http://gs.jku.at/pubs/NFNreport30.pdf tech. report]
+
+[[Image(gshaped_phys.png, height=240px)]][[Image(gshaped_elements.png, height=240px)]]
+}}}
+
+{{{#!imagebox
+Mesh grading for isogeometric analysis [http://www.sciencedirect.com/science/article/pii/S0898122115001066 Langer et al.]
+
+Isogeometric solution with an interior point singularity
+
+[[Image(CubeIntSing.jpg, height=240px)]]
+
+3D Heart-shaped domain with a singularity on curved boundaries,
+
+[[Image(heart_graded.jpg, height=240px)]]
+}}}
+
+{{{#!imagebox
+Solution of a heat equation on jigsaw puzzle with zero source function and fixed boundary conditions
+[http://www.sciencedirect.com/science/article/pii/S0167839615000370 Falini et al.], [http://www.gs.jku.at/pubs/domainParameterization.pdf tech. report]. 
+
+[[Image(puzzle0.jpg, height=240px)]] [[Image(puzzle1.jpg, height=240px)]] [[Image(puzzle2.jpg, height=240px)]]
+}}}
+
+{{{#!imagebox
+
+We solve the Poisson Equation on a triangle domain with three patches in the new basis of multipatch B-splines with enhanced smoothness (MPBES).
+
+The first picture shows the domain and the exact solution, the second picture compares the derivative of the numerical solutions that are achieved
+using C^0^ multipatch (on the left) and the new MPBES (on the right).
+[http://www.ag.jku.at/pubs/2015bjm.pdf Buchegger et al.]
+
+[[Image(TrianglePatchesAndSolution.png, height=240px)]] [[Image(TriangleMesh.png, height=240px)]]
+}}}
+
+{{{#!imagebox
+
+Poisson Equation solving on a tunnel-shaped domain with ten patches with MPBES using adaptive refinement.
+
+The first picture shows the domain and the exact solution, the second picture shows the mesh after seven adaptive refinement steps.
+[http://www.ag.jku.at/pubs/2015bjm.pdf Buchegger et al.]
+
+[[Image(TunnelPatchesAndSolution.png, height=240px)]] [[Image(TunnelMesh.png, height=240px)]]
+}}}
+
+{{{#!imagebox
+
+Vector field visualization using line integral convolution. First two images show a scalar field in addition, the last two fields show results of a linear elasticity equation. 
+Accessible in class gsRender for 3D NURBS and 3D B-Splines.
+
+[http://motor-project.eu]
+
+[[Image(lic-collage.jpg, height=500px)]]
+
+Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
+}}}
+
+{{{#!imagebox
+
+Surface visualization. Pictures on the right show different modi: All outer surfaces, UV-surface, UW-surface, VW-surface.
+Accessible in class gsRender for 3D NURBS and 3D B-Splines.
+
+[http://motor-project.eu]
+
+[[Image(solid-collage.jpg, height=500px)]]
+
+Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
+}}}
+
+{{{#!imagebox
+
+Glyph based visualization of scalar fields (color, shape) and vector fields (rotation).
+Accessible in class gsRender for 3D NURBS and 3D B-Splines.
+
+[http://motor-project.eu]
+
+[[Image(superquadrics-collage.jpg, height=500px)]]
+
+Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
+}}}
+
+{{{#!imagebox
+
+Volume visualization using opacity. Top left image shows the result of a simple heat equation on a cube, remaining images show the possibility to isolate areas of a chosen range of scalar values by changing the transfer function.
+Accessible in class gsRender for 3D NURBS and 3D B-Splines.
+
+[http://motor-project.eu]
+
+[[Image(volume-collage.jpg, height=500px)]]
+
+Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
+}}}
+
+{{{#!imagebox
+
+We solve the Stokes Equation on a Flow-Passage domain utilizing isogeometric Taylor Hood elements of hierarchical MPBES.
+
+The first picture shows the pressure field of the numeric solution, the second picture shows the magnitude of the velocity, the third picture visualizes the streamlines and
+the last picture shows the mesh after six levels of adaptive refinement. (Florian Buchegger, Dissertation)
+
+[[Image(FlowPassage-Pressure.png, height=300px)]] [[Image(FlowPassage-Velocity.png, height=300px)]] 
+[[Image(FlowPassage-Streamlines.png, height=300px)]] [[Image(FlowPassage-Mesh.png, height=300px)]]
+}}}

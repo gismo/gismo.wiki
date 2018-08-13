@@ -1,0 +1,120 @@
+{{{
+#!html
+<P>
+<CENTER>
+<H2>
+Abstract Data Type
+</H2>
+</CENTER>
+<P>
+
+   Classes are often written to model something in the "real world".
+For example, you might have a class that represents information
+about a student, or a bank account (classic textbook classes), or
+represents a calculator.
+<P>
+   However, there is a category of classes called <I>container classes</I>.
+As you might guess from the name "container", they store items.   The
+most common container you've seen isn't even a class: it's an array.
+Yet, arrays may not always behave the way you want. The std::vector container is among the most usefull ones from the C++ Standard Library.
+<P>
+   For example, suppose you would like to an object to represent
+a set.   A set supports the following operations:
+<UL type=disc>
+  <LI> <B>size</B>
+<P>
+   The number of elements in a set.
+<P>
+  <LI> <B>set union</B>
+<P>
+   Combine two sets together to create a new set, containing elements
+that appear in either set.
+<P>
+  <LI> <B>set difference</B>
+<P>
+   Remove the elements of one set that appear in a second set.
+<P>
+  <LI> <B>set intersection</B>
+<P>
+   Combine two sets together to create a new set containing elements
+that appear in both sets.
+</UL>
+    We can think of a set in two ways.   First, you can think of
+it as some representation, such as : { 1, 5, 7, 9 }, where
+each element of the set appears uniquely.
+<P>
+   However, a set can also be thought of as the operations that
+can be applied to a set.  
+<P>
+   That leads us to the idea of an <I>abstract data type</I>.
+<H4>
+Abstract Data Type
+</H4>
+   An abstract data type is both a data representation (though
+that part is "abstract") and the operations that can be performed
+on the representation.
+<P>
+   It's called "abstract", because we're not thinking about code.
+When your math teacher talks about sets, or ordered pairs, these
+are abstract ideas.  They aren't C++ code.
+<P>
+   However, you can implement these ADTs into classes.   In fact,
+classes are a great way to implement ADTs.   After all, what are
+classes?   A class contains data, which is hidden as private (at
+least, you're <I>supposed</I> to), and methods, which are applied
+to objects.
+<P>
+   Before classes, programmers would write structures, where the
+data was public, and this made ADTs less abstract.   Programmers
+could "see" the inner workings.
+<BLOCKQUOTE>
+ An <B>abstract data type</B> consists of an abstract notion of
+data, and operations that can be performed on the data.
+</BLOCKQUOTE>
+
+    One reason to create ADTs is to give you the freedom to
+imagine something that doesn't exist natively in the programming
+language, e.g. a set, a queue, a stack, a B-spline curve etc., and think about
+what operations it ought to support, and then implement it.
+<P>
+   That leads to the next step: implementing ADTs.
+<P>
+<H4>
+Implementing ADTs
+</H4>
+
+<BLOCKQUOTE>
+   An <B>implementation</B> of an ADT is where the programmer
+decides on the data representation. 
+</BLOCKQUOTE>
+
+   At some point, an ADT is implemented.  That means, the
+programmer decides how to represent the data.   The representation
+is merely something that has to be done in order to make the
+create a class from an ADT.  As far as the <I>user</I> of the class
+is concerned, the data representation is unimportant, since
+they only deal with the interface (i.e., the methods).  But as
+the implementer of interface, you need to decide how to represent
+the data.
+<P>
+   For example, think about how one should implement a set of numbers.
+You can pick an array, or a linked list, or a dynamic array.  You
+can use an STL vector, or an STL list.  No matter what you pick,
+the behavior of the set should remain the same.
+Similarly, if we have an abstract class for a curve, an implementation of that is a B-spline curve (where the knot-vectors and the degree are the actual data and allow implementing the methods that act on it).
+<P>
+   Oh, there's an exception.  Sometimes, the set may fail because
+it's too large.   For example, if you picked a static array, then
+you have a maximum size.   Up until you reach the maximum size,
+the set should behave as desired.  However, add an element beyond
+the maximum size, and the set doesn't work (after all, you don't
+have space for it).
+<P>
+   Of course, this is a problem with any structure, not just static
+arrays.   You will have a maximum size problem with dynamic arrays
+too, except that the problem should occur much later, because you
+can keep growing the size of the array until you run out of memory.
+<P>
+   Now you have an idea of what an ADT is, and that an ADT
+can be implemented in a variety of ways. The ADT "Basis" is a ADT that can be implemented as a B-spline, NURBS, Triangular Bezier, Hierarchical B-spline basis, and so on.
+}}}

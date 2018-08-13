@@ -1,0 +1,54 @@
+= Useful tools =
+
+[[PageOutline]]
+
+== Diffuse ==
+Diffuse is a good visual diff program (it highlights differences between files) for Linux. You needn't bother with it in Windows since there's TortoiseSVN. Diffuse has a command line option to automatically open all the files you changed since you last updated or committed. This can be useful to make sure you're committing all the right things, or to help you think of a commit message.
+
+Installing Diffuse
+* Download and extract the files from http://diffuse.sourceforge.net/
+* If you have root access you can just run install.py
+* If you don't have administrator access you have to tell it to install somewhere inside your home directory. I used the following command:
+  {{{
+  ./install.py --destdir=[full path to your home directory]/tools --prefix=/ --files-only
+  }}}
+  which puts the executable inside ~/tools/bin, and creates the directories ~/tools/etc and ~/tools/share for auxiliary files.
+* Diffuse is written in Python 2. If your computer runs python 3 by default then when you try to run diffuse you will get a syntax error. You can force it to run under Python 2 by editing [diffuse directory]/bin/diffuse, and changing the first line from "#!/usr/bin/env python" to "#!/usr/bin/python2" (or whatever the path to your python 2 executable is).
+
+Running diffuse from the command line:
+* Add ~/tools/bin (or whereever) to your path environment variable. For example if you are using bash, add the command to your ~/.bashrc file:
+  {{{
+  export PATH=$HOME/tools/bin:$PATH
+  }}}
+  Then either execute your .bashrc file, or restart your console (which automatically runs .bashrc).
+* Go into your working copy of gismo and type:
+  {{{
+  diffuse -m
+  }}}
+  This opens up all the files you've modified and highlights the changes. Note that Diffuse will just exit without doing anything if there are no changes
+  in your working copy. You can check this (to make sure it's working) by running "svn status".
+
+Running diffuse from Qt Creator:
+* Go into Tools -> External -> Configure. Click Add, and name the new tool "Diffuse". Set the executable path to diffuse's executable, and set the working directory
+  to "%{CurrentProject:Path}". Set the arguments to "-m". See the attached image.
+  [[Image(qt-diffuse.png)]]
+* Click OK. Now you can run diffuse quickly from Qt Creator via Tools -> External -> Diffuse.
+
+
+== Dr. Memory ==
+
+On Linux, Valgrind is an excellent and well-known memory debugger. Unfortunately, it's not available on Windows.
+However, there is a replacement program called [http://www.drmemory.org/ Dr. Memory] which performs a similar job.
+One drawback is that it doesn't support 64 bit executables at this point.
+
+
+== Sleepy ==
+
+If you need a simple and decent profiler on Windows to identify bottlenecks in your code, you can use [http://www.codersnotes.com/sleepy Sleepy].
+It's nowhere near as powerful as callgrind from the Valgrind suite on Linux, but it gets the job done.
+
+
+== jom ==
+
+If you compile from the command line on Windows, you can use [http://qt-project.org/wiki/jom jom] as a drop-in replacement for NMake.
+It allows parallel builds which speeds up the compile times a lot on multicore machines.

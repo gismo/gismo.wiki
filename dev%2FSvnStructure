@@ -1,0 +1,127 @@
+= SVN Tutorial =
+
+== Directories containing executable code (tests, apps, examples, etc) ==
+
+Overall, three main such folders are available:
+
+* ''Examples''
+{{{
+gismo/trunk/stable/examples
+}}}
+These are the examples that are included in the public release of the code. It should only contain clearly written, bug free, **well documented** code that we want to present to the world. Please be careful when adding an example there, and first request for a second opinion by e-mailing to [mailto:Angelos.Mantzaflaris@oeaw.ac.at].
+The files in this folder are tested in Nightly builds. Please always check if what you committed the previous day produces errors on some system (eg. MS Windows).
+
+* ''Tests''
+{{{
+gismo/trunk/tests
+}}}
+This directory contains test code that is included in Nightly builds. It should contain checks for your codes under development which are found in the gismo_dev (trunk/devel) library.
+Please always check if what you committed the previous day produces errors on some system (eg. MS Windows).
+
+* ''Sandbox''
+{{{
+gismo/trunk/sandbox
+}}}
+Files that you wish to share with other developers, or store on the server, but that should not be included in the nightly builds or tests.
+
+This folder is not included for compilation by default. Compiling this project requires that you '''[wiki:public/Compiling compile]''' G+Smo (with gismo_dev). Then you can enable the sandbox by defining the GISMO_SANDBOX=ON option, as follows:
+
+If your source folder is named "trunk" and your build folder is "trunk/build" then the sequence of commands will enable the code in the sandbox (representative example):
+{{{
+   $ cd trunk
+   $ make gismo_dev
+    ...
+    [100%] Built in trunk/build folder
+   $ cd build
+   $ cmake . -DGISMO_SANDBOX=ON
+   $ make (some file in the sandbox)
+   ...
+    [100%] Built 
+}}}
+
+
+to do: explain the rest of the repo(experimental,contrib,..)
+
+== File structure in the SVN repository ==
+
+Inside the root G+Smo's SVN repository you will find four main folders:
+
+* ''Trunk''
+{{{
+gismo/trunk
+}}}
+The trunk is the main line of development. Most of the time developers checkout this folder.
+
+It contains the ''devel'' library which is code that is accessible by developers only. New features and codes that are going to be released later are contained here.
+
+In addition, it contains the ''tests'' and ''sandbox'' folders, described above.
+
+* ''Stable'' library (linked inside ''trunk'')
+{{{
+gismo/trunk/stable
+}}}
+
+The stable library, which is publicly available to external users.
+
+This subfolder is an SVN external folder. This means that the files are copied from gismo/stable automatically. This allows developers to obtain both the (stable) gismo library and the gismo_dev library at once.
+
+* ''Devel'' library (inside 'trunk')
+{{{
+gismo/trunk/devel
+}}}
+The ''devel'' directory is code that is accessible by developers only. New features and codes that are going to be released later are contained here. From this code a second library named gismo_dev is compiled.
+
+* ''Branches''
+{{{
+gismo/branches
+}}}
+Major changes in the library's code, that needs to diverge from the main line of development can be attemped here, by creating SVN branches (copies) of the main repository.
+It is ment as a side-line of development created for experimental or disrupting work without annoying users of the trunk version. 
+
+* ''Tags''
+{{{
+gismo/tags
+}}}
+Tags are markers to highlight (and keep snapshots of) notable revisions in the history of the repository, usually things like "this was released as 1.0".
+
+== Working with SVN ==
+
+* Checking out:
+ {{{
+ svn co https://ricamsvn.ricam.oeaw.ac.at/gismo/trunk gismo
+ }}}
+ makes a local copy in folder gismo.
+
+* Inspecting locally modified files:
+ {{{
+ svn st
+ }}}
+ gives you a list of locally modified files (marked with "M").
+
+* (Optional) Closer inspection of locally modified files:
+ {{{
+ svn diff
+ }}}
+ shows the changes in a standardized format.
+
+* Submitting your changes to the SVN server:
+ {{{
+ svn commit -m "Your message."
+ }}}
+ commits the changes of your local copy to the SVN server (it is recommended to update before committing).
+
+[[NoteBox(warn, Please always do a separate commit for any changed files inside the trunk/stable and another commit for all files in trunk/tests or trunk/devel.)]] 
+
+* Getting the changes from other people:
+ {{{
+ svn up
+ }}}
+ gets the latest revision from the server to your local copy.
+
+* Adding a new file to the SVN server:
+ {{{
+ svn add filename
+ }}}
+ The file is marked with "A" and will be uploaded on the server in the next commit (this means that you need to commit after adding).
+
+Note: depending on the configuration of your SVN, it might be possible to delete the file properties, cf. [[https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/dev/CodingPractices#SVNfileproperties]].

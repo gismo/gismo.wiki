@@ -1,0 +1,124 @@
+[[TOC(heading=Main menu, depth=2, public*)]]
+
+{{{
+#!html
+<style type="text/css">
+p {
+  width: 70% ! important;
+}
+</style>
+}}}
+
+= G+Smo Wiki =
+
+=== '''Overview''' ===
+
+{{{
+#!html
+<p>
+<a href="http://gs.jku.at/gismo/wiki/public/Gallery"><img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d_256.png" style="float:left;"><a>
+
+G+Smo (Geometry + Simulation Modules, pronounced "gismo") is a new
+open-source C++ library that brings together mathematical tools for
+geometric design and numerical simulation. It is developed mainly by
+researchers and PhD students. It implements the relatively new
+paradigm of <a href="http://en.wikipedia.org/wiki/Isogeometric_analysis" target="_blank">isogeometric analysis</a>, which suggests the use of 
+a unified framework in the design and analysis pipeline.
+G+Smo is an object-oriented, cross-platform, template C++ library and
+follows the generic programming principle, with a focus on both
+efficiency and ease of use.
+The library is partitioned into smaller entities, called modules.
+Examples of available modules include the dimension-independent NURBS module,
+the data fitting and solid segmentation module, the PDE
+discretization module and the adaptive spline module, based on
+hierarchical splines of arbitrary dimension and polynomial degree.
+The library is licensed under the Mozilla Public License v2.0.  It has
+been developed within the homonym research network supported by the
+Austrian Science Fund and aims at providing access to high quality,
+open-source software to the forming isogeometric numerical simulation
+community and beyond.
+Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/About">About section</a>.
+
+</br></br></br>
+
+<strong>See also <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Downloads#Downloads">downloading</a> and <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Compiling#Compiling">compiling</a>, <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen">documentation</a></strong>
+
+</p><p style="clear: both"></p>
+}}}
+
+=== '''News''' ===
+
+* '''May 2018''' Workshop [[wiki:WikiStart/gs2018|"G+Smo Developer days 2018"]] takes place in Öckerö, Sweden.
+
+* '''Nov. 2017''' G+Smo tutorial presented at the [[http://arcades-network.eu/index.php/event/athens-school|ARCADES School]] taking place in Athens, Greece.
+
+* '''Feb. 2017''' Workshop [[wiki:WikiStart/gs2017|"G+Smo Developer days 2017"]] takes place in TU Delft, Netherlands [[http://motor-project.eu|in connection with the MOTOR project]].
+
+* '''Dec. 2015''' The funding of FWF National Research Network [http://gs.jku.at Geometry + Simulation], which is a driving force behind G+Smo, has been extended for the years 2016-2020.
+
+* '''Nov. 2015''' Workshop "G+Smo Developer days" takes place in Linz, Austria [[http://motor-project.eu/2015/11/gsmo-developer-days-2015/|in connection with the MOTOR project]].
+
+* '''Oct. 2015''' The library is now available for installation in Gentoo Linux, [[wiki:WikiStart/news#GentooLinux|find out how to install]].
+
+* '''Sep. 2015''' The library is now available for installation via [https://wiki.debian.org/apt-get APT] in !Ubuntu/Debian,  [[wiki:WikiStart/news#UbuntuDebianrepository|find out how]].
+
+* '''Aug. 2015''' Release 0.8.1 Alpha is launched, see [wiki:public/Downloads the downloads section].
+
+* '''Dec. 2014''' Release 0.8 Alpha is launched, see [wiki:public/Downloads the downloads section].
+
+=== '''Communication and links''' ===
+
+* Mailing list: [mailto:gismo@ricam.oeaw.ac.at gismo(at)ricam.oeaw.ac.at] ([https://list.ricam.oeaw.ac.at/lists/listinfo/gismo Subscribe]).
+
+* Github: [https://github.com/filiatra/gismo]
+
+* Sourceforge: [http://g-smo.sourceforge.net]
+
+* Internet Relay Chat (IRC): [irc://irc.freenode.net/G+Smo join us in #G+Smo] on [http://freenode.net Freenode].
+
+{{{ #!html
+<ul>
+<li> Profile on <a href="https://plus.google.com/117832565035994169184" target="_blank" rel="publisher">Google+</a>.</li>
+</ul>
+}}}
+
+* Linkedin: https://www.linkedin.com/groups/G-Smo-8270530
+
+* Twitter: https://twitter.com/gismolib
+
+{{{#!comment
+ * Wikipedia page: http://wikipedia.org/wiki/G+Smo 
+}}}
+
+[[BR]][[BR]][[BR]][[BR]][[BR]][[BR]]
+
+----
+
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg,        height=80, title=G+S  , link=http://gs.jku.at)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg,     height=80, title=MOTOR, link=http://motor-project.eu)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/fwf_logo1.png,      height=80, title=FWF  , link=https://www.fwf.ac.at/)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/ricam_logo_big.jpg, height=80, title=RICAM, link=http://www.ricam.oeaw.ac.at)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/logooeaw.jpg,       height=80, title=OAW  , link=http://www.oeaw.ac.at/)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/ag_logo.png,        height=80, title=AG   , link=http://www.ag.jku.at)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/numa_logo.png,      height=80, title=NuMa , link=http://www.numa.uni-linz.ac.at)]]
+[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/jkulogo_short.jpg,  height=80, title=JKU  , link=http://www.jku.at)]]
+
+{{{
+#!html
+<script type="text/javascript">
+var sc_project=10231608; 
+var sc_invisible=1; 
+var sc_security="ae0e3e01"; 
+var scJsHost = (("https:" == document.location.protocol) ?
+"https://secure." : "http://www.");
+document.write("<sc"+"ript type='text/javascript' src='" +
+scJsHost+
+"statcounter.com/counter/counter.js'></"+"script>");
+</script>
+<noscript><div class="statcounter"><a title="click tracking"
+href="http://statcounter.com/" target="_blank"><img
+class="statcounter"
+src="http://c.statcounter.com/10231608/0/ae0e3e01/1/"
+alt="click tracking"></a></div></noscript>
+}}}
+

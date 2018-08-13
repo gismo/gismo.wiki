@@ -1,0 +1,49 @@
+[[PageOutline]]
+
+There is a separate svn folder for experimental features.
+It should be used for the developement of code that is an alternative
+or a change to the current library. 
+
+= Optaining Gismo Experimental Projects =
+
+To download the experimental projects do
+{{{
+$ svn co https://ricamsvn.ricam.oeaw.ac.at/gismo/experimental gismo_experimental
+}}}
+
+= Compiling a Gismo Experimental Project =
+
+Compiling and running the experimental code requires the path to the buid directory of the gismo library, see [[Compiling|here]].
+Each experimental project requires its own build directory.
+To compile project foo do:
+{{{
+$ cd path-to-gismo-experimental
+$ mkdir build-foo
+$ cd build-foo
+$ ccmake ../foo -Dgismo_DIR=/(path-to gismo-build-folder) 
+$ make
+}}}
+
+= Creating a Gismo Experimental Project =
+
+To create an experimental project you make a subdirectory of gismo-experimental.
+Then you write a CMakeList.txt file for your projects and put it into your project folder.
+A template for the CMakeList.txt file is provided and you only need to change the project name.
+You can then add files and folders to the experimental project as needed.
+{{{
+$ cd path-to-gismo-experimental
+$ mkdir foo
+$ cp CMakeListTemplate foo/CMakeList.txt
+}}}
+Edit foo/CMakeList.txt with your editor of choice to change
+{{{
+...
+project(unnamed project)
+...
+}}}
+to
+{{{
+...
+project(foo)
+...
+}}}

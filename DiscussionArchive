@@ -1,0 +1,55 @@
+= Archived To Do Discussions =
+
+Discussion items which are closed or no longer relevant go here.
+
+* I was checking the poisson solver on higher b-spline degrees. It slows down significantly, because of dynamic allocations related to the bspline degree.
+  I think that we must template the degree with an "int p" in gsBasis. Then all gsMatrix can become with row-size p. The special value p=-1 gives dynamic-degree bases,  and transparently dynamic degree matrices for them. The p template param. will be also in gsBSplineBasis, gsNurbs.
+ 
+  I think the slowdown is most likely simply because we have more quadrature points: in 2D, we have 9 per grid cell for p=2, 16 per cell for p=3, 25 for p=4...
+  I'm not surprised that it takes longer. The number of allocations should be more or less the same independently of the degree, at least I can't think of a
+  place where more allocations are done depending on p right now. In any case it should be profiled. If we identify a spot where static allocations could
+  save us a lot, then we could do it like I did it for `assemblePoisson` in the Gauss assembler: just template this one method instead of the
+  whole class. I definitely wouldn't template `gsBasis` on p since then we can't easily do things like have tensor products of bases with different p's. (CH)
+
+  The difference is that with with fixed degree all Eigen matrices have fixed-row size p, so eigen does not allocate dynamically. Then most of the matrix operations cam become on fixed-size matrices. Also, we will need to provide more efficient implementations for BSplines of small degree (1,2 and 3) so this will be naturally a template specialization. I agree that there are problems then maybe with tensor etc, but it is something that we should think of.. Also your idea to template the eval etc only might be a better idea, let's think about it !
+
+  If only the number of rows is fixed, but the columns are dynamic, then still the whole matrix is allocated dynamically. So this doesn't help. (CH)
+
+  OK, after discussion I do not insist on this more!
+
+
+* In `gsLinearAlgebra.h`, we define EIGEN_DEFAULT_DENSE_INDEX_TYPE to int, but we do it AFTER we include Eigen.
+  This has no effect. I tried moving this definition up to the top, but unfortunately it seems that Eigen
+  produces Errors when one tries to redefine this type. (CH)
+
+  I saw that you (Angelos) already fixed something about this. I forgot to mention that I reported this as an Eigen bug,
+  and they implemented a fix for it already: http://eigen.tuxfamily.org/bz/show_bug.cgi?id=551
+  Check the patches mentioned at the bottom -- they changed multiple places. Probably we should do the same. (CH)
+
+  (Angelos) OK great, we shall update our local Eigen copy occationally, so we will take the patched version in the future.
+
+
+* {{{gsBasis::eval}}}: we should provide another version of "eval", void eval( gsMatrix<T> const& u, gsMatrix<T> & res) that returns in the variable res. What do you think? (Angelos)
+
+  (CH) Yes, I want that to save on allocations in some inner loops. Maybe we should even pass a `Eigen::Block` so we can store in sub-blocks of matrices.
+  Also, maybe we should call this type of method `eval_o` as a general convention since `eval` already has lots of overloads?
+
+  (Angelos): I think Block is compatible with matrix, there is automatic conversions in Eigen, so it suffices to define it for gsMatrix. What does eval_o mean?
+   Maybe also something like evalAt(..).
+
+  (CH) The `_o` suffix was just a suggestion, as an abbreviation for "output parameter" or smth like this. Other possibilities: `_out`, `_inplace` ...?
+
+  (Angelos): eval_inplace sounds good! We can add 3-4 definitions of that for fixed row-size matrices as well.
+
+  (CH) So far, by moving function calls out of inner loops wherever possible to amortize allocation costs, it turns out I'm doing quite ok even without these `_inplace` functions.
+  The time my example program spends doing memory management is now down to ~10%, from previously >30%, so it's not so bad.
+  In any case we should do this only for places where it really makes sense performance-wise, not everywhere, so let's wait a bit with this.
+
+  (CH) What about `eval_into`? I think it's the clearest.
+  (Angelos) Sure, it's great!
+
+  (CH) I realized that it's trivial to implement the non-`into` versions in terms of the `into` versions, while it's not possible the other way around.
+  So this is what I started doing now, the classes derived from `gsBasis` only need to implement the `into` versions, and the non-`into` versions
+  are automatically provided for them.
+
+

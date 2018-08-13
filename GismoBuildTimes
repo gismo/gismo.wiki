@@ -1,0 +1,173 @@
+I did some experiments with build times, with the pre-compiled library enabled and not,
+and with the Eigen instance enabled or not. Results:
+
+Updated results for revision [265] (gsGalerkinPoisson instantiated, Eigen instance gone, a few things in gsLinearAlgebra instantiated):
+
+{{{
+-------------------- debug ----------------------
+
+ 2m 57s     full build
+    19s     build poisson2d_example
+
+------------------ debug_lib --------------------
+
+ 2m 10s     full build
+    33s     build lib
+     8s     build poisson2d_example (lib built)
+}}}
+
+Original results:
+
+{{{
+-------------------- debug ----------------------
+
+ 3m 15s     full build
+    18s     build poisson2d_example
+
+------------------ debug_lib --------------------
+
+ 2m 36s     full build
+    23s     build lib
+    12s     build poisson2d_example (lib built)
+
+ 2m 41s     full build without Eigen instance
+    13s     build lib without Eigen instance
+    14s     build poisson2d_example in this case
+}}}
+
+Conclusion:
+
+* the Eigen instance almost doesn't help (since we can't force source files not to instantiate
+  the Eigen template classes themselves)
+* the Eigen instance is very hard to maintain (Eigen uses lots of auxiliary internal templates
+  for expression templates and so on, we have to put all those in the instance; also, whenever
+  someone uses a new type of Eigen expression, we have to play catch up)
+* the Eigen instance slows down compilation of the library extremely
+* the Eigen instance isn't portable (doesn't compile on MSVC)
+* the Eigen instance harms performance (when building with the lib, the compiler cannot inline
+  matrix methods since it doesn't have the definitions available)
+
+In fact, if all of Gismo templates are split into declarations and definitions, then almost all of Eigen is automatically put into the library, since all code that uses it is in there. 
+Let's remove it.
+
+
+------------------------------------------------------------------------------------------------------
+
+And here is an overview of what takes how long to compile (without instancing):
+
+{{{
+#!cpp
+#include <iostream>
+#include <ctime>
+#include <cstdlib>
+
+#include <gsCore/gsFunctionExpr.h>
+#include <gsCore/gsField.h>
+#include <gsCore/gsLinearAlgebra.h>
+
+#include <gsNurbs/gsBSpline.h>
+#include <gsNurbs/gsBSplineBasis.h>
+#include <gsNurbs/gsTensorBSpline.h>
+#include <gsNurbs/gsNurbsCreator.h>
+
+#include <gsDataStructures/gsBVProblem.h>
+#include <gsSolver/gsGalerkinPoisson.h>
+
+#include <gsIO/gsWriteParaview.h>
+
+using namespace std;
+using namespace gismo;
+
+// Compilation times in Debug mode when the respective rest of the
+// program is commented out.
+//
+// gcc 4.5.4
+
+int main(int argc, char *argv[])
+{
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 1.06 s
+
+    gsFunctionExpr<double> f("2*pi^2*sin(pi*x)*sin(pi*y)") ;
+    cout<<"Source function "<< f <<".\n" << endl;
+    
+    gsFunctionExpr<double> g("sin(pi*x) * sin(pi*y)") ;
+    cout<<"Exact solution "<< g <<".\n" << endl;
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 5.3 s
+
+    gsKnotVector<double> KV (0,1,0,3) ;
+    gsMatrix<double> * C= new gsMatrix<double>(9,2) ;
+    *C<< 1 , 0 , 1.5,  0  , 2 , 0  
+        , 1 , 1 , 1.5, 1.5 , 2 , 2 
+        , 0 , 1 ,  0 , 1.5 , 0 , 2 ;
+    cout<<"coefs: \n"<< *C <<"\n"<< endl;
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 5.5 s
+
+    gsTensorBSpline<double,2> tbsp = gsTensorBSpline<double,2>(KV,KV,2,2, C);
+    
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 8.1 s
+
+    gsBasis<double> * tbasis =  tbsp.basis()->clone() ;
+    
+    gsBVProblem<double> bvp( & tbsp, & f ) ;
+    bvp.add_condition( boundary::south, boundary::dirichlet, &g );
+    bvp.add_condition( boundary::west,  boundary::dirichlet, &g );
+    bvp.add_condition( boundary::north, boundary::dirichlet, &g );
+    bvp.add_condition( boundary::east,  boundary::dirichlet, &g );
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 8.1 s
+
+    tbasis->uniformRefine(4);
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 8.2 s
+
+    gsGaussAssembler<double> ga;
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 13.8 s
+
+    gsGalerkinPoisson<double>  poisson( & bvp , tbasis );
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 13.9s
+
+    double time;
+    time = (double)clock()/CLOCKS_PER_SEC;
+    gsField<double>* x = poisson.solve();
+    time = (double)clock()/CLOCKS_PER_SEC - time;
+    cout<<"Solver time: " <<  time << " s" << endl;    
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 17.0s
+
+    std::cout<<"Plotting in Paraview...\n";
+    
+    // Sampling points per coordinate
+    gsVector<unsigned> smpl(2); 
+    smpl << 60,60 ;
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 17.0s
+
+    gsWriteParaview<double>( x, smpl, "poisson2d") ;
+    
+    //Plot exact solution in paraview
+    gsField<double> exact( & tbsp , & g , false ) ;
+    gsWriteParaview<double>( & exact, smpl , "poisson2d_exact") ;
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 17.7s
+
+    delete tbasis;
+    delete x;
+
+    //run: paraview paraview_poisson.vts
+    char cmd[100];
+    strcpy(cmd,"paraview poisson2d.vts\0");
+    strcat(cmd," &");
+    return system(cmd);
+
+    //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ until here: 17.7s
+    //
+    // by truncating gsQuadRules.hpp, the time is reduced to:           17.1 s
+    //
+    // by instantiating only the 2-dim. version of assemblePoisson(),
+    // the time is reduced to:                                          13.6 s
+}
+}}}

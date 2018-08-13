@@ -1,0 +1,10 @@
+[[PageOutline]]
+[[TOC(heading=Main menu, depth=2, public*)]]
+
+= '''Plugins''' =
+
+The plugins export the functionality of the library to third-party software.
+
+* Plugin for the [http://axel.inria.fr Axel Modeler]:
+
+  See [wiki:public/Plugins/Axel page Axel plugin].
