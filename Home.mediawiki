@@ -24,7 +24,7 @@ Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wi
 
 <strong>See also <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Downloads#Downloads">downloading</a> and <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Compiling#Compiling">compiling</a>, <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen">documentation</a></strong>
 
-</p><p style="clear: both"></p>
+<p style="clear: both"></p>
 
 === '''News''' ===
 
