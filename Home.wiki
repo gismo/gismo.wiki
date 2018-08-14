@@ -1,20 +1,7 @@
-[[TOC(heading=Main menu, depth=2, public*)]]
-
-{{{
-#!html
-<style type="text/css">
-p {
-  width: 70% ! important;
-}
-</style>
-}}}
-
 = G+Smo Wiki =
 
 === '''Overview''' ===
 
-{{{
-#!html
 <p>
 <a href="http://gs.jku.at/gismo/wiki/public/Gallery"><img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d_256.png" style="float:left;"><a>
 
@@ -22,7 +9,7 @@ G+Smo (Geometry + Simulation Modules, pronounced "gismo") is a new
 open-source C++ library that brings together mathematical tools for
 geometric design and numerical simulation. It is developed mainly by
 researchers and PhD students. It implements the relatively new
-paradigm of <a href="http://en.wikipedia.org/wiki/Isogeometric_analysis" target="_blank">isogeometric analysis</a>, which suggests the use of 
+paradigm of <a href="http://en.wikipedia.org/wiki/Isogeometric_analysis" target="_blank">isogeometric analysis</a>, which suggests the use of
 a unified framework in the design and analysis pipeline.
 G+Smo is an object-oriented, cross-platform, template C++ library and
 follows the generic programming principle, with a focus on both
@@ -44,7 +31,6 @@ Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wi
 <strong>See also <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Downloads#Downloads">downloading</a> and <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Compiling#Compiling">compiling</a>, <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen">documentation</a></strong>
 
 </p><p style="clear: both"></p>
-}}}
 
 === '''News''' ===
 
@@ -87,7 +73,7 @@ Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wi
 * Twitter: https://twitter.com/gismolib
 
 {{{#!comment
- * Wikipedia page: http://wikipedia.org/wiki/G+Smo 
+ * Wikipedia page: http://wikipedia.org/wiki/G+Smo
 }}}
 
 [[BR]][[BR]][[BR]][[BR]][[BR]][[BR]]
@@ -106,9 +92,9 @@ Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wi
 {{{
 #!html
 <script type="text/javascript">
-var sc_project=10231608; 
-var sc_invisible=1; 
-var sc_security="ae0e3e01"; 
+var sc_project=10231608;
+var sc_invisible=1;
+var sc_security="ae0e3e01";
 var scJsHost = (("https:" == document.location.protocol) ?
 "https://secure." : "http://www.");
 document.write("<sc"+"ript type='text/javascript' src='" +
@@ -121,4 +107,3 @@ class="statcounter"
 src="http://c.statcounter.com/10231608/0/ae0e3e01/1/"
 alt="click tracking"></a></div></noscript>
 }}}
-
