@@ -1,4 +1,4 @@
-[[https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d_256.png|200px|frameless]]
+<img align="left" src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d_256.png">
 G+Smo (Geometry + Simulation Modules, pronounced "gismo") is a new
 open-source C++ library that brings together mathematical tools for
 geometric design and numerical simulation. It is developed mainly by
@@ -20,7 +20,6 @@ open-source software to the forming isogeometric numerical simulation
 community and beyond.
 Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/About">About section</a>.
 
-</br></br></br>
 
 <strong>See also <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Downloads#Downloads">downloading</a> and <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Compiling#Compiling">compiling</a>, <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen">documentation</a></strong>
 
