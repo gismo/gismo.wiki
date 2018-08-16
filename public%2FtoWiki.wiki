@@ -1,6 +1,0 @@
-{{{
-#!html
-<script type="text/javascript">
-    window.top.location = 'https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki';
-</script>
-}}}
