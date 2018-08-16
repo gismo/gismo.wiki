@@ -25,6 +25,8 @@ Continue reading in the [[About|About section]].
 
 <p style="clear: both"></p>
 
+----
+
 === '''News''' ===
 
 * '''May 2018''' Workshop [[wiki:WikiStart/gs2018|"G+Smo Developer days 2018"]] takes place in Öckerö, Sweden.
@@ -44,6 +46,8 @@ Continue reading in the [[About|About section]].
 * '''Aug. 2015''' Release 0.8.1 Alpha is launched, see [wiki:public/Downloads the downloads section].
 
 * '''Dec. 2014''' Release 0.8 Alpha is launched, see [wiki:public/Downloads the downloads section].
+
+----
 
 === '''Communication and links''' ===
 
@@ -69,10 +73,7 @@ Continue reading in the [[About|About section]].
  * Wikipedia page: http://wikipedia.org/wiki/G+Smo
 }}}
 
-[[BR]][[BR]][[BR]][[BR]][[BR]][[BR]]
-
-----
-
+<!--
 [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg,        height=80, title=G+S  , link=http://gs.jku.at)]]
 [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg,     height=80, title=MOTOR, link=http://motor-project.eu)]]
 [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/fwf_logo1.png,      height=80, title=FWF  , link=https://www.fwf.ac.at/)]]
@@ -81,22 +82,4 @@ Continue reading in the [[About|About section]].
 [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/ag_logo.png,        height=80, title=AG   , link=http://www.ag.jku.at)]]
 [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/numa_logo.png,      height=80, title=NuMa , link=http://www.numa.uni-linz.ac.at)]]
 [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/jkulogo_short.jpg,  height=80, title=JKU  , link=http://www.jku.at)]]
-
-{{{
-#!html
-<script type="text/javascript">
-var sc_project=10231608;
-var sc_invisible=1;
-var sc_security="ae0e3e01";
-var scJsHost = (("https:" == document.location.protocol) ?
-"https://secure." : "http://www.");
-document.write("<sc"+"ript type='text/javascript' src='" +
-scJsHost+
-"statcounter.com/counter/counter.js'></"+"script>");
-</script>
-<noscript><div class="statcounter"><a title="click tracking"
-href="http://statcounter.com/" target="_blank"><img
-class="statcounter"
-src="http://c.statcounter.com/10231608/0/ae0e3e01/1/"
-alt="click tracking"></a></div></noscript>
-}}}
+-->
