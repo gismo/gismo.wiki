@@ -1,1 +1,27 @@
-See [wiki:"public/Debugging"].
+
+
+== Debugging with QtCreator ==
+
+In the QtCreator you may use for debugging the break points which can be added by left click on the left side from the line numbers.
+By right click on the break point you will have tho possibility to edit its properties- for example adding (boolean) conditions when the program should stop at the given point.
+
+For running you program in debug mode you have to use the green arrow with the little bug next to it.
+
+When you program hit a break point during the execution it will stop on that line. On the right-hand side you will see a window (Locals and Expressions) with all variables and their current values. If the window Locals and Expressions does not appear you may open it from the window->view menu.
+
+After hitting the break point you continue in the debugging by using the F10 key (or F11 if you want to step into a function) which goes through your program line by line and update the variables in Locals and Expressions.
+
+In some cases the the variables does not show their values in Locals and Expressions (mostly in case when you want the values of something but you have just the pointer to that object). In this case you may add additional test variables for getting the required data. 
+
+== Debugging with Visual Studio 2008 Express ==
+
+The most convenient way to debug with VS2008 is to get cmake to output VS solution and project files instead of nmake files.
+* Open a command prompt and change into the directory where you want to build Gismo. If you already built Gismo there, you need to delete CMakeCache.txt. You might also want to delete lib\Gismo.dll, so your programs in future won't accidentally link to an old version.
+* To generate VS2008 solution/project files, run the following command (for a list of other targets, run cmake --help)
+{{{
+cmake -G "Visual Studio 9 2008" <Gismo trunk directory>
+}}}
+* Add [build directory]\lib\Debug to your path (this is a different directory from if you are using nmake)
+* Open the newly created Gismo.sln file in Visual Studio. A separate project has been created for each target executable. Right click the project you want to run and click "set as startup project"
+* Hit F5 to compile and debug the program.
+
