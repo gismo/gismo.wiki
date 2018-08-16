@@ -18,7 +18,7 @@ been developed within the homonym research network supported by the
 Austrian Science Fund and aims at providing access to high quality,
 open-source software to the forming isogeometric numerical simulation
 community and beyond.
-Continue reading in the <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/About">About section</a>.
+Continue reading in the [[About|About section]].
 
 
 <strong>See also <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Downloads#Downloads">downloading</a> and <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Compiling#Compiling">compiling</a>, <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen">documentation</a></strong>

@@ -1,8 +1,8 @@
-[[TOC(heading=Main menu, depth=2, public*)]]
-
 = '''Extensions''' =
 
-An extension provides additional functionality that is disabled by default. Usually this functionality relies on third party libraries.
+An extension provides additional functionality that is disabled by
+default. Usually this functionality relies on third party libraries.
 
-[[public/Extensions/OpenNurbs]]
+[Extensions_OpenNurbs]]
 
+[Extensions_Parasolid]]
