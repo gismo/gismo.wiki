@@ -3,3 +3,4 @@
 * [[Downloads]]
 ** [[Downloads#obtaining-the-latest-code|Obtaining the latest code]]
 ** [[Downloads#docker-images|Docker images]]
+* [[FAQ]]

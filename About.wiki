@@ -1,5 +1,3 @@
-[[TOC(heading=Main menu, depth=2, public*)]]
-
 = '''About G+Smo''' =
 
 '''Geometry + Simulation Modules''' (in short, gismo) is a software
@@ -9,7 +7,7 @@ for isogeometric analysis, developed mainly in Linz, Austria.
 The development of the '''G+Smo''' library
 was initiated by during the summer of 2012, along with the
 kick-off meeting of the homonym Austrian National Research Network
-"Geometry + Simulation". The initial design and implementation of 
+"Geometry + Simulation". The initial design and implementation of
 the library was envisaged by the library Coordinator.
 
 '''G+Smo''' is an object-oriented, templated C++ library, that
@@ -38,7 +36,7 @@ analysis will not succeed, since the implementation of isogeometric methods requ
 fundamentally new approach to unlock the full set of benefits of the isogeometric paradigm.
 
 The goal of '''G+Smo''' is to realize the seamless integration of Finite
-Element Analysis (FEA) and Computer-aided design (CAD) with 
+Element Analysis (FEA) and Computer-aided design (CAD) with
 open-source code from and to the isogeometric analysis community.
 
 Three general guidelines have been set for the development
@@ -55,7 +53,7 @@ isogeometric analysis before adopting FEA practices.
 
 {{{
 #!table class ="" align=left style="border:none;text-align:left;margin:auto;float:none"
-  {{{#!tr 
+  {{{#!tr
     {{{#!th style="border:none;text-align:left;vertical-align:top"
     * '''Current Developers''':
       - Andrea Bressan
@@ -121,5 +119,3 @@ Research Network '''[http://www.gs.jku.at Geometry + Simulation]'''.
 It has received contributions from the
 '''[http://www.ag.jku.at/example EXAMPLE]''' and '''[http://motor-project.eu MOTOR]''' projects, funded by the
 European Union.
-
-[[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg, height=120, title=G+S, link=http://gs.jku.at)]] [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/example_logo.png, title=EXAMPLE, height=120, link=http://www.ag.jku.at/example)]]  [[Image(https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg,     height=80, title=MOTOR, link=http://motor-project.eu)]]

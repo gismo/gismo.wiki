@@ -1,8 +1,4 @@
-[[PageOutline]]
-[[TOC(heading=Main menu, depth=2, public*)]]
-
 = '''G+Smo FAQ''' =
-
 
 ==== How can I cite G+Smo in a publication/presentation ? ====
 
@@ -77,7 +73,7 @@ First make sure that you link with gismo.dll or libgismo.so ( -lgismo flag on GC
 
 
 If this does not solve the problem, make sure that G+Smo and your application are compiled with compatible compilation flags.
-In particular if the GISMO_EXTRA_DEBUG option set to ON, then your application should be compiled with the compiler flag -D_GLIBCXX_DEBUG (GCC) or on Visual C++ the flag 
+In particular if the GISMO_EXTRA_DEBUG option set to ON, then your application should be compiled with the compiler flag -D_GLIBCXX_DEBUG (GCC) or on Visual C++ the flag
 /D_SECURE_SCL=1 must be passed to the compiler.
 
 The reason is that when this option is set to ON, then the library is compiled using the debug version of the standard library. It is more likely that this is the problem if the function which is not found by the linker contains templates from the standard library (for instance std::vector).
@@ -174,19 +170,19 @@ Currently this is not possible. There are some solutions that may be implemented
 
 ==== I want to solve a linear least-squares problem. I constuct the matrix A and the right-hand side vector b. How to solve it ? ====
 
-As described in http://eigen.tuxfamily.org/dox-devel/group__LeastSquares.html, 
+As described in http://eigen.tuxfamily.org/dox-devel/group__LeastSquares.html,
 an overdetermined system of equations, say Ax = b, has no
 solutions. In this case, it makes sense to search for the vector x
 which is closest to being a solution, in the sense that the difference
-Ax - b is as small as possible. 
+Ax - b is as small as possible.
 There are many ways to get such a the solution:
 {{{
 
 // Using the QR decomposition (with column pivoting for accuracy)
-gsVector<T> x = A.colPivHouseholderQr().solve(b); 
+gsVector<T> x = A.colPivHouseholderQr().solve(b);
 
 // Using the QR decomposition  (with full pivoting for more accuracy - but slower)
-gsVector<T> x = A.fullPivHouseholderQr().solve(b); 
+gsVector<T> x = A.fullPivHouseholderQr().solve(b);
 
 // Using the SVD decomposition (most accurate method)
 gsVector<T> x = A.jacobiSvd(Eigen::ComputeThinU | Eigen::ComputeThinV).solve(b);
@@ -224,7 +220,7 @@ This is a bug of an older version of CMake. Please grab the latest CMake version
 
 Create a build folder. Inside this folder, call {{{CC=[compiler] CXX=[compiler++] cmake [PathToGismo]}}} where {{{[compiler]}}} and {{{[compiler++]}}} are your preferred compilers executables and {{{[PathToGismo]}}} is the (relative) path to your gismo-subversion folder. It could also be done by entering the cmake menu with ccmake . and going into the advanced mode, but it's preferred to do it with a new folder instead.
 
-GCC and clang are in the folder {{{/usr/bin}}}. 
+GCC and clang are in the folder {{{/usr/bin}}}.
 The Intel Compilers - if you suppossed to use it - are under {{{/opt/intel/compilers_and_libraries_xxxx.x.xxx/linux/bin/intel64/}}}. You may need to run the script for the paths before a build: {{{source /opt/intel/compilers_and_libraries_xxxx.x.xxx/linux/bin/compilervars.sh intel64}}}.
 If the Intel Compiler doesn't work, it could be a problem with the license file - found under {{{/opt/intel/licenses/network.lic}}}.
 
