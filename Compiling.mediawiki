@@ -1,8 +1,3 @@
-
-[[TOC(heading=Main menu, depth=2, public*)]]
-
-= '''Compiling''' =
-
 In this section we assume that you have successfully acquired the sources as described in [wiki:public/Downloads the downloads section].
 
 The compilation is tested daily on several systems (linux, Windows, OSX). However, if you experience a problem please report it in the mailing list gismo@ricam.oeaw.ac.at.
