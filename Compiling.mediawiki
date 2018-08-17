@@ -15,8 +15,8 @@ You can review the daily compilation results on:
 
 The current status of the compilation on linux and OSX and MS Windows is:
 
-<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img>https://api.travis-ci.org/gismo/gismo.png<\img><\a>
-<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img>https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true<\img><\a>
+<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img border="0" alt="travis" src="https://api.travis-ci.org/gismo/gismo.png"></a>
+<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img border="0" alt="appveyor" src="https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true></a>
 
 [Image:|link=].
 
