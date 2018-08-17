@@ -1,3 +1,5 @@
+__NOTOC__
+
 In this section we assume that you have successfully acquired the
 sources as described in [[Downloads|the downloads section]].
 
