@@ -1,6 +1,11 @@
 * [[About]]
 * [[Compiling|Compiling the code]]
+* [[Contributing]]
 * [[Downloads]]
 ** [[Downloads#obtaining-the-latest-code|Obtaining the latest code]]
 ** [[Downloads#docker-images|Docker images]]
+* [[Extensions]]
+* [[Plugins]]
 * [[Frequently-asked-questions|FAQ]]
+<!--Gallery-->
+* [http://gismo.github.io Code documentation]
