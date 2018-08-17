@@ -1,5 +1,5 @@
 * [[About]]
 * [[Compiling]]
 * [[Downloads]]
-  -[[Downloads#obtaining-the-latest-code]]
-* [[Downloads#docker-images]]
+** [[Downloads#obtaining-the-latest-code|Obtaining the latest code]]
+** [[Downloads#docker-images|Docker images]]
