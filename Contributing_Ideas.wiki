@@ -1,51 +1,35 @@
-[[PageOutline(3-5, , floated)]]
-[[TOC(heading=Main menu, depth=2, public*)]]
 
-== Ideas for contributing ==
+This page contains ideas for interested contributors that would like
+to get involved with the development of '''G+Smo'''.  You are mostly
+welcome to send your own ideas to [mailto:gismo@ricam.oeaw.ac.at the
+mailing list] ([https://list.ricam.oeaw.ac.at/lists/listinfo/gismo
+Subscribe]).
 
-This page contains ideas for interested contributors that would like to get involved with the development of '''G+Smo'''.
-You are mostly welcome to send your own ideas to [mailto:gismo@ricam.oeaw.ac.at the mailing list] ([https://list.ricam.oeaw.ac.at/lists/listinfo/gismo Subscribe]) or [irc://irc.freenode.net/G+Smo join us in the IRC channel #G+Smo] on [http://freenode.net Freenode].
 
+We group the ideas under 3 umbrellas.
 
-We group the ideas under 3 umbrellas. 
+* '''Extensions and plugins:''' This group regards the creation of a
+   link or interface between '''G+Smo''' and other open-source
+   software. This is done in G+Smo either by writing plugins for
+   third-party software (thus exporting functionality from G+Smo), or
+   by creating extensions that import functionality from or link to
+   other code. The general aim is to use '''G+Smo''' to provide CAD
+   data processing tools to the numerical simulation community and to
+   provide simulation tools to the world of geometric design.
 
-* '''Extensions and plugins'''
+* '''Efficiency and computation:''' This group collects ideas related
+     to computational mathematics.  The potential student is expected
+     to have a background in both mathematics and computer
+     programming.
 
-   This group regards the creation of a link or interface between
-   '''G+Smo''' and other open-source software. This is done in G+Smo
-   either by writing plugins for third-party software (thus exporting
-   functionality from G+Smo), or by creating extensions that import
-   functionality from or link to other code.
-   [[BR]]
-   The general aim is to use '''G+Smo''' to provide CAD data processing tools
-   to the numerical simulation community and to provide
-   simulation tools to the world of geometric design.
+* '''Web interface and file formats: ''' This group is about
+   developing components of a web-based front-end to '''G+Smo''', as
+   well as adding support for more file formats.
 
-* '''Efficiency and computation'''
-
-   This group collects ideas related to computational mathematics.
-   [[BR]]
-   The potential student is expected to have a background in both
-   mathematics and computer programming.
-
-* '''Web interface and file formats'''
-
-   This group is about developing components of a web-based front-end
-   to '''G+Smo''', as well as adding support for more  file formats.
-
-We do not tag the ideas with respect to difficulty. The reason is that
-each of these ideas can be turned into '''G+SoC''' projects of varying
-level of difficulty. The specific goals and tasks of each idea will be
-decided according to the profile of the student that will work on it.
-Get in touch with us to discuss and specify a competitive project suited to
-your profile!
-
-[[BR]][[BR]]
 === '''Connect and interface''' ===
-[[BR]]
 
 
-==== '''1. !ParaView plugin''' ====
+==== '''1. ParaView plugin''' ====
 
 [http://www.paraview.org ParaView] is an open-source data analysis and visualization
 application, built on top of the VTK library.  It is a standard tool
@@ -90,16 +74,15 @@ choosing one of several possible options to port the functionality in
 Python, and evaluate its pros and cons.
 
 The idea is to get '''G+Smo''' to ''speak'' the Unified Form Language
-(UFL). [https://pypi.python.org/pypi/UFL Python UFL] is a domain specific language for declaring finite
-element discretizations of variational forms. It offers a syntax which
-is close to mathematical notation that allows choosing finite element
-spaces and defining expressions for weak forms.  The task in this
-project is to extend the language to isogeometric function spaces,
-which are supported in '''G+Smo'''.
+(UFL). [https://pypi.python.org/pypi/UFL Python UFL] is a domain
+specific language for declaring finite element discretizations of
+variational forms. It offers a syntax which is close to mathematical
+notation that allows choosing finite element spaces and defining
+expressions for weak forms.  The task in this project is to extend the
+language to isogeometric function spaces, which are supported in
+'''G+Smo'''.
 
-[[BR]][[BR]]
 === '''Efficiency and computation''' ===
-[[BR]]
 
 ==== '''4. Half-edge mesh and B-rep data structures''' ====
 
@@ -143,7 +126,7 @@ framework, while improving the coverage by adding more tests when needed.
 ==== '''6. Parallelization''' ====
 
 This idea suggests the parallelization of time consuming parts of the
-code. 
+code.
 
 The first task that we should parallelize is the matrix generation of
 a discretized PDE.  This process is inheritly parallel, since it
@@ -153,22 +136,24 @@ of the local result to a global sparse matrix.
 
 Secondly, the solution of the resulting sparse linear system is a
 computationally expensive procedure that needs to be distributed to
-many processing units (CPUs or GPUs).  Open-source parallel linear system solver
-packages such as [http://crd-legacy.lbl.gov/~xiaoye/SuperLU SuperLU] or [http://faculty.cse.tamu.edu/davis/suitesparse.html sparsesuite] will be employed for this
-task.
-The efficiency and advantage of the parallel code will be demonstrated
-by a number of computationally demanding simulation examples.
-The parallel computing infrastructure is available for effective trial
-and testing of these ideas.
+many processing units (CPUs or GPUs).  Open-source parallel linear
+system solver packages such as
+[http://crd-legacy.lbl.gov/~xiaoye/SuperLU SuperLU] or
+[http://faculty.cse.tamu.edu/davis/suitesparse.html sparsesuite] will
+be employed for this task.
 
-[[BR]][[BR]]
+The efficiency and advantage of the parallel code will be demonstrated
+by a number of computationally demanding simulation examples.  The
+parallel computing infrastructure is available for effective trial and
+testing of these ideas.
+
+
 === '''Web interface and file formats''' ===
-[[BR]]
 
 
 ==== '''7. Web database of geometric models and benchmark simulation problems''' ====
 
-This project idea is inspired by other geometric model databases, such as 
+This project idea is inspired by other geometric model databases, such as
 [http://www.aimatshape.net/ontologies/shapes/viewmodels.jsp Aim@Shape repository] or [http://www.cc.gatech.edu/projects/large_models Georgia Tech's geometric models archive].
 It regards the setup of a web database of isogeometric spline geometry and simulation
 data.  The core task is the setup of a suitable web development toolkit (eg. Wt/Wt::Dbo, CppCMS/CppDB, or others) to support the web-site.
@@ -218,5 +203,6 @@ front-end, it would be useful to export formats including
 * The PNG or JPG image format
 * Povray ray tracer format
 
-A related task is to introduce data compression for the library's native XML format, in order to
-reduce the size of the XML files on the hard disk.
+A related task is to introduce data compression for the library's
+native XML format, in order to reduce the size of the XML files on the
+hard disk.
