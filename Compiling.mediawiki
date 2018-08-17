@@ -16,11 +16,9 @@ You can review the daily compilation results on:
 The current status of the compilation on linux and OSX and MS Windows is:
 
 <a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img border="0" alt="travis" src="https://api.travis-ci.org/gismo/gismo.png"></a>
-<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img border="0" alt="appveyor" src="https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true></a>
+<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img border="0" alt="appveyor" src="https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true></a>.
 
-[Image:|link=].
-
-> Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.
+{{tip|Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.}}
 
 == Prerequisites ==
 
@@ -36,7 +34,8 @@ As an example, on a clean Ubuntu installation, the packages g++, libstdc++ and l
 ** MacOSX
 
 * '''Configuration:''' [http://www.cmake.org/download CMake 2.8.8 or newer].
-  Note: On windows, it is recommended that during installation you choose to have the CMake tools added to your PATH environmental variable.
+
+{{note|On windows, it is recommended that during installation you choose to have the CMake tools added to your PATH environmental variable.}}
 
 * '''Compilers''' tested include recent versions of
 **  [https://gcc.gnu.org GNU GCC]
