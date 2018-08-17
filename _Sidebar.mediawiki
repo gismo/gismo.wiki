@@ -1,5 +1,5 @@
 * [[About]]
 * [[Compiling]]
 * [[Downloads]]
-  * Releases
-  * Packages
+  * [[Downloads#obtaining-the-latest-code]]
+  * [[Downloads#docker-images]]
