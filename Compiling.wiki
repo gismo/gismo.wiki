@@ -1,4 +1,4 @@
-[[PageOutline]]
+
 [[TOC(heading=Main menu, depth=2, public*)]]
 
 = '''Compiling''' =
@@ -7,14 +7,14 @@ In this section we assume that you have successfully acquired the sources as des
 
 The compilation is tested daily on several systems (linux, Windows, OSX). However, if you experience a problem please report it in the mailing list gismo@ricam.oeaw.ac.at.
 
-You can review the daily compilation results on: 
+You can review the daily compilation results on:
 - [https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable our CDash server]
 - [https://build.opensuse.org/package/show/home:filiatra/gismo the opensuse open build service]
 - [https://launchpad.net/~g+smo/+archive/ubuntu/upstream/+builds?build_text=&build_state=all Canonical PPA servers]
 The current status of the compilation on linux and OSX and MS Windows is: [[Image(https://api.travis-ci.org/gismo/gismo.png, link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]] [[Image(https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true, link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]].
 
 
-[[NoteBox(note, Short instructions: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.)]] 
+[[NoteBox(note, Short instructions: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.)]]
 
 == Prerequisites ==
 
@@ -22,15 +22,15 @@ The library uses standard C++ code and has minimal requirements. These are a C++
 
 As an example, on a clean Ubuntu installation, the packages g++, libstdc++ and libstdc++-dev are needed (as well as cmake, and possibly svn).
 
-* '''Operating systems:''' 
+* '''Operating systems:'''
   - MS Windows
   - Linux
   - MacOSX
 
-* '''Configuration:''' [http://www.cmake.org/download CMake 2.8.8 or newer]. 
+* '''Configuration:''' [http://www.cmake.org/download CMake 2.8.8 or newer].
   Note: On windows, it is recommended that during installation you choose to have the CMake tools added to your PATH environmental variable.
 
-* '''Compilers''' tested include recent versions of 
+* '''Compilers''' tested include recent versions of
   - [https://gcc.gnu.org GNU GCC]
   - MS Visual C++ 2010 or newer - Cost free versions [http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx Express] or [http://www.visualstudio.com/en-us/products/visual-studio-community-vs Community] are sufficient.
   - [http://clang.llvm.org Clang]
@@ -71,12 +71,12 @@ folder (in-source builds are disabled).
     ...
     [100%] Built
   }}}
-  
+
   After successful compilation a dynamic library is created in ./lib and
   executable example programs are output at the ./bin subdirectory of
   the build folder.
 
-  If Doxygen is available on your system, you can compile and open the Doxygen HTML pages by executing 
+  If Doxygen is available on your system, you can compile and open the Doxygen HTML pages by executing
   {{{
    $ cd my-build-folder
    $ make doc
@@ -103,7 +103,7 @@ folder (in-source builds are disabled).
     [100%] Built
   }}}
 
-  The procedure can also be carried out in the graphical environment of !QtCreator as outlined [http://doc.qt.io/qtcreator/creator-project-cmake.html here]. 
+  The procedure can also be carried out in the graphical environment of !QtCreator as outlined [http://doc.qt.io/qtcreator/creator-project-cmake.html here].
 
   After successful compilation a dynamic library is created in \lib and executable example programs are output at the \bin subdirectory of the build folder.
 
