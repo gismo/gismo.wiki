@@ -15,7 +15,7 @@ You can review the daily compilation results on:
 
 The current status of the compilation on linux and OSX and MS Windows is:
 
-[Image:https://api.travis-ci.org/gismo/gismo.png|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)] [Image:https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)].
+[Image:https://api.travis-ci.org/gismo/gismo.png|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable] [Image:https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable].
 
 > Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.
 
@@ -28,22 +28,22 @@ tools. In detai
 As an example, on a clean Ubuntu installation, the packages g++, libstdc++ and libstdc++-dev are needed (as well as cmake, and possibly svn).
 
 * '''Operating systems:'''
-  - MS Windows
-  - Linux
-  - MacOSX
+** MS Windows
+** Linux
+** MacOSX
 
 * '''Configuration:''' [http://www.cmake.org/download CMake 2.8.8 or newer].
   Note: On windows, it is recommended that during installation you choose to have the CMake tools added to your PATH environmental variable.
 
 * '''Compilers''' tested include recent versions of
-  - [https://gcc.gnu.org GNU GCC]
-  - MS Visual C++ 2010 or newer - Cost free versions [http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx Express] or [http://www.visualstudio.com/en-us/products/visual-studio-community-vs Community] are sufficient.
-  - [http://clang.llvm.org Clang]
-  - [https://software.intel.com/en-us/c-compilers Intel C++ compiler]
-  - [http://mingw-w64.org Mingw64]
+**  [https://gcc.gnu.org GNU GCC]
+**  MS Visual C++ 2010 or newer - Cost free versions [http://www.visualstudio.com/en-us/products/visual-studio-express-vs.aspx Express] or [http://www.visualstudio.com/en-us/products/visual-studio-community-vs Community] are sufficient.
+**  [http://clang.llvm.org Clang]
+**  [https://software.intel.com/en-us/c-compilers Intel C++ compiler]
+**  [http://mingw-w64.org Mingw64]
 
 * '''Recommended:'''
-   - [http://www.paraview.org/download Paraview] for visualization: '''G+Smo''' can produce Paraview files for visualization of geometric objects. These can be opened as soon as Paraview is installed on your system.
+ **  [http://www.paraview.org/download Paraview] for visualization: '''G+Smo''' can produce Paraview files for visualization of geometric objects. These can be opened as soon as Paraview is installed on your system.
 
 == Configuring and building ==
 
@@ -71,7 +71,7 @@ folder (in-source builds are disabled).
    $ mkdir my-build-folder
    $ cd my-build-folder
    $ cmake ../path-to/gismo
-    -- Build files have been written to: /path-to/my-build-folder
+  ** - Build files have been written to: /path-to/my-build-folder
    $ make
     ...
     [100%] Built
@@ -102,7 +102,7 @@ folder (in-source builds are disabled).
    > mkdir build-gismo
    > cd build-gismo
    > cmake ../path-to/gismo
-    -- Build files have been written to: /path-to/build-gismo
+  ** - Build files have been written to: /path-to/build-gismo
    > nmake
     ...
     [100%] Built
@@ -174,19 +174,19 @@ description of each option follows:
 
 The source tree consists of the following sub-folders:
 
-* '''src'''
-  Contains all source files. Code is partitioned into modules. Currently eleven modules are present as sub-folders:
-  - [wiki:public/Doxygen/Core      gsCore]
-  - [wiki:public/Doxygen/Matrix    gsMatrix]
-  - [wiki:public/Doxygen/HSplines  gsHSplines]
-  - [wiki:public/Doxygen/Nurbs     gsNurbs]
-  - [wiki:public/Doxygen/Modeling  gsModeling]
-  - [wiki:public/Doxygen/Assembler gsAssembler]
-  - [wiki:public/Doxygen/Solver    gsSolver]
-  - [wiki:public/Doxygen/Pde       gsPde]
-  - [wiki:public/Doxygen/Tensor    gsTensor]
-  - [wiki:public/Doxygen/IO        gsIO]
-  - [wiki:public/Doxygen/Utils     gsUtils]
+* '''src''' Contains all source files. Code is partitioned into
+  modules. Here are some modules which are present as sub-folders:
+**  [wiki:public/Doxygen/Core      gsCore]
+**  [wiki:public/Doxygen/Matrix    gsMatrix]
+**  [wiki:public/Doxygen/HSplines  gsHSplines]
+**  [wiki:public/Doxygen/Nurbs     gsNurbs]
+**  [wiki:public/Doxygen/Modeling  gsModeling]
+**  [wiki:public/Doxygen/Assembler gsAssembler]
+**  [wiki:public/Doxygen/Solver    gsSolver]
+**  [wiki:public/Doxygen/Pde       gsPde]
+**  [wiki:public/Doxygen/Tensor    gsTensor]
+**  [wiki:public/Doxygen/IO        gsIO]
+**  [wiki:public/Doxygen/Utils     gsUtils]
 
 * '''examples'''
   Examples of usage, small programs and tutorials.
