@@ -3,6 +3,7 @@
 An extension provides additional functionality that is disabled by
 default. Usually this functionality relies on third party libraries.
 
-[Extensions_OpenNurbs]]
+== OpenNurbs extension ==
 
-[Extensions_Parasolid]]
+
+== Parasolid extension ==

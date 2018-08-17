@@ -2,7 +2,7 @@
 * [[Compiling|Compiling the code]]
 * [[Contributing]]
 * [[Downloads]]
-** [[Downloads#obtaining-the-latest-code|Obtaining the latest code]]
+** [[Downloads#obtaining-the-latest-code|Obtaining the code]]
 ** [[Downloads#docker-images|Docker images]]
 * [[Extensions]]
 * [[Plugins]]

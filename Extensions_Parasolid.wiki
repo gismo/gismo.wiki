@@ -1,3 +1,0 @@
-== Parasolid extension ==
-
-..
