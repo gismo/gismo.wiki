@@ -15,7 +15,10 @@ You can review the daily compilation results on:
 
 The current status of the compilation on linux and OSX and MS Windows is:
 
-[Image:https://api.travis-ci.org/gismo/gismo.png|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable] [Image:https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable].
+<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img>https://api.travis-ci.org/gismo/gismo.png<\img><\a>
+<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img>https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true<\img><\a>
+
+[Image:|link=].
 
 > Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.
 
