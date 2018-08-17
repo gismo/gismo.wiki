@@ -133,40 +133,42 @@ The default value of each option is shown in the column on the right. A short
 description of each option follows:
 
 * CMAKE_BUILD_TYPE
-
-  Available values are the standard CMake build configurations: Debug, Release, RelWithDebInfo, MinSizeRel.
+  Available values are the standard CMake build configurations: Debug,
+  Release, RelWithDebInfo, MinSizeRel.
 
 * GISMO_COEFF_TYPE
-
-  The arithmetic type to be used for all computations. Available options include double, long double, float.
+  The arithmetic type to be used for all computations. Available
+  options include double, long double, float.
 
 * GISMO_EXTRA_DEBUG
-
-  If set to ON additional debugging tools are enabled during compilation. These include checked iterators for GCC and MSVC compilers and call stack back-trace printout when a runtime exception occurs.
+  If set to ON additional debugging tools are enabled during
+  compilation. These include checked iterators for GCC and MSVC
+  compilers and call stack back-trace printout when a runtime
+  exception occurs.
 
 * GISMO_BUILD_LIB
-
-  If enabled a dynamic library is created using GISMO_COEFF_TYPE arithmetic. A target for a static library named gismo_static is also created but not compiled by default.
+  If enabled a dynamic library is created using GISMO_COEFF_TYPE
+  arithmetic. A target for a static library named gismo_static is also
+  created but not compiled by default.
 
 * GISMO_BUILD_EXAMPLES
-
-  If enabled the programs in the examples folder are compiled, and executables are created in build-folder/bin.
+  If enabled the programs in the examples folder are compiled, and
+  executables are created in build-folder/bin.
 
 * GISMO_BUILD_AXL
-
   If enabled the plugin for Axel modeler is compiled (requires Axel).
 
 * GISMO_WITH_PSOLID
-
-  If enabled the extensions using functionalities of Parasolid geometric kernel are compiled.(requires Parasolid).
+  If enabled the extensions using functionalities of Parasolid
+  geometric kernel are compiled.(requires Parasolid).
 
 * GISMO_WITH_ONURBS
-
-  If enabled the extension for reading and writing of Rhinoceros' 3DM is compiled.
+  If enabled the extension for reading and writing of Rhinoceros' 3DM
+  is compiled.
 
 * CMAKE_INSTALL_PREFIX
-
-  The location for installation of the library, e.g. /usr/local on some Linux systems.
+  The location for installation of the library, e.g. /usr/local on
+  some Linux systems.
 
 == Source directory tree ==
 
