@@ -1,12 +1,13 @@
-[[TOC(heading=Main menu, depth=2, public*)]]
+__NOTOC
 
-= '''Contributing''' =
+We encourage contributions to the library. Contributing to '''G+Smo'''
+is very profitable for both the contributor and the library.
 
-We encourage contributions to the library. Contributing to '''G+Smo''' is very profitable for both the contributor and the library.
-
-We keep [[public/Contributing| a page of ideas of possible contributions]], where you could find one that is of your interest to implement. Nevertheless, you are mostly welcome to send your ideas to [mailto:gismo@ricam.oeaw.ac.at the mailing list] ([https://list.ricam.oeaw.ac.at/lists/listinfo/gismo Subscribe]) or [irc://irc.freenode.net/G+Smo join us in the IRC channel #G+Smo] on [http://freenode.net Freenode].
-
-
+We keep [[public/Contributing| a page of ideas of possible
+contributions]], where you could find one that is of your interest to
+implement. Nevertheless, you are mostly welcome to send your ideas to
+[mailto:gismo@ricam.oeaw.ac.at the mailing list]
+([https://list.ricam.oeaw.ac.at/lists/listinfo/gismo Subscribe]).
 
 
 == Feedback ==
@@ -129,8 +130,8 @@ If you forget, you get linking error
 `undefined reference to gismo::gsMyClass::myFunction()`
 which is quite hard to figure out in these circumstances.
 
-For templated functions, this keyword is not needed. However, if the templated class is partitioned in gsMyClass.h and gsMyClass.hpp files, an exported instance has to be added, this is the gsMyClass_.cpp file. In this situation the instantization and exporting is done by 
-{{{ 
+For templated functions, this keyword is not needed. However, if the templated class is partitioned in gsMyClass.h and gsMyClass.hpp files, an exported instance has to be added, this is the gsMyClass_.cpp file. In this situation the instantization and exporting is done by
+{{{
 #include <gsCore/gsTemplateTools.h>
 #include <gsMyModule/gsMyClass.h>
 #include <gsMyModule/gsMyClass.hpp>
@@ -154,24 +155,24 @@ public:
 
 public:
 
-    gsBSplineBasis() : Base() 
-    { 
+    gsBSplineBasis() : Base()
+    {
 
     }
 
     gsBSplineBasis( const KnotVectorType & KV, int p) : m_p(p), m_knots(KV)
-    { 
+    {
         if( ! check()  )
             gsWarn << "Warning: Insconsistent "<< *this<< "\n";
 
-        m_knots.set_degree(p); 
+        m_knots.set_degree(p);
     }
 }; //end class
 
 }// end namespace gismo
 }}}
 
-- Style settings for QtCreator, see [http://qt-project.org/doc/qtcreator-2.6/creator-indenting-code.html] 
+- Style settings for QtCreator, see [http://qt-project.org/doc/qtcreator-2.6/creator-indenting-code.html]
 
 - Style settings for Visual Studio, see [https://msdn.microsoft.com/en-us/library/7sffa753%28v=vs.100%29.aspx]
 

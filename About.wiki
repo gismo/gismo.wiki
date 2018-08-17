@@ -1,4 +1,4 @@
-= '''About G+Smo''' =
+__NOTOC__
 
 '''Geometry + Simulation Modules''' (in short, gismo) is a software
 framework which aims at providing a unified development framework
