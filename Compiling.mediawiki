@@ -1,19 +1,27 @@
-In this section we assume that you have successfully acquired the sources as described in [wiki:public/Downloads the downloads section].
+In this section we assume that you have successfully acquired the
+sources as described in [[Downloads|the downloads section]].
 
-The compilation is tested daily on several systems (linux, Windows, OSX). However, if you experience a problem please report it in the mailing list gismo@ricam.oeaw.ac.at.
+The compilation is tested daily on several systems (linux, Windows,
+OSX). However, if you experience a problem please report it in the
+mailing list gismo@ricam.oeaw.ac.at.
 
 You can review the daily compilation results on:
-- [https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable our CDash server]
-- [https://build.opensuse.org/package/show/home:filiatra/gismo the opensuse open build service]
-- [https://launchpad.net/~g+smo/+archive/ubuntu/upstream/+builds?build_text=&build_state=all Canonical PPA servers]
-The current status of the compilation on linux and OSX and MS Windows is: [[Image(https://api.travis-ci.org/gismo/gismo.png, link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]] [[Image(https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true, link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]].
 
+* [https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable our CDash server]
+* [https://build.opensuse.org/package/show/home:filiatra/gismo the opensuse open build service]
+* [https://launchpad.net/~g+smo/+archive/ubuntu/upstream/+builds?build_text=&build_state=all Canonical PPA servers]
 
-[[NoteBox(note, Short instructions: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.)]]
+The current status of the compilation on linux and OSX and MS Windows is:
+
+[[Image:https://api.travis-ci.org/gismo/gismo.png|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]] [[Image:https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]].
+
+> Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.
 
 == Prerequisites ==
 
-The library uses standard C++ code and has minimal requirements. These are a C++ compiler and the [http://www.cmake.org CMake] configuration tools. In detai
+The library uses standard C++ code and has minimal requirements. These
+are a C++ compiler and the [http://www.cmake.org CMake] configuration
+tools. In detai
 
 As an example, on a clean Ubuntu installation, the packages g++, libstdc++ and libstdc++-dev are needed (as well as cmake, and possibly svn).
 
