@@ -21,13 +21,10 @@ community and beyond.
 Continue reading in the [[About|About section]].
 
 
-<strong>See also <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Downloads#Downloads">downloading</a> and <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Compiling#Compiling">compiling</a>, <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen">documentation</a></strong>
+<strong>See also [[Downloads|downloading]] and [[Compiling|compiling]], [http://gismo.github.io documentation]</strong>
 
-<p style="clear: both"></p>
 
-----
-
-=== '''News''' ===
+== News ==
 
 * '''May 2018''' Workshop [[wiki:WikiStart/gs2018|"G+Smo Developer days 2018"]] takes place in Öckerö, Sweden.
 
@@ -49,7 +46,7 @@ Continue reading in the [[About|About section]].
 
 ----
 
-=== '''Communication and links''' ===
+== Communication and links ==
 
 * Mailing list: [mailto:gismo@ricam.oeaw.ac.at gismo(at)ricam.oeaw.ac.at] ([https://list.ricam.oeaw.ac.at/lists/listinfo/gismo Subscribe]).
 

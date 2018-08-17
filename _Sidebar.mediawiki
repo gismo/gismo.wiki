@@ -1,2 +1,5 @@
-[[Compiling]]
-[[Downloads]]
+* [[About]]
+* [[Compiling]]
+* [[Downloads]]
+  * Releases
+  * Packages
