@@ -1,4 +1,3 @@
-= '''G+Smo FAQ''' =
 
 ==== How can I cite G+Smo in a publication/presentation ? ====
 
@@ -216,7 +215,7 @@ fatal error C1041: cannot open program database ..; if multiple CL.EXE write to 
 
 This is a bug of an older version of CMake. Please grab the latest CMake version from http://www.cmake.org/download, uninstall the old CMake programs and re-configure with the new one.
 
-=== Changing used compiler (with cmake) ===
+==== Changing used compiler (with cmake) ====
 
 Create a build folder. Inside this folder, call {{{CC=[compiler] CXX=[compiler++] cmake [PathToGismo]}}} where {{{[compiler]}}} and {{{[compiler++]}}} are your preferred compilers executables and {{{[PathToGismo]}}} is the (relative) path to your gismo-subversion folder. It could also be done by entering the cmake menu with ccmake . and going into the advanced mode, but it's preferred to do it with a new folder instead.
 
