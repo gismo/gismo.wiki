@@ -13,13 +13,11 @@ You can review the daily compilation results on:
 * [https://build.opensuse.org/package/show/home:filiatra/gismo the opensuse open build service]
 * [https://launchpad.net/~g+smo/+archive/ubuntu/upstream/+builds?build_text=&build_state=all Canonical PPA servers]
 
-The current status of the compilation on linux and OSX and MS Windows is:
+The [https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable current status of the compilation] on linux and OSX and MS Windows is: [[https://api.travis-ci.org/gismo/gismo.png]] <img src="https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true">
 
-[[https://api.travis-ci.org/gismo/gismo.png|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable]]
-
-<a href="https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable" target="_blank"><img border="0" alt="appveyor" src="https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true></a>.
-
-{{tip|Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.}}
+<blockquote>
+Short version: Go to the source directory and type ''make''. G+Smo will build in the /build subfolder. Alternatively call cmake from the folder of your choice.
+</blockquote>
 
 == Prerequisites ==
 
@@ -177,8 +175,7 @@ description of each option follows:
 
 The source tree consists of the following sub-folders:
 
-* '''src''' Contains all source files. Code is partitioned into
-  modules. Here are some modules which are present as sub-folders:
+* '''src''' Contains all source files. Code is partitioned into modules. Here are some modules which are present as sub-folders:
 **  [wiki:public/Doxygen/Core      gsCore]
 **  [wiki:public/Doxygen/Matrix    gsMatrix]
 **  [wiki:public/Doxygen/HSplines  gsHSplines]
