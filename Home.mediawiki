@@ -20,9 +20,9 @@ open-source software to the forming isogeometric numerical simulation
 community and beyond.
 Continue reading in the [[About|About section]].
 
-
+<blockquote>
 <strong>See also [[Downloads|downloading]] and [[Compiling|compiling]], [http://gismo.github.io documentation]</strong>
-
+</blockquote>
 
 == News ==
 
