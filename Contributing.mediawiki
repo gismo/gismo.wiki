@@ -1,4 +1,4 @@
-__NOTOC
+__NOTOC__
 
 We encourage contributions to the library. Contributing to '''G+Smo'''
 is very profitable for both the contributor and the library.
