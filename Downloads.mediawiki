@@ -7,7 +7,10 @@ The latest revision is available as a zip file:
 
 '''[https://github.com/gismo/gismo/archive/stable.zip]'''
 
-Compilation status: [[Image(https://api.travis-ci.org/filiatra/gismo.png, link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]] [[Image(https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true, link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)]] [[Image(https://scan.coverity.com/projects/7344/badge.svg, link=https://scan.coverity.com/projects/filiatra-gismo)]]
+Compilation status: 
+[[https://api.travis-ci.org/filiatra/gismo.png|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable]]
+[[https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true|link=https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable]]
+[[https://scan.coverity.com/projects/7344/badge.svg|link=https://scan.coverity.com/projects/filiatra-gismo]]
 
 Obtain the latest revision from [https://github.com/gismo/gismo GitHub].
 
