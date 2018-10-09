@@ -47,7 +47,7 @@ isogeometric analysis before adopting FEA practices.
 
 <table align="left" border="0">
     <tr>
-      <td valign="top">
+      <td valign="top"> <!-- TODO: This tag gets border from CSS -->
         <ul>
           <li>
             <strong>Current Developers</strong>
