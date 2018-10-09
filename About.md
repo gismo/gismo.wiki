@@ -216,12 +216,17 @@ See [Frequently Asked Questions](https://www.mozilla.org/MPL/2.0/FAQ.html) regar
 ## Funding
 
 The project is supported primarily by the Austrian National
-Research Network [**Geometry + Simulation**](http://www.gs.jku.at).
+Research Network [**Geometry + Simulation**][gismo].
 
 It has received contributions from the
-[**EXAMPLE**](http://www.ag.jku.at/example) and [**MOTOR**](http://motor-project.eu) projects, funded by the
+[**EXAMPLE**][example] and [**MOTOR**][motor] projects, funded by the
 European Union.
 
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg"      height="120" title="G+S"    >](http://gs.jku.at)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/example_logo.png" height="120" title="EXAMPLE">](http://www.ag.jku.at/example)  
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg"   height="80"  title="MOTOR"  >](http://motor-project.eu)
+[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg"      height="120" title="G+S"    >][gismo]
+[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/example_logo.png" height="120" title="EXAMPLE">][example]
+[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg"   height="80"  title="MOTOR"  >][motor]
+
+<!-- Refernces -->
+[gismo]: http://www.gs.jku.at "G+S"
+[example]: http://www.ag.jku.at/example "EXAMPLE"
+[motor]: http://motor-project.eu "MOTOR"
