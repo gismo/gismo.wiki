@@ -1,8 +1,6 @@
 <!-- References -->
 [gismo]: http://gs.jku.at "G+Smo"
 
-Overview
----
 [<img align="left" src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d_256.png">](http://gs.jku.at/gismo/wiki/public/Gallery)
 G+Smo (Geometry + Simulation Modules, pronounced "gismo") is a new
 open-source C++ library that brings together mathematical tools for
