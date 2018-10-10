@@ -106,7 +106,7 @@ $ firefox doc/html/index.html
 #### Visual Studio Community 2017 _for Windows and macOS:_
 Click on ***File***, ***Open*** -> ***Open from Source Control***, the **Team Explorer - Connect** Window will be shown. 
 Under ***Local Git Repositories*** click on ***Clone***, enter `https://github.com/gismo/gismo.git` for the URL to the 
-Git repo, disable *Recursively Clone Submodules* and you can clone the repositorie to your local machine. After this, 
+Git repo, **disable *Recursively Clone Submodules*** and you can clone the repositorie to your local machine. After this, 
 Visual Studio opens the project and starts with the CMake process.
 
 In the **CMake** menuitem, that will be shown now, you can select what you want to build and change the settings. On the 
