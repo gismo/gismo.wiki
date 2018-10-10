@@ -34,8 +34,8 @@ News
 * **Nov. 2015** Workshop "G+Smo Developer days" takes place in Linz, Austria [in connection with the MOTOR project](http://motor-project.eu/2015/11/gsmo-developer-days-2015/).
 * **Oct. 2015** The library is now available for installation in Gentoo Linux, [[find out how to install|wiki:WikiStart/news#GentooLinux]].
 * **Sep. 2015** The library is now available for installation via [APT](https://wiki.debian.org/apt-get) in Ubuntu/Debian, [[find out how|wiki:WikiStart/news#UbuntuDebianrepository]].
-* **Aug. 2015** Release 0.8.1 Alpha is launched, see [[the downloads section|wiki:public/Downloads]].
-* **Dec. 2014** Release 0.8 Alpha is launched, see [[the downloads section|wiki:public/Downloads]].
+* **Aug. 2015** Release 0.8.1 Alpha is launched, see [[the downloads section|Downloads]].
+* **Dec. 2014** Release 0.8 Alpha is launched, see [[the downloads section|Downloads]].
 
 Communication and links
 ---
