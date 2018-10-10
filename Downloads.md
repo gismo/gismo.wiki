@@ -9,9 +9,9 @@ The latest revision is available as a zip file:
 **https://github.com/gismo/gismo/archive/stable.zip**
 
 Compilation status: 
-[![](https://api.travis-ci.org/gismo/gismo.png)](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
-[![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true)](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
-[![](https://scan.coverity.com/projects/7344/badge.svg)](https://scan.coverity.com/projects/filiatra-gismo)
+[![](https://api.travis-ci.org/gismo/gismo.png "travis-ci.org")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
+[![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true "appveyor.com")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
+[![](https://scan.coverity.com/projects/7344/badge.svg "coverity.com")](https://scan.coverity.com/projects/filiatra-gismo)
 
 A better way to obtain the latest revision from [​GitHub][github] and additionally have the convinience to receive updates of the code is to use Git or SVN. On **Linux**/**macOS**, you may checkout the latest revision using
 * Subversion: `svn co https://github.com/gismo/gismo/trunk gismo`
