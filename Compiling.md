@@ -40,18 +40,12 @@ environmental variable.
 * **Compilers** tested include recent versions of:
   * [GNU GCC](https://gcc.gnu.org "gcc.gnu.org")
   * MS Visual C++ 2010 or newer
-    * free [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/us/downloads "All downloads -> Tools for Visual Studio 2017")
-      * from Workloads
-        * Visual C++ build tools
-      * from Individual components
-        * Visual C++ tools for CMake
-    * free [Visual Studio Community 2017](https://visualstudio.microsoft.com/us/vs/ "visualstudio.microsoft.com") for both, 
-      Windows and macOS
-      * from Workloads
-        * Desktop development with C++
-      * from Individual components
-        * Git for Windows
-        * GithHub extension for Visual Studio
+    * free [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/us/downloads "All downloads -> Tools for Visual Studio 2017")\
+      from Workloads **Visual C++ build tools**\
+      from Individual components **Visual C++ tools for CMake**
+    * free [Visual Studio Community 2017](https://visualstudio.microsoft.com/us/vs/ "visualstudio.microsoft.com") for both, Windows and macOS\
+      from Workloads **Desktop development with C++**\
+      from Individual components **Git for Windows** and **GithHub extension for Visual Studio**
   * [Clang](http://clang.llvm.org "clang.llvm.org")
   * [Intel C++ compiler](https://software.intel.com/en-us/c-compilers "software.intel.com")
   * [Mingw64](http://mingw-w64.org "mingw-w64.org")
