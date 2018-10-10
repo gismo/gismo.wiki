@@ -4,7 +4,7 @@
 ** [[Downloads#obtaining-the-latest-code|Obtaining the code]]
 ** [[Downloads#docker-images|Docker images]]
 * [[Compiling|Compiling the code]]
-** [[Compiling#Prerequisites|Prerequisites]]
+** [[Compiling#prerequisites|Prerequisites]]
 ** [[Compiling#Configuring-and-building|Configuring]]
 ** [[Compiling#Configuration-options|CMake options]]
 * [[Extensions]]
