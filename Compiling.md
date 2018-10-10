@@ -35,7 +35,8 @@ as *cmake*, and possibly *svn*).
 * **Configuration:** [CMake 2.8.8 or newer](http://www.cmake.org/download "cmake.org")
 
 > Note: On Windows, it is recommended that during installation you choose to have the CMake tools added to your `PATH` 
-environmental variable.
+environmental variable.\
+If you use Visual Studio 2017 (or newer) or [CLion](https://www.jetbrains.com/clion/), you may not need to install CMake cause it's bundled with this IDEs.
 
 * **Compilers** tested include recent versions of:
   * [GNU GCC](https://gcc.gnu.org "gcc.gnu.org")
