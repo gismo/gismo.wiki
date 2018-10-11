@@ -13,7 +13,7 @@
 ** [[Plugins#axel-plugin|Axel]]
 ** [[Plugins#paraview-plugin|Paraview]]
 * [[Contributing]]
-** [[Contributing_ideas| Project ideas]]
+** [[Contributing-Ideas| Project ideas]]
 ** [[Contributing#code-style-and-formatting|Code formatting]]
 * [[Frequently-asked-questions|FAQ]]
 <!--Gallery-->
