@@ -34,7 +34,7 @@ There are the following four types of files in G+Smo.
 * `gsFilename.h` file should contain function *declarations*, Doxygen documentation 
 and, possibly, definitions of *very short* inline functions
 
-    ```objectivec
+    ```cpp
     /** @file ... */
     #pragma once
     #include <gsWhereIFindIt/gsWhateverINeed.h>
@@ -75,7 +75,7 @@ and, possibly, definitions of *very short* inline functions
 
 * `gsFilename.cpp` file contains the *definitions* (i.e., the bodies) of the *non-templated* functions declared in `gsFilename.h`
 
-    ```objectivec
+    ```cpp
     /** @file ... */
     #include <gsWhereIFindIt/gsWhateverINeed.h>
     #include <gsMyFolder/gsFilename.h>
@@ -92,7 +92,7 @@ and, possibly, definitions of *very short* inline functions
 * `gsFilename.hpp` file contains the *definitions* of the *templated* 
 functions declared in the `gsFilename.h`
 
-    ```objectivec
+    ```cpp
     #include <gsMyFolder/gsFilename.h> // Only for syntax highlighting in Qtcreator, as during compilation, this file is included by the gsFilename.h
     namespace gismo
     {
@@ -107,7 +107,7 @@ functions declared in the `gsFilename.h`
 * `gsFilename_.cpp` file consists of explicit template instantiations, that are 
 explorted to the dynamic library. This is done by a macro so that it is platform 
 independent.
-    ```objectivec
+    ```cpp
     /** @file ... */
     #include <gsWhereIFindIt/gsWhateverINeed.h>
     #include <gsMyFolder/gsFilename.hpp>
@@ -122,7 +122,7 @@ independent.
 #### Pitfalls
 
 If your non-templated class has definitions in the `gsMyClass.cpp` file, you need to export it to allow the users call its public functions. This you do by adding `GISMO_EXPORT` in `gsMyClass.h`:
-```objectivec
+```cpp
 class GISMO_EXPORT gsMyClass
 {
 void helloWorld();
@@ -133,7 +133,7 @@ void helloWorld();
 If you forget, you get linking error `undefined reference to gismo::gsMyClass::myFunction()` which is quite hard to figure out in these circumstances.
 
 For templated functions, this keyword is not needed. However, if the templated class is partitioned in `gsMyClass.h` and `gsMyClass.hpp` files, an exported instance has to be added, this is the `gsMyClass_.cpp` file. In this situation the instantization and exporting is done by
-```objectivec
+```cpp
 #include <gsCore/gsTemplateTools.h>
 #include <gsMyModule/gsMyClass.h>
 #include <gsMyModule/gsMyClass.hpp>
@@ -145,7 +145,7 @@ CLASS_TEMPLATE_INST gsMyClass<real_t>;
 
 The export attribute is now hidden in `CLASS_TEMPLATE_INST`.
 
-```objectivec
+```cpp
 namespace gismo
 {
 
