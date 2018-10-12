@@ -1,13 +1,22 @@
-[[TOC(heading=Main menu, depth=2, public*)]]
+In the following we demonstrate some features of the library, developed within the [NFN Geometry + Simulation](http://gs.jku.at).
 
-= '''Gallery''' =
-
-In the following we demonstrate some features of the library, developed within the [http://gs.jku.at NFN Geometry + Simulation].
-
-== Domain parameterization ==
+## Domain parameterization
 
 The parameterization of surfaces described by their boundary curves is a common process in computer-aided design.
 For IGA, the ability to obtain exact, non-singular parameterizations of not only surfaces but also volumes and bulks is a prerequisite.
+
+---
+
+<table width="350px">
+  <caption align="bottom">
+    The Geometry + Simulation logo represented as a multi-patch trivariate cubic spline domain.<br>
+    The multipatch model consists of 31 volumetric tensor-product B-spline patches.<br>
+    For a live WebGL demo <a href=http://gs.jku.at/gs_gismo.shtml>click here</a>
+  </caption>
+  <tr align=center>
+    <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/attachment/wiki/public/Gallery/g_plus_s_3d.png"><img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d.png" width="300px"/></a>
+  </tr>
+</table>
 
 {{{#!imagebox
 The Geometry + Simulation logo represented as a multi-patch trivariate cubic spline domain.
