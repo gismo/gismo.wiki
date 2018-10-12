@@ -5,109 +5,144 @@ In the following we demonstrate some features of the library, developed within t
 The parameterization of surfaces described by their boundary curves is a common process in computer-aided design.
 For IGA, the ability to obtain exact, non-singular parameterizations of not only surfaces but also volumes and bulks is a prerequisite.
 
----
+***
 
-<table width="350px">
-  <caption align="bottom">
-    The Geometry + Simulation logo represented as a multi-patch trivariate cubic spline domain.<br>
-    The multipatch model consists of 31 volumetric tensor-product B-spline patches.<br>
+<table>
+  <caption align="top">
+    <p>The Geometry + Simulation logo represented as a multi-patch trivariate cubic spline domain.</p>
+    <p>The multipatch model consists of 31 volumetric tensor-product B-spline patches.</p>
     For a live WebGL demo <a href=http://gs.jku.at/gs_gismo.shtml>click here</a>
   </caption>
+  <tr align=center><td>
+    <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/attachment/wiki/public/Gallery/g_plus_s_3d.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d.png" width="400px"/>
+    </a>
+  </td></tr>
+</table>
+
+***
+
+<table>
+  <caption align="top">
+    <p>Left: Parameter lines of a regular parameterization of Austria with THB-splines</p>
+    <p>Right: THB-mesh of a domain representing the (rotated) state of Indiana.</p>
+    <p>Adaptively refined THB-splines allow a high resolution in areas with many details, 
+    as well as a coarse representation of straight parts of the boundary.</p>
+    <a href="http://www.sciencedirect.com/science/article/pii/S0167839615000370">Falini et. al.</a>, 
+    <a href="http://www.gs.jku.at/pubs/domainParameterization.pdf">tech. report</a>
+  </caption>
   <tr align=center>
-    <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/attachment/wiki/public/Gallery/g_plus_s_3d.png"><img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d.png" width="300px"/></a>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/austria.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/austria.png" width="300px"/>
+    </a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/indiana_THB_mesh_BW.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/indiana_THB_mesh_BW.png" width="300px"/>
+    </a></td>
   </tr>
 </table>
 
-{{{#!imagebox
-The Geometry + Simulation logo represented as a multi-patch trivariate cubic spline domain.
+***
 
-The multipatch model consists of 31 volumetric tensor-product B-spline patches.
+<table>
+  <caption align="top">
+    <p>Four examples showing parameterization of Multi-Patch domains for Isogeometric Analysis using Patch Adjacency Graphs.</p>
+    <a href="http://www.sciencedirect.com/science/article/pii/S0010448516300483">Buchegger et. al.</a>, 
+    <a href="http://www.gs.jku.at/pubs/NFNreport44.pdf">tech. report</a>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Jet.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Jet.png" width="300px"/>
+    </a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Hammer.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Hammer.png" width="300px"/>
+    </a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Muffin.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Muffin.png" width="300px"/>
+    </a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Car.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/Param-Car.png" width="300px"/>
+    </a></td>
+  </tr>
+</table>
 
-For a live WebGL demo [http://gs.jku.at/gs_gismo.shtml click here]
+## Fitting
 
-[[Image(g_plus_s_3d.png, 300px)]]
-}}}
+<table>
+  <caption align="top">
+    The THB-spline surface and control grid obtained by fitting of point data measured from a turbine blade.
+  </caption>
+  <tr align=center><td>
+    <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/af01_zoom_front.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/af01_zoom_front.png" width="240px"/>
+    </a>
+  </td></tr>
+</table>
 
-{{{#!imagebox
-Left: Parameter lines of a regular parameterization of Austria with THB-splines
+***
 
-Right: THB-mesh of a domain representing the (rotated) state of Indiana.
+<table>
+  <caption align="top">
+    <p>The surface obtained by fitting point data using the standard B-spline technology often suffers from oscillations (left).</p>
+    This problem can be solved using THB-splines (right) <a href="http://www.sciencedirect.com/science/article/pii/S1524070314000241">Kiss et al.</a>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/osc_zoom_04.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/osc_zoom_04.png" width="240px"/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/no_osc_zoom_04.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/no_osc_zoom_04.png" width="240px"/></a></td>
+  </tr>
+</table>
 
- Adaptively refined THB-splines allow a high resolution in areas with many details, as well as a coarse representation of straight parts of the boundary
+***
 
-[http://www.sciencedirect.com/science/article/pii/S0167839615000370 Falini et. al.], [http://www.gs.jku.at/pubs/domainParameterization.pdf tech. report]
+<table>
+  <caption align="top">
+    <p>The animations shows different interpolation of a function representing a steep cliff along a parametrized curve using HLR and prescribed refinement.</p>
+    <p>As time progress the number of refinement levels is increased, from 0 to 11. The oscillations are caused by the choice of the interpolation points: a fixed number per mesh element.</p>
+    <a href=http://www.sciencedirect.com/science/article/pii/S0167839615000801">Bressan et. al.</a>, 
+    <a href="http://www.gs.jku.at/pubs/NFNreport23.pdf">tech. report</a>
+  </caption>
+  <tr align=center><td>
+    <a href="https://www.youtube.com/embed/jRWgjemHsig?autoplay=0">
+    <img src="https://img.youtube.com/vi/jRWgjemHsig/0.jpg" width="420" height="315"/></a>
+    </iframe>
+  </td></tr>
+</table>
 
-[[Image(austria.png, height=200px)]][[Image(indiana_THB_mesh_BW.png, height=200px)]]
-}}}
+## Solving PDEs
 
-{{{#!imagebox
-Four examples showing parameterization of Multi-Patch domains for Isogeometric Analysis using Patch Adjacency Graphs.
+<table>
+  <caption align="top">
+    <p>Isogeometric Analysis on a 2D turbline blade.</p>
+    From M.Sc. thesis "Isogeometric Analysis for Compressible Flows with Application in Turbomachinery" <a href="http://repository.tudelft.nl/view/ir/uuid%3A0570c58a-4366-4fee-8ceb-73808529fd2d">Jaeschke, A.M.</a>, TU Delft
+  </caption>
+  <tr align=center><td>
+    <a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/turbine_blade.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/turbine_blade.jpg" width="480px"/>
+    </a>
+  </td></tr>
+</table>
 
-[http://www.sciencedirect.com/science/article/pii/S0010448516300483 Buchegger et. al.], [http://www.gs.jku.at/pubs/NFNreport44.pdf tech. report]
+***
 
-[[Image(Param-Jet.png, height=300px)]] [[Image(Param-Hammer.png, height=300px)]]
-[[Image(Param-Muffin.png, height=300px)]] [[Image(Param-Car.png, height=150px)]]
-}}}
+<table>
+  <caption align="top">
+    <p>A G-shaped volume domain. We solve a diffusion problem with adaptively refined THB-splines.</p>
+    <p>The color corresponds to the value of the solution of the problem. Four levels of adaptive refinement are used here.</p>
+    <p>The refinement is driven by a residual error estimator and is concentrated to the regions of activity of the solution.</p>
+    The parametric element mesh with elements are colored according to the hierarchical level of refinement. Giannelli et al. 
+    <a href="http://gs.jku.at/pubs/NFNreport30.pdf">tech. report</a>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gshaped_phys.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gshaped_phys.png" width="360px"/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gshaped_elements.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gshaped_elements.png" width="360px"/></a></td>
+  </tr>
+</table>
 
-== Fitting ==
-..
-
-{{{#!imagebox
-The THB-spline surface and control grid obtained by fitting of point data measured from a turbine blade.
-
-[[Image(af01_zoom_front.png , height=240px)]]
-}}}
-
-{{{#!imagebox
-The surface obtained by fitting point data using the standard B-spline technology often suffers from oscillations (left). 
-
-This problem can be solved using THB-splines (right)
-[http://www.sciencedirect.com/science/article/pii/S1524070314000241 Kiss et al.]
-
-[[Image(osc_zoom_04.png, height=240px)]][[Image(no_osc_zoom_04.png, height=240px)]]
-}}}
-
-
-{{{#!imagebox
-The animations shows different interpolation of a function representing a steep cliff along a parametrized curve using HLR and prescribed refinement.
-
-As time progress the number of refinement levels is increased, from 0 to 11. The oscillations are caused by the choice of the interpolation points: a fixed number per mesh element.
-
-[http://www.sciencedirect.com/science/article/pii/S0167839615000801 Bressan et. al.], [http://www.gs.jku.at/pubs/NFNreport23.pdf tech. report]
-
-{{{
-#!html
- <iframe width="420" height="315"
-src="https://www.youtube.com/embed/jRWgjemHsig?autoplay=0">
-</iframe> 
-}}}
-
-}}}
-
-== Solving PDEs ==
-
-..
-
-{{{#!imagebox
-
-Isogeometric Analysis on a 2D turbline blade.
-
-From M.Sc. thesis "Isogeometric Analysis for Compressible Flows with Application in Turbomachinery" [http://repository.tudelft.nl/view/ir/uuid%3A0570c58a-4366-4fee-8ceb-73808529fd2d Jaeschke, A.M.], TU Delft
-
-[[Image(turbine_blade.jpg, height=240px)]]
-}}}
-
-{{{#!imagebox
-A G-shaped volume domain. We solve a diffusion problem with adaptively refined THB-splines. 
-
-The color corresponds to the value of the solution of the problem. Four levels of adaptive refinement are used here. 
-
-The refinement is driven by a residual error estimator and is concentrated to the regions of activity of the solution.
-
-The parametric element mesh with elements are colored according to the hierarchical level of refinement. Giannelli et al. [http://gs.jku.at/pubs/NFNreport30.pdf tech. report]
-
-[[Image(gshaped_phys.png, height=240px)]][[Image(gshaped_elements.png, height=240px)]]
-}}}
+***
+<!--
 
 {{{#!imagebox
 Mesh grading for isogeometric analysis [http://www.sciencedirect.com/science/article/pii/S0898122115001066 Langer et al.]
@@ -207,3 +242,5 @@ the last picture shows the mesh after six levels of adaptive refinement. (Floria
 [[Image(FlowPassage-Pressure.png, height=300px)]] [[Image(FlowPassage-Velocity.png, height=300px)]] 
 [[Image(FlowPassage-Streamlines.png, height=300px)]] [[Image(FlowPassage-Mesh.png, height=300px)]]
 }}}
+
+-->
