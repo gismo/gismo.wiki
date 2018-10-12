@@ -105,7 +105,6 @@ For IGA, the ability to obtain exact, non-singular parameterizations of not only
   <tr align=center><td>
     <a href="https://www.youtube.com/embed/jRWgjemHsig?autoplay=0">
     <img src="https://img.youtube.com/vi/jRWgjemHsig/0.jpg" width="420" height="315"/></a>
-    </iframe>
   </td></tr>
 </table>
 
