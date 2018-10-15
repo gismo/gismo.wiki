@@ -27,9 +27,9 @@ Continue reading in the [[About section|About]].
 
 News
 ---
-* **May 2018** Workshop [[G+Smo Developer days 2018|gs2018]] takes place in Öckerö, Sweden.
+* **May 2018** Workshop [[G+Smo Developer days 2018|G-Smo-developer-days-2018]] takes place in Öckerö, Sweden.
 * **Nov. 2017** G+Smo tutorial presented at the [ARCADES School](http://arcades-network.eu/index.php/event/athens-school) taking place in Athens, Greece.
-* **Feb. 2017** Workshop [[G+Smo Developer days 2017|gs2017]] takes place in TU Delft, Netherlands [in connection with the MOTOR project](http://motor-project.eu).
+* **Feb. 2017** Workshop [[G+Smo Developer days 2017|G-Smo-developer-days-2017]] takes place in TU Delft, Netherlands [in connection with the MOTOR project](http://motor-project.eu).
 * **Dec. 2015** The funding of FWF National Research Network [Geometry + Simulation][gismo], which is a driving force behind G+Smo, has been extended for the years 2016-2020.
 * **Nov. 2015** Workshop "G+Smo Developer days" takes place in Linz, Austria [in connection with the MOTOR project](http://motor-project.eu/2015/11/gsmo-developer-days-2015/).
 * **Oct. 2015** The library is now available for installation in Gentoo Linux, [[find out how to install|news#gentoo-linux]].
