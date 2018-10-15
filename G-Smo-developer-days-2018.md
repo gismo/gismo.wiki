@@ -5,7 +5,7 @@
 The G+Smo developers days will take place in Öckerö, from Monday 7th May at 14:00 until Wednesday 9th afternoon.
 
 
-[[Previous event in 2017|gs2017]]
+[[Previous event in 2017|G-Smo-developer-days-2017]]
 
 
 ## Schedule
