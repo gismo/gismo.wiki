@@ -141,105 +141,157 @@ For IGA, the ability to obtain exact, non-singular parameterizations of not only
 </table>
 
 ***
-<!--
 
-{{{#!imagebox
-Mesh grading for isogeometric analysis [http://www.sciencedirect.com/science/article/pii/S0898122115001066 Langer et al.]
+<table>
+  <caption align="top">
+    <p>Mesh grading for isogeometric analysis <a href="http://www.sciencedirect.com/science/article/pii/S0898122115001066">Langer et al.</a></p>
+    <p>Isogeometric solution with an interior point singularity</p>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/CubeIntSing.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/CubeIntSing.jpg" height=240px/></a></td>
+  </tr>
+</table>
 
-Isogeometric solution with an interior point singularity
+<table>
+  <caption align="top">
+    <p>3D Heart-shaped domain with a singularity on curved boundaries</p>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/heart_graded.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/heart_graded.jpg" height=240px/></a></td>
+  </tr>
+</table>
 
-[[Image(CubeIntSing.jpg, height=240px)]]
+***
 
-3D Heart-shaped domain with a singularity on curved boundaries,
+<table>
+  <caption align="top">
+    <p>Solution of a heat equation on jigsaw puzzle with zero source function and fixed boundary conditions</p>
+    <a href="http://www.sciencedirect.com/science/article/pii/S0167839615000370">Falini et al.</a>, 
+    <a href="http://www.gs.jku.at/pubs/domainParameterization.pdf">tech. report</a>.
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/puzzle0.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/puzzle0.jpg" height=240px/></a></td> 
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/puzzle1.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/puzzle1.jpg" height=240px/></a></td> 
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/puzzle2.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/puzzle2.jpg" height=240px/></a></td>
+  </tr>
+</table>
 
-[[Image(heart_graded.jpg, height=240px)]]
-}}}
+***
 
-{{{#!imagebox
-Solution of a heat equation on jigsaw puzzle with zero source function and fixed boundary conditions
-[http://www.sciencedirect.com/science/article/pii/S0167839615000370 Falini et al.], [http://www.gs.jku.at/pubs/domainParameterization.pdf tech. report]. 
+<table>
+  <caption align="top">
+    <p>We solve the Poisson Equation on a triangle domain with three patches in the new basis of multipatch B-splines with enhanced smoothness (MPBES).</p>
+    <p>The first picture shows the domain and the exact solution, the second picture compares the derivative of the numerical solutions that are achieved
+       using C^0^ multipatch (on the left) and the new MPBES (on the right).
+       <a href="http://www.ag.jku.at/pubs/2015bjm.pdf">Buchegger et al.</a></p>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TrianglePatchesAndSolution.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TrianglePatchesAndSolution.png" height=240px/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TriangleMesh.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TriangleMesh.png" height=240px/></a></td>
+  </tr>
+</table>
 
-[[Image(puzzle0.jpg, height=240px)]] [[Image(puzzle1.jpg, height=240px)]] [[Image(puzzle2.jpg, height=240px)]]
-}}}
-
-{{{#!imagebox
-
-We solve the Poisson Equation on a triangle domain with three patches in the new basis of multipatch B-splines with enhanced smoothness (MPBES).
-
-The first picture shows the domain and the exact solution, the second picture compares the derivative of the numerical solutions that are achieved
-using C^0^ multipatch (on the left) and the new MPBES (on the right).
-[http://www.ag.jku.at/pubs/2015bjm.pdf Buchegger et al.]
-
-[[Image(TrianglePatchesAndSolution.png, height=240px)]] [[Image(TriangleMesh.png, height=240px)]]
-}}}
-
-{{{#!imagebox
+<table>
+  <caption align="top">
 
 Poisson Equation solving on a tunnel-shaped domain with ten patches with MPBES using adaptive refinement.
 
 The first picture shows the domain and the exact solution, the second picture shows the mesh after seven adaptive refinement steps.
-[http://www.ag.jku.at/pubs/2015bjm.pdf Buchegger et al.]
+<a href="http://www.ag.jku.at/pubs/2015bjm.pdf Buchegger et al.</a>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TunnelPatchesAndSolution.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TunnelPatchesAndSolution.png" height=240px/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TunnelMesh.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/TunnelMesh.png" height=240px/></a></td>
+  </tr>
+</table>
 
-[[Image(TunnelPatchesAndSolution.png, height=240px)]] [[Image(TunnelMesh.png, height=240px)]]
-}}}
+<table>
+  <caption align="top">
+    <p>Vector field visualization using line integral convolution. First two images show a scalar field in addition, the last two fields show results of a linear elasticity equation. 
+       Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
+       http://motor-project.eu
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/lic-collage.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/lic-collage.jpg" height=500px/></a></td>
+  </tr>
+  <caption align="bottom">
+    Lohfink, Garth – TU Kaiserslautern – http://vis.uni-kl.de
+  </caption>
+</table>
 
-{{{#!imagebox
+***
 
-Vector field visualization using line integral convolution. First two images show a scalar field in addition, the last two fields show results of a linear elasticity equation. 
-Accessible in class gsRender for 3D NURBS and 3D B-Splines.
+<table>
+  <caption align="top">
+    <p>Surface visualization. Pictures on the right show different modi: All outer surfaces, UV-surface, UW-surface, VW-surface.
+       Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
+       http://motor-project.eu
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/solid-collage.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/solid-collage.jpg" height=500px/></a></td>
+  </tr>
+    <caption align="bottom">
+      Lohfink, Garth – TU Kaiserslautern – http://vis.uni-kl.de
+  </caption>
+</table>
 
-[http://motor-project.eu]
+***
 
-[[Image(lic-collage.jpg, height=500px)]]
+<table>
+  <caption align="top">
+    <p>Glyph based visualization of scalar fields (color, shape) and vector fields (rotation).
+       Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
+       http://motor-project.eu
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/superquadrics-collage.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/superquadrics-collage.jpg" height=500px/></a></td>
+  </tr>
+    <caption align="bottom">
+      Lohfink, Garth – TU Kaiserslautern – http://vis.uni-kl.de
+  </caption>
+</table>
 
-Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
-}}}
+<table>
+  <caption align="top">
+    <p>Volume visualization using opacity. Top left image shows the result of a simple heat equation on a cube, remaining images show the possibility to isolate areas of a chosen range of scalar values by changing the transfer function.
+       Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
+       http://motor-project.eu
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/volume-collage.jpg">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/volume-collage.jpg" height=500px/></a></td>
+  </tr>
+    <caption align="bottom">
+      Lohfink, Garth – TU Kaiserslautern – http://vis.uni-kl.de
+  </caption>
+</table>
 
-{{{#!imagebox
-
-Surface visualization. Pictures on the right show different modi: All outer surfaces, UV-surface, UW-surface, VW-surface.
-Accessible in class gsRender for 3D NURBS and 3D B-Splines.
-
-[http://motor-project.eu]
-
-[[Image(solid-collage.jpg, height=500px)]]
-
-Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
-}}}
-
-{{{#!imagebox
-
-Glyph based visualization of scalar fields (color, shape) and vector fields (rotation).
-Accessible in class gsRender for 3D NURBS and 3D B-Splines.
-
-[http://motor-project.eu]
-
-[[Image(superquadrics-collage.jpg, height=500px)]]
-
-Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
-}}}
-
-{{{#!imagebox
-
-Volume visualization using opacity. Top left image shows the result of a simple heat equation on a cube, remaining images show the possibility to isolate areas of a chosen range of scalar values by changing the transfer function.
-Accessible in class gsRender for 3D NURBS and 3D B-Splines.
-
-[http://motor-project.eu]
-
-[[Image(volume-collage.jpg, height=500px)]]
-
-Lohfink, Garth – TU Kaiserslautern – [http://vis.uni-kl.de]
-}}}
-
-{{{#!imagebox
-
-We solve the Stokes Equation on a Flow-Passage domain utilizing isogeometric Taylor Hood elements of hierarchical MPBES.
-
-The first picture shows the pressure field of the numeric solution, the second picture shows the magnitude of the velocity, the third picture visualizes the streamlines and
-the last picture shows the mesh after six levels of adaptive refinement. (Florian Buchegger, Dissertation)
-
-[[Image(FlowPassage-Pressure.png, height=300px)]] [[Image(FlowPassage-Velocity.png, height=300px)]] 
-[[Image(FlowPassage-Streamlines.png, height=300px)]] [[Image(FlowPassage-Mesh.png, height=300px)]]
-}}}
-
--->
+<table>
+  <caption align="top">
+    <p>We solve the Stokes Equation on a Flow-Passage domain utilizing isogeometric Taylor Hood elements of hierarchical MPBES.</p>
+    <p>The first picture shows the pressure field of the numeric solution, the second picture shows the magnitude of the velocity, the third picture visualizes the streamlines and
+       the last picture shows the mesh after six levels of adaptive refinement. (Florian Buchegger, Dissertation)</p>
+  </caption>
+  <tr align=center>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Pressure.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Pressure.png" height=300px/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Velocity.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Velocity.png" height=300px/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Streamlines.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Streamlines.png" height=300px/></a></td>
+    <td><a href="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Mesh.png">
+      <img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/FlowPassage-Mesh.png" height=300px/></a></td>
+  </tr>
+</table>
