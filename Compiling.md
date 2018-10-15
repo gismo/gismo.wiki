@@ -30,7 +30,7 @@ as *cmake*, and possibly *svn*).
 * **Operating systems:**
   * MS Windows
   * Linux
-  * MacOSX
+  * macOS
 
 * **Configuration:** [CMake 2.8.8 or newer](http://www.cmake.org/download "cmake.org")
 
