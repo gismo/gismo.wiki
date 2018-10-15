@@ -12,7 +12,7 @@ You can review the daily compilation results on:
 * [the opensuse open build service](https://build.opensuse.org/package/show/home:filiatra/gismo)
 * [Canonical PPA servers](https://launchpad.net/~g+smo/+archive/ubuntu/upstream/+builds?build_text=&build_state=all)
 
-The current status of the compilation on Linux macOS and MS Windows is: 
+The current status of the compilation on Linux, macOS and MS Windows is: 
 [![](https://api.travis-ci.org/gismo/gismo.png "travis-ci.org")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable) 
 [![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true "appveyor.com")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
 
