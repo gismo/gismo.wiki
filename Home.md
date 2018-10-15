@@ -32,8 +32,8 @@ News
 * **Feb. 2017** Workshop [[G+Smo Developer days 2017|gs2017]] takes place in TU Delft, Netherlands [in connection with the MOTOR project](http://motor-project.eu).
 * **Dec. 2015** The funding of FWF National Research Network [Geometry + Simulation][gismo], which is a driving force behind G+Smo, has been extended for the years 2016-2020.
 * **Nov. 2015** Workshop "G+Smo Developer days" takes place in Linz, Austria [in connection with the MOTOR project](http://motor-project.eu/2015/11/gsmo-developer-days-2015/).
-* **Oct. 2015** The library is now available for installation in Gentoo Linux, [[find out how to install|wiki:WikiStart/news#GentooLinux]].
-* **Sep. 2015** The library is now available for installation via [APT](https://wiki.debian.org/apt-get) in Ubuntu/Debian, [[find out how|wiki:WikiStart/news#UbuntuDebianrepository]].
+* **Oct. 2015** The library is now available for installation in Gentoo Linux, [[find out how to install|news#gentoo-linux]].
+* **Sep. 2015** The library is now available for installation via [APT](https://wiki.debian.org/apt-get) in Ubuntu/Debian, [[find out how|news#ubuntudebian-repository]].
 * **Aug. 2015** Release 0.8.1 Alpha is launched, see [[the downloads section|Downloads]].
 * **Dec. 2014** Release 0.8 Alpha is launched, see [[the downloads section|Downloads]].
 
