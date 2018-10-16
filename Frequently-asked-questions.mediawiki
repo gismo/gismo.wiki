@@ -149,8 +149,9 @@ There are many ways to get such a the solution:
 
  // Using the QR decomposition (with column pivoting for accuracy)
  gsVector<T> x = A.colPivHouseholderQr().solve(b);
+
  
- // Using the QR decomposition  (with full pivoting for more accuracy - but slower)
+ // Using the QR decomposition (with full pivoting for more accuracy - but slower)
  gsVector<T> x = A.fullPivHouseholderQr().solve(b);
  
  // Using the SVD decomposition (most accurate method)
