@@ -74,27 +74,24 @@ On Windows, compile with <code>/D_SECURE_SCL=0</code> to disable the debug libra
 
 The simplest way to do this is to save the data to an XML file. If you have at hand a gsTensorBSpline<2> or a gsField<> then for instance:
 
-<syntaxhighlight lang="Cpp" line='line'>
  gsTensorBSpline<2> bs;
  gsWrite(bs, "outfile_bs");
  gsField<> field;
  gsWrite( field.igaFunction(), "outfile_fun");
-</syntaxhighlight>
 
-will create corresponding file outfile_bs.xml and outfile_fun.xml.
-
+will create corresponding file <code>outfile_bs.xml</code> and <code>outfile_fun.xml</code>.
 
 ==== When do I have to use typename in front of a type declaration and when not ? ====
 
-The general  C++98/03 rule (C++11 changes slightly) says that ''typename'' is mandatory before a qualified, dependent name which refers to a type (unless that name is naming a base class, or in an initialization list).
+The general '''C++98/03''' rule (C++11 changes slightly) says that <code>''typename''</code> is mandatory before a qualified, dependent name which refers to a type (unless that name is naming a base class, or in an initialization list).
 
-* ''typename'' must be used when refering to a type which is nested inside a template. For instance, we use ''typename std::vector<T>::iterator'', since ''vector<T>'' is a template.
-    Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case, for instance no typename when saying ''std::vector<int>::iterator'', because ''vector<int>'' is NOT a template (it is the instantization of a template).
+* <code>''typename''</code> must be used when refering to a type which is nested inside a template. For instance, we use <code>''typename'' std::vector<T>::iterator</code>, since <code>vector<T></code> is a template.
+ Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case, for instance no typename when saying ''std::vector<int>::iterator'', because ''vector<int>'' is NOT a template (it is the instantization of a template).
 
-* ''typename'' is prohibited in each of the following scenarios:
-  - Outside of a template definition (Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case).
-  - Before an unqualified type, like ''int'' or ''boxSide''.
-  - In a constructor initialization list.
+* <code>''typename''</code> is prohibited in each of the following scenarios:
+** Outside of a template definition (Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case).
+** Before an unqualified type, like <code>int</code> or <code>boxSide</code>.
+** In a constructor initialization list.
 
 ==== My linux prompt does not allow for bash completion when I use "make gsV TAB" to get "make gsView". What is wrong ? ====
 
