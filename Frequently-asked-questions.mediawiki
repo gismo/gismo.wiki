@@ -43,7 +43,7 @@ If you are referring to code which you have developed and is (or will become) pa
 
 ==== How to compile only one executable instead of all ? ====
 
-On the linux prompt, inside you build folder issue (e.g., for compiling only gsView)
+On the Linux prompt, inside you build folder issue (e.g., for compiling only gsView)
 
  make -j2 gsView
 
@@ -53,7 +53,7 @@ On QtCreator go to Build options and choose the executable you want from the che
 
 ==== I compiled the library. How can I use the tutorials in the "examples" folder ? ====
 
-The executables are found in the ''bin'' subfolder of your build folder after a successful compilatation. On linux, running e.g. <code>./bin/tutorial/tutorialBSplineSurface</code> will execute the file.
+The executables are found in the ''bin'' subfolder of your build folder after a successful compilatation. On Linux, running e.g. <code>./bin/tutorial/tutorialBSplineSurface</code> will execute the file.
 To see the available command-line arguments, run an executable with the <code>-h</code> flag. Most executables can take options as command-line arguments, for instance, <code>./bin/poisson -h</code> will give you the available options for the poisson executable.
 
 ==== I try to compile an application using the G+Smo library, but I get linker errors (eg. function not found), what is wrong? ====
@@ -83,73 +83,60 @@ will create corresponding file <code>outfile_bs.xml</code> and <code>outfile_fun
 
 ==== When do I have to use typename in front of a type declaration and when not ? ====
 
-The general '''C++98/03''' rule (C++11 changes slightly) says that <code>''typename''</code> is mandatory before a qualified, dependent name which refers to a type (unless that name is naming a base class, or in an initialization list).
+The general '''C++98/03''' rule (C++11 changes slightly) says that ''<code>typename</code>'' is mandatory before a qualified, dependent name which refers to a type (unless that name is naming a base class, or in an initialization list).
 
-* <code>''typename''</code> must be used when refering to a type which is nested inside a template. For instance, we use <code>''typename'' std::vector<T>::iterator</code>, since <code>vector<T></code> is a template.
- Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case, for instance no typename when saying ''std::vector<int>::iterator'', because ''vector<int>'' is NOT a template (it is the instantization of a template).
+* ''<code>typename</code>'' must be used when refering to a type which is nested inside a template. For instance, we use <code>typename std::vector<T>::iterator</code>, since <code>vector<T></code> is a template.
+: Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case, for instance no typename when saying <code>std::vector<int>::iterator</code>, because <code>vector<int></code> is NOT a template (it is the instantization of a template).
 
-* <code>''typename''</code> is prohibited in each of the following scenarios:
+* ''<code>typename</code>'' is prohibited in each of the following scenarios:
 ** Outside of a template definition (Note: an explicit template specialization is not itself a template, because there are no missing template parameters! Thus typename is always prohibited in this case).
 ** Before an unqualified type, like <code>int</code> or <code>boxSide</code>.
 ** In a constructor initialization list.
 
-==== My linux prompt does not allow for bash completion when I use "make gsV TAB" to get "make gsView". What is wrong ? ====
+==== My Linux prompt does not allow for bash completion when I use <code>make gsV TAB</code> to get <code>make gsView</code>. What is wrong ? ====
 
 Probably you miss a related package. Install (or ask your administrator to do it) a package called usually bash_completion or bash-completion and then this should work.
-
-
 
 ==== How to write math (LaTeX) formulas within Doxygen comments ? ====
 
 Have a look at the Doxygen manual pages at: http://www.stack.nl/~dimitri/doxygen/manual/formulas.html
 
-
-
 ==== My program seems to run OK, I sometimes get wrong results, but I cannot figure it out. What to do ? ====
 
-First of all compile with GISMO_EXTRA_DEBUG=ON (i.e., add -DGISMO_EXTRA_DEBUG=ON while executing CMake). This enables iterator and index checking in the STD library, i.e., if you access an std::vector at an invalid position or an invalid iterator you get an error (without this you DON'T get the errors). Running your debugger (e.g., GDB) with your program cpmpiled with DGISMO_EXTRA_DEBUG=ON points you to the file and line of the error.
+First of all compile with <code>GISMO_EXTRA_DEBUG=ON</code> (i.e., add <code>-DGISMO_EXTRA_DEBUG=ON</code> while executing CMake). This enables iterator and index checking in the STD library, i.e., if you access an <code>std::vector</code> at an invalid position or an invalid iterator you get an error (without this you DON'T get the errors). Running your debugger (e.g., GDB) with your program cpmpiled with <code>DGISMO_EXTRA_DEBUG=ON</code> points you to the file and line of the error.
 
 Secondly, use valgrind to detect and fix memory leaks, since these are strongly related to bad results.
 
-
-
-==== I have a std::vector<double> and I want to use it as a gsMatrix object. Do I have to copy it ? ====
+==== I have a <code>std::vector<double></code> and I want to use it as a <code>gsMatrix</code> object. Do I have to copy it ? ====
 
 It is possible to have a matrix object without copying any data.
-However note than if the object is passed as an argument to a function that expects a gsMatrix<>, a copy will occur.
-The gsAsMatrix and gsAsConstMatrix objects are placeholders and do not copy data:
-{{{
+However note than if the object is passed as an argument to a function that expects a <code>gsMatrix<></code>, a copy will occur.
+The <code>gsAsMatrix</code> and <code>gsAsConstMatrix</code> objects are placeholders and do not copy data:
 
-std::vector<double> a;
+ std::vector<double> a;
+ gsAsMatrix<double> b(a, 2, 3);
+ const std::vector<double> c;
+ gsAsConstMatrix<double> d(a, 2, 3);
 
-gsAsMatrix<double> b(a, 2, 3);
-
-const std::vector<double> c;
-
-gsAsConstMatrix<double> d(a, 2, 3);
-
-}}}
 The order of the matrix is column-wise, that is, the data fill the first column of b and d, then when the second, and so on.
 
-==== What kind of operation does the gsMatrix<> support ? ====
+==== What kind of operation does the <code>gsMatrix<></code> support ? ====
 
-The gsMatrix<> class an object that inherits from Eigen::Matrix
+The <code>gsMatrix<></code> class an object that inherits from <code>Eigen::Matrix</code>
 
 http://eigen.tuxfamily.org/dox/group__QuickRefPage.html
 
 http://eigen.tuxfamily.org/dox/group__DenseMatrixManipulation__chapter.html
 
-Similarly for the gsSparseMatrix<> class:
+Similarly for the <code>gsSparseMatrix<></code> class:
 
 http://eigen.tuxfamily.org/dox/group__TutorialSparse.html
 
 http://eigen.tuxfamily.org/dox/group__TopicSparseSystems.html
 
-==== How do I change a gsVector<T> object to a one collum gsMatrix<T> without having copy or store a new object? For instance, in case that the argument to a function is a gsMatrix<T> object and I have gsVector<T> variables. ====
+==== How do I change a <code>gsVector<T></code> object to a one column <code>gsMatrix<T></code> without having copy or store a new object? For instance, in case that the argument to a function is a <code>gsMatrix<T></code> object and I have <code>gsVector<T></code> variables. ====
 
 Currently this is not possible. There are some solutions that may be implemented, other easy or more complicated (http://eigen.tuxfamily.org/dox/TopicFunctionTakingEigenTypes.html). We will update this answer with a solution later..
-
-
 
 ==== I want to solve a linear least-squares problem. I constuct the matrix A and the right-hand side vector b. How to solve it ? ====
 
@@ -159,28 +146,25 @@ solutions. In this case, it makes sense to search for the vector x
 which is closest to being a solution, in the sense that the difference
 Ax - b is as small as possible.
 There are many ways to get such a the solution:
-{{{
 
-// Using the QR decomposition (with column pivoting for accuracy)
-gsVector<T> x = A.colPivHouseholderQr().solve(b);
-
-// Using the QR decomposition  (with full pivoting for more accuracy - but slower)
-gsVector<T> x = A.fullPivHouseholderQr().solve(b);
-
-// Using the SVD decomposition (most accurate method)
-gsVector<T> x = A.jacobiSvd(Eigen::ComputeThinU | Eigen::ComputeThinV).solve(b);
-
-// Using the normal equations (will not work good if A is ill-conditioned)
-gsVector<T> x = (A.transpose() * A).ldlt().solve(A.transpose() * b);
-
-}}}
+ // Using the QR decomposition (with column pivoting for accuracy)
+ gsVector<T> x = A.colPivHouseholderQr().solve(b);
+ 
+ // Using the QR decomposition  (with full pivoting for more accuracy - but slower)
+ gsVector<T> x = A.fullPivHouseholderQr().solve(b);
+ 
+ // Using the SVD decomposition (most accurate method)
+ gsVector<T> x = A.jacobiSvd(Eigen::ComputeThinU | Eigen::ComputeThinV).solve(b);
+ 
+ // Using the normal equations (will not work good if A is ill-conditioned)
+ gsVector<T> x = (A.transpose() * A).ldlt().solve(A.transpose() * b);
 
 ==== I try to compile with MS Visual C++ 2013 but I get that the compiler failed with a fault. What can I do ? ====
 
 This error is related to the function call:
-{{{
-secDerToHessian<T,ParDim>(funcSecDir.template block<parSecDirSize,1>(i*parSecDirSize,k), parFuncHessian);
-}}}
+
+ secDerToHessian<T,ParDim>(funcSecDir.template block<parSecDirSize,1>(i*parSecDirSize,k), parFuncHessian);
+
 To overcome it, please install the latest update for MS Visual C++ 2013, for instance the Update 4 from the corresponding link:
 
 - http://www.microsoft.com/en-us/download/details.aspx?id=44914
@@ -189,25 +173,23 @@ To overcome it, please install the latest update for MS Visual C++ 2013, for ins
 
 Then the compilation should succeed.
 
-==== I work with the MS Visual C++ 2013 compiler. I configure the project with CMake, but when compiling I get the error that the /FS compiler flag is missing. What is the problem ? ====
+==== I work with the MS Visual C++ 2013 compiler. I configure the project with CMake, but when compiling I get the error that the <code>/FS</code> compiler flag is missing. What is the problem ? ====
 
 The error in question is:
 
-{{{
-fatal error C1041: cannot open program database ..; if multiple CL.EXE write to the same .PDB file, please use /FS
-}}}
+ fatal error C1041: cannot open program database ..; if multiple CL.EXE write to the same .PDB file, please use /FS
 
 This is a bug of an older version of CMake. Please grab the latest CMake version from http://www.cmake.org/download, uninstall the old CMake programs and re-configure with the new one.
 
 ==== Changing used compiler (with cmake) ====
 
-Create a build folder. Inside this folder, call {{{CC=[compiler] CXX=[compiler++] cmake [PathToGismo]}}} where {{{[compiler]}}} and {{{[compiler++]}}} are your preferred compilers executables and {{{[PathToGismo]}}} is the (relative) path to your gismo-subversion folder. It could also be done by entering the cmake menu with ccmake . and going into the advanced mode, but it's preferred to do it with a new folder instead.
+Create a build folder. Inside this folder, call <code>CC=[compiler] CXX=[compiler++] cmake [PathToGismo]</code> where <code>[compiler]</code> and <code>[compiler++]</code> are your preferred compilers executables and <code>[PathToGismo]</code> is the (relative) path to your gismo-subversion folder. It could also be done by entering the cmake menu with ccmake . and going into the advanced mode, but it's preferred to do it with a new folder instead.
 
-GCC and clang are in the folder {{{/usr/bin}}}.
-The Intel Compilers - if you suppossed to use it - are under {{{/opt/intel/compilers_and_libraries_xxxx.x.xxx/linux/bin/intel64/}}}. You may need to run the script for the paths before a build: {{{source /opt/intel/compilers_and_libraries_xxxx.x.xxx/linux/bin/compilervars.sh intel64}}}.
-If the Intel Compiler doesn't work, it could be a problem with the license file - found under {{{/opt/intel/licenses/network.lic}}}.
+'''GCC''' and '''Clang''' are in the folder ''/usr/bin'''.
+The '''Intel Compilers''' - if you suppossed to use it - are under ''/opt/intel/compilers_and_libraries_xxxx.x.xxx/linux/bin/intel64/''. You may need to run the script for the paths before a build: <code>source /opt/intel/compilers_and_libraries_xxxx.x.xxx/linux/bin/compilervars.sh intel64</code>.
+If the Intel Compiler doesn't work, it could be a problem with the license file - found under ''/opt/intel/licenses/network.lic''.
 
-To change from C++ 11 Standard to 98 or 14, type {{{cmake . -DCMAKE_CXX_STANDARD=xx}}} where {{{xx}}} is 98, 11 or 14.
+To change from C++ 11 Standard to 98 or 14, type <code>cmake . -DCMAKE_CXX_STANDARD=xx</code> where <code>xx</code> is 98, 11 or 14.
 
 ==== Your question ? ====
 
