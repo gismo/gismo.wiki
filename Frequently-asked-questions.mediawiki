@@ -3,23 +3,18 @@
 
 There are currently two entries that can be used, here are the bibtex data:
 
-- This webpage:
-
-{{{
+* This webpage:
  @misc{gismoweb,
-  author = {Angelos Mantzaflaris and ... and others (see website)},
-  title  = {G+Smo (Geometry plus Simulation modules) v0.8.1},
-  howpublished = {http://gs.jku.at/gismo},
-  year         = {2017}
-  }
-}}}
+ author = {Angelos Mantzaflaris and ... and others (see website)},
+ title  = {G+Smo (Geometry plus Simulation modules) v0.8.1},
+ howpublished = {http://gs.jku.at/gismo},
+ year         = {2017}
+ }
 
-If you are referring to code which you have developped and is (or will become) part of the library then you can add your name (or other relevant authors) in the list of authors.
+If you are referring to code which you have developed and is (or will become) part of the library then you can add your name (or other relevant authors) in the list of authors.
 
-- The following publications:
-
-{{{
-@incollection{lmmt2015,
+* The following publications:
+ @incollection{lmmt2015,
   title =	 {Multipatch discontinuous {G}alerkin isogeometric analysis},
   author =	 {Ulrich Langer and Angelos Mantzaflaris and Stephen Moore and Ioannis Toulopoulos},
   year =	 {2015},
@@ -31,9 +26,9 @@ If you are referring to code which you have developped and is (or will become) p
   pages= {1-32},
   isbn={978-3-319-23315-4},
   doi="10.1007/978-3-319-23315-4_1",
-}
-
-@article{jlmmz2014,
+ }
+ 
+ @article{jlmmz2014,
   author    =  {Bert Juettler and Ulrich Langer and Angelos Mantzaflaris and Stephen Moore and Walter Zulehner},
   title     =  {Geometry + Simulation Modules: Implementing Isogeometric Analysis},
   journal   =  {Proc. Appl. Math. Mech.},
@@ -45,26 +40,22 @@ If you are referring to code which you have developped and is (or will become) p
   year      =  2014,
   url       =  {http://dx.doi.org/10.1002/pamm.201410461},
   note      =  {Special Issue: 85th Annual Meeting of the Int. Assoc. of Appl. Math. and Mech. (GAMM), Erlangen 2014}
-  }
-}}}
+ }
 
 ==== How to compile only one executable instead of all ? ====
 
 On the linux prompt, inside you build folder issue (e.g., for compiling only gsView)
-{{{
-make -j2 gsView
-}}}
+
+ make -j2 gsView
 
 "-j2" is optional and means that the computer will use two processors (Cores) to do the compilation (so it is faster).
 
-On !QtCreator go to Build options and choose the executable you want from the check-list.
-
-
+On QtCreator go to Build options and choose the executable you want from the check-list.
 
 ==== I compiled the library. How can I use the tutorials in the "examples" folder ? ====
 
 The executables are found in the "bin" subfolder of your build fodler after successfull compilatation. On linux, running e.g. "./bin/tutorial/tutorialBSplineSurface" will execute the file.
-To see the available command-line arguments, run an executable with the "-h" flag. Most executables can take options as command-line arguments, for instance, "./bin/poisson -h" will give you the available options for the poisson executable.
+To see the available command-line arguments, run an executable with the "-h" flag. Most executables can take options as command-line arguments, for instance, <code>./bin/poisson -h</code> will give you the available options for the poisson executable.
 
 ==== I try to compile an application using the G+Smo library, but I get linker errors (eg. function not found), what is wrong? ====
 
@@ -72,7 +63,7 @@ First make sure that you link with gismo.dll or libgismo.so ( -lgismo flag on GC
 
 
 If this does not solve the problem, make sure that G+Smo and your application are compiled with compatible compilation flags.
-In particular if the GISMO_EXTRA_DEBUG option set to ON, then your application should be compiled with the compiler flag -D_GLIBCXX_DEBUG (GCC) or on Visual C++ the flag
+In particular if the ''GISMO_EXTRA_DEBUG'' option set to ON, then your application should be compiled with the compiler flag -D_GLIBCXX_DEBUG (GCC) or on Visual C++ the flag
 /D_SECURE_SCL=1 must be passed to the compiler.
 
 The reason is that when this option is set to ON, then the library is compiled using the debug version of the standard library. It is more likely that this is the problem if the function which is not found by the linker contains templates from the standard library (for instance std::vector).
