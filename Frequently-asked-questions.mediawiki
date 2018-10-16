@@ -1,4 +1,3 @@
-
 ==== How can I cite G+Smo in a publication/presentation ? ====
 
 There are currently two entries that can be used, here are the bibtex data:
@@ -54,37 +53,34 @@ On QtCreator go to Build options and choose the executable you want from the che
 
 ==== I compiled the library. How can I use the tutorials in the "examples" folder ? ====
 
-The executables are found in the "bin" subfolder of your build fodler after successfull compilatation. On linux, running e.g. "./bin/tutorial/tutorialBSplineSurface" will execute the file.
-To see the available command-line arguments, run an executable with the "-h" flag. Most executables can take options as command-line arguments, for instance, <code>./bin/poisson -h</code> will give you the available options for the poisson executable.
+The executables are found in the ''bin'' subfolder of your build folder after a successful compilatation. On linux, running e.g. <code>./bin/tutorial/tutorialBSplineSurface</code> will execute the file.
+To see the available command-line arguments, run an executable with the <code>-h</code> flag. Most executables can take options as command-line arguments, for instance, <code>./bin/poisson -h</code> will give you the available options for the poisson executable.
 
 ==== I try to compile an application using the G+Smo library, but I get linker errors (eg. function not found), what is wrong? ====
 
-First make sure that you link with gismo.dll or libgismo.so ( -lgismo flag on GCC).
+First make sure that you link with '''''gismo.dll''''' or '''''libgismo.so''''' (<code>-lgismo</code> flag on GCC).
 
 
 If this does not solve the problem, make sure that G+Smo and your application are compiled with compatible compilation flags.
-In particular if the ''GISMO_EXTRA_DEBUG'' option set to ON, then your application should be compiled with the compiler flag -D_GLIBCXX_DEBUG (GCC) or on Visual C++ the flag
-/D_SECURE_SCL=1 must be passed to the compiler.
+In particular if the <code>GISMO_EXTRA_DEBUG</code> option set to <code>ON</code>, then your application should be compiled with the compiler flag <code>-D_GLIBCXX_DEBUG</code> (GCC) or on Visual C++ the flag
+<code>/D_SECURE_SCL=1</code> must be passed to the compiler.
 
-The reason is that when this option is set to ON, then the library is compiled using the debug version of the standard library. It is more likely that this is the problem if the function which is not found by the linker contains templates from the standard library (for instance std::vector).
+The reason is that when this option is set to <code>ON</code>, then the library is compiled using the debug version of the standard library. It is more likely that this is the problem if the function which is not found by the linker contains templates from the standard library (for instance '''std::vector''').
 
-On linux, if you don't compile your application with the flag -D_GLIBCXX_DEBUG, then use GISMO_EXTRA_DEBUG=OFF when compiling G+Smo.
-On windows, compile with /D_SECURE_SCL=0 to disable the debug libraries.
+On Linux, if you don't compile your application with the flag <code>-D_GLIBCXX_DEBUG</code>, then use <code>GISMO_EXTRA_DEBUG=OFF</code> when compiling G+Smo.
+On Windows, compile with <code>/D_SECURE_SCL=0</code> to disable the debug libraries.
 
 ==== How can I get the row data of an isogeometric solution out of a computation, i.e. just the raw knot vectors and B-spline coefficients ? ====
 
 The simplest way to do this is to save the data to an XML file. If you have at hand a gsTensorBSpline<2> or a gsField<> then for instance:
-{{{
 
-gsTensorBSpline<2> bs;
+<syntaxhighlight lang="Cpp" line='line'>
+ gsTensorBSpline<2> bs;
+ gsWrite(bs, "outfile_bs");
+ gsField<> field;
+ gsWrite( field.igaFunction(), "outfile_fun");
+</syntaxhighlight>
 
-gsWrite(bs, "outfile_bs");
-
-gsField<> field;
-
-gsWrite( field.igaFunction(), "outfile_fun");
-
-}}}
 will create corresponding file outfile_bs.xml and outfile_fun.xml.
 
 
