@@ -6,13 +6,13 @@ mailing list](mailto:gismo@ricam.oeaw.ac.at) ([Subscribe](https://list.ricam.oea
 We group the ideas under 3 umbrellas.
 
 * **Extensions and plugins:**\
-This group regards the creation of a link or interface between 
-**G+Smo** and other open-sourcesoftware. This is done in G+Smo 
-either by writing plugins forthird-party software (thus exporting 
-functionality from G+Smo), or by creating extensions that import 
-functionality from or link to other code. The general aim is to 
-use **G+Smo** to provide CAD data processing tools to the 
-numerical simulation community and to provide simulation tools to 
+This group regards the creation of a link or interface between
+**G+Smo** and other open-sourcesoftware. This is done in G+Smo
+either by writing plugins forthird-party software (thus exporting
+functionality from G+Smo), or by creating extensions that import
+functionality from or link to other code. The general aim is to
+use **G+Smo** to provide CAD data processing tools to the
+numerical simulation community and to provide simulation tools to
 the world of geometric design.
 
 * **Efficiency and computation:**\
@@ -123,7 +123,7 @@ test does. Subsequently, the tests should be upgraded to the new
 framework, while improving the coverage by adding more tests when needed.
 
 
-####6. Parallelization
+#### 6. Parallelization
 
 This idea suggests the parallelization of time consuming parts of the
 code.
@@ -147,15 +147,15 @@ by a number of computationally demanding simulation examples.  The
 parallel computing infrastructure is available for effective trial and
 testing of these ideas.
 
-##Web interface and file formats
+## Web interface and file formats
 
-####7. Web database of geometric models and benchmark simulation problems
+#### 7. Web database of geometric models and benchmark simulation problems
 
 This project idea is inspired by other geometric model databases, such as
-[Aim@Shape repository](http://www.aimatshape.net/ontologies/shapes/viewmodels.jsp) 
+[Aim@Shape repository](http://www.aimatshape.net/ontologies/shapes/viewmodels.jsp)
 or [Georgia Tech's geometric models archive](http://www.cc.gatech.edu/projects/large_models).
 It regards the setup of a web database of isogeometric spline geometry and simulation
-data.  The core task is the setup of a suitable web development toolkit 
+data.  The core task is the setup of a suitable web development toolkit
 (eg. Wt/Wt::Dbo, CppCMS/CppDB, or others) to support the web-site.
 The data processing will be done by a **G+Smo** process running in
 the background, providing thumbnail generation, real-time computations
@@ -170,23 +170,23 @@ will be able to contribute data, uploaded in various file formats. The
 internal representation and download format will be the open-source XML
 format of **G+Smo**.
 
-####8. Web viewer using WebGL
+#### 8. Web viewer using WebGL
 
-[WebGL](http://en.wikipedia.org/wiki/WebGL) opens new horizons to web 
+[WebGL](http://en.wikipedia.org/wiki/WebGL) opens new horizons to web
 programming and visualization. This idea suggests the
 setup of a web viewer for isogeometric data. It consists of developing
 a WebGL plugin that will communicate with **G+Smo** to generate output
 suitable for WebGL.
 
 The viewer can be realized by means of different available tools,
-eg. using [three.js](http://threejs.org), [Babylon.js](http://www.babylonjs.com) 
+eg. using [three.js](http://threejs.org), [Babylon.js](http://www.babylonjs.com)
 or [witty](http://www.webtoolkit.eu) to name a few. This choice is an
 important decision before starting the development of the viewer. One
 should make sure that the chosen framework meets our needs, for
 instance it enables easy communication with a dynamic library,
 it is suitable for spline data display, allows for user interaction, and so on.
 
-####9. Extend the XML and support more I/O formats
+#### 9. Extend the XML and support more I/O formats
 
 An important feature of a library related to CAD and simulation is
 file input and output. Several file formats are supported by our

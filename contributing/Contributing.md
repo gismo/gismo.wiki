@@ -1,8 +1,8 @@
 We encourage contributions to the library. Contributing to **G+Smo**
 is very profitable for both, the contributor and the library.
 
-We keep [[a page of ideas of possible contributions|Contributing_ideas]], where 
-you could find one that is of your interest toimplement. Nevertheless, 
+We keep [[a page of ideas of possible contributions|Contributing-ideas]], where
+you could find one that is of your interest toimplement. Nevertheless,
 you are mostly welcome to send your ideas to
 [the mailing list](mailto:gismo@ricam.oeaw.ac.at) ([Subscribe](https://list.ricam.oeaw.ac.at/lists/listinfo/gismo)).
 
@@ -31,14 +31,14 @@ $ make Experimental
 We use the following convention regarding filenames.
 
 There are the following four types of files in G+Smo.
-* `gsFilename.h` file should contain function *declarations*, Doxygen documentation 
+* `gsFilename.h` file should contain function *declarations*, Doxygen documentation
 and, possibly, definitions of *very short* inline functions
 
     ```cpp
     /** @file ... */
     #pragma once
     #include <gsWhereIFindIt/gsWhateverINeed.h>
-    
+
     namespace gismo
     {
     /**
@@ -49,15 +49,15 @@ and, possibly, definitions of *very short* inline functions
     public:
         /// Prints "Hello, World!".
         void helloWorld();
-    
+
         /// Returns true.
         inline bool returnTrue()
         { return true; }
     };
-    
+
     /**
        \brief Here say what this class is and does..
-    
+
         \tparam dim The dimention
     */
     template<unsigned dim>
@@ -67,7 +67,7 @@ and, possibly, definitions of *very short* inline functions
         void functionDependingOnDim();
     };
     }// namespace gismo
-    
+
     #ifndef GISMO_BUILD_LIB
     #include GISMO_HPP_HEADER(gsFilename.hpp)
     #endif
@@ -79,7 +79,7 @@ and, possibly, definitions of *very short* inline functions
     /** @file ... */
     #include <gsWhereIFindIt/gsWhateverINeed.h>
     #include <gsMyFolder/gsFilename.h>
-    
+
     namespace gismo
     {
     void gsMyClass::helloWorld()
@@ -88,8 +88,8 @@ and, possibly, definitions of *very short* inline functions
     }
     }// namespace gismo
     ```
-  
-* `gsFilename.hpp` file contains the *definitions* of the *templated* 
+
+* `gsFilename.hpp` file contains the *definitions* of the *templated*
 functions declared in the `gsFilename.h`
 
     ```cpp
@@ -104,8 +104,8 @@ functions declared in the `gsFilename.h`
     } // namespace gismo
     ```
 
-* `gsFilename_.cpp` file consists of explicit template instantiations, that are 
-explorted to the dynamic library. This is done by a macro so that it is platform 
+* `gsFilename_.cpp` file consists of explicit template instantiations, that are
+explorted to the dynamic library. This is done by a macro so that it is platform
 independent.
     ```cpp
     /** @file ... */

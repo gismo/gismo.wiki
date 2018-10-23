@@ -16,5 +16,5 @@
   * [[Project ideas|Contributing-Ideas]]
   * [[Code formatting|Contributing#code-style-and-formatting]]
 * [[FAQ|Frequently-asked-questions]]
-<!--Gallery-->
+* [[Gallery]]
 * [Code documentation](http://gismo.github.io)
