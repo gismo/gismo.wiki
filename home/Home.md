@@ -21,7 +21,7 @@ been developed within the homonym research network supported by the
 Austrian Science Fund and aims at providing access to high quality,
 open-source software to the forming isogeometric numerical simulation
 community and beyond.
-Continue reading in the [[About section|About]].
+Continue reading in the [[About section|https://github.com/gismo/gismo/wiki/About--G-Smo]].
 
 **See also [[Downloading|downloads]] and [[Compiling|compiling]], [documentation](http://gismo.github.io)**
 
