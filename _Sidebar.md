@@ -17,4 +17,4 @@
   * [[Code formatting|Contributing#code-style-and-formatting]]
 * [[FAQ|Frequently-asked-questions]]
 * [[Gallery]]
-* <a href="http://gismo.github.io" target="_blank">Code documentation</a>
+* [[Code documentation|http://gismo.github.io]]
