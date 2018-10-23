@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[About-G+Smo|About]]
+* [[About|About-G+Smo]]
 * [[Downloads|Downloads]]
   * [[Obtaining the code|Downloads#obtaining-the-latest-code]]
   * [[Docker images|Downloads#docker-images]]

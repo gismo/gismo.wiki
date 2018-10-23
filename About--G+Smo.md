@@ -1,5 +1,3 @@
-# About G+Smo
-
 **Geometry + Simulation Modules** (in short, gismo) is a software
 framework which aims at providing a unified development framework
 for isogeometric analysis, developed mainly in Linz, Austria.
