@@ -1,5 +1,5 @@
 * [[Home|Home]]
-* [[About|About-G+Smo]]
+* [[About|https://github.com/gismo/gismo/wiki/About--G-Smo]]
 * [[Downloads|Downloads]]
   * [[Obtaining the code|Downloads#obtaining-the-latest-code]]
   * [[Docker images|Downloads#docker-images]]
