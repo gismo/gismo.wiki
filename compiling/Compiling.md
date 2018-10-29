@@ -203,17 +203,17 @@ description of each option follows:
 The source tree consists of the following sub-folders:
 
 * **src** Contains all source files. Code is partitioned into modules. Here are some modules which are present as sub-folders:
-  *  [gsCore](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Core)
-  *  [gsMatrix](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Matrix)
-  *  [gsHSplines](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/HSplines)
-  *  [gsNurbs](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Nurbs)
-  *  [gsModeling](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Modeling)
-  *  [gsAssembler](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Assembler)
-  *  [gsSolver](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Solver)
-  *  [gsPde](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Pde)
-  *  [gsTensor](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Tensor)
-  *  [gsIO](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/IO)
-  *  [gsUtils](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/wiki/public/Doxygen/Utils)
+  *  [gsCore](https://gismo.github.io/group__Core.html)
+  *  [gsMatrix](https://gismo.github.io/group__Matrix.html)
+  *  [gsHSplines](https://gismo.github.io/group__HSplines.html)
+  *  [gsNurbs](https://gismo.github.io/group__Nurbs.html)
+  *  [gsModeling](https://gismo.github.io/group__Modeling.html)
+  *  [gsAssembler](https://gismo.github.io/group__Assembler.html)
+  *  [gsSolver](https://gismo.github.io/group__Solver.html)
+  *  [gsPde](https://gismo.github.io/group__Pde.html)
+  *  [gsTensor](https://gismo.github.io/group__Tensor.html)
+  *  [gsIO](https://gismo.github.io/group__IO.html)
+  *  [gsUtils](https://gismo.github.io/group__Utils.html)
 * **examples**
   Examples of usage, small programs and tutorials.
 * **filedata**

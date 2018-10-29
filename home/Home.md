@@ -40,7 +40,7 @@ News
 Communication and links
 ---
 * Mailing list: [gismo(at)ricam.oeaw.ac.at](mailto:gismo@ricam.oeaw.ac.at) ([Subscribe](https://list.ricam.oeaw.ac.at/lists/listinfo/gismo)).
-* Github: https://github.com/filiatra/gismo
+* Github: https://github.com/gismo/gismo
 * Sourceforge: http://g-smo.sourceforge.net
 * Internet Relay Chat (IRC): [join us in #G+Smo](irc://irc.freenode.net/G+Smo) on [Freenode](http://freenode.net).
 * Profile on [Google+](https://plus.google.com/117832565035994169184)
