@@ -186,11 +186,11 @@ required.
 #### Enabling the plugin inside Paraview
 * Go to **Tools** -> **Manage Plugins**.
 
-  [<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_manage_plugins.png" height="200">](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_manage_plugins.png)
+  [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_manage_plugins.png" height="200">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_manage_plugins.png)
 
   In Plugin Manager click **Load New**
 
-  [<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_load_new_plugin.png" height="400">](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_load_new_plugin.png)
+  [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_load_new_plugin.png" height="400">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_load_new_plugin.png)
 
   Go to the Paraview build directory, enter the *lib* subdirectory and select **libGiSmoPlugin.so**.
 
@@ -198,7 +198,7 @@ required.
 
   If you want that the plugin is auto loaded every time when you start Paraview, then you check the Auto Load box of G+Smo Plugin inside Plugin Manager.
   
-  [<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_auto_load.png" height="400">](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_auto_load.png)
+  [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_auto_load.png" height="400">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_auto_load.png)
 
 ***Congratulations***, you set up the G+Smo plugin inside Paraview.
 
@@ -207,22 +207,22 @@ required.
 The Paraview plugin can display multipatch geometries of
 * Curves (don't forget to change the layout to `Outline`)
 
-  [<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_curve.png" height="450">](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_curve.png)
+  [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_curve.png" height="450">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_curve.png)
 * Surfaces
 
-  [<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_geometry.png" height="450">](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_geometry.png)
+  [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geometry.png" height="450">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geometry.png)
 * Volumes (change the layout to `Surface`)
-  [<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_volume.png" height="450">](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_volume.png)
+  [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_volume.png" height="450">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_volume.png)
 
 We can specify the **Resolution** in **Properties** tab. There is also an option to plot the control net of given geometry.
 
-[<img src=https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_control_net.png height=450>](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_control_net.png)
+[<img src=https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_control_net.png height=450>](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_control_net.png)
 
 Finally, we can choose between three ways of Plot style:**Geometry**, **Mesh** and **Geometry and Mesh**.
 
-[<img src=https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_geometry.png height=300>](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_geometry.png "Geometry")
-[<img src=https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_mesh.png height=300>](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_mesh.png "Mesh")
-[<img src=https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_geom_and_mesh.png height=300>](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/paraview_geom_and_mesh.png "Geometry and Mesh")
+[<img src=https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geometry.png height=300>](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geometry.png "Geometry")
+[<img src=https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_mesh.png height=300>](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_mesh.png "Mesh")
+[<img src=https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geom_and_mesh.png height=300>](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geom_and_mesh.png "Geometry and Mesh")
 
 ### Note to developers
 

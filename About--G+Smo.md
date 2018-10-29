@@ -220,9 +220,9 @@ It has received contributions from the
 [**EXAMPLE**][example] and [**MOTOR**][motor] projects, funded by the
 European Union.
 
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg"      height="120" title="G+S"    >][gismo]
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/example_logo.png" height="120" title="EXAMPLE">][example]
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg"   height="80"  title="MOTOR"  >][motor]
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/gs_logo.jpg"      height="120" title="G+S"    >][gismo]
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/example_logo.png" height="120" title="EXAMPLE">][example]
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/motor_logo.jpg"   height="80"  title="MOTOR"  >][motor]
 
 <!-- Refernces -->
 [gismo]: http://www.gs.jku.at "G+S"

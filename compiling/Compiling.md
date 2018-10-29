@@ -99,22 +99,22 @@ $ make doc
 $ firefox doc/html/index.html
 ```
 #### Visual Studio Community 2017 _for Windows and macOS:_
-<img align="right" title="Visual Studio Team-Explorer" src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/visualstudio-teamexplorer.png"></img>
+<img align="right" title="Visual Studio Team-Explorer" src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/visualstudio-teamexplorer.png"></img>
 Click on ***File***, ***Open*** -> ***Open from Source Control***, the **Team Explorer - Connect** Window will be shown. 
 Under ***Local Git Repositories*** click on ***Clone***, enter `https://github.com/gismo/gismo.git` for the URL to the 
 Git repo, **disable *Recursively Clone Submodules*** and you can clone the repositorie to your local machine. After this, 
 Visual Studio opens the project and starts with the CMake process.
 
-<img align=left title="CMake Menu of Visual Studio" src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/visualstudio-cmake.png"></img>
+<img align=left title="CMake Menu of Visual Studio" src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/visualstudio-cmake.png"></img>
 In the **CMake** menuitem, that will be shown now, you can select what you want to build and change the settings. On the 
 first run of ***Change CMake Settings*** -> ***gismo*** you will be asked for what machine target you want to build. 
 
-![Platform Targets](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/visualstudio-platformtargets.png)
+![Platform Targets](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/visualstudio-platformtargets.png)
 
 This
 dialog creates a `CMakeSettings.json` file that contain your CMake configure options.
 
-![CMakeSettings.json](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/visualstudio-cmakesettings.png)
+![CMakeSettings.json]("https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/visualstudio-cmakesettings.png")
 
 The compiler itself is selected 
 trough the ***generator*** tag. Build type (CMAKE_BUILD_TYPE) refers to ***configurationType***. All other [[configuration options|Compiling#configuration-options]] can be given to the ***cmakeCommandArgs*** string.

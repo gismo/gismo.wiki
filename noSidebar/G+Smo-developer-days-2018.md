@@ -1,6 +1,6 @@
 **May 7-9, 2018, [Öckerö Maritime Center, Sweden](http://www.sjosakerhet.nu)**
 
-[Flyer](https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)
+[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)
 
 The G+Smo developers days will take place in Öckerö, from Monday 7th May at 14:00 until Wednesday 9th afternoon.
 

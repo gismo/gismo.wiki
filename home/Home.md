@@ -1,7 +1,7 @@
 <!-- References -->
 [gismo]: http://gs.jku.at "G+Smo" 
 
-[<img align="left" src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/g_plus_s_3d_256.png" title="G+Smo">](http://gs.jku.at/gismo/wiki/public/Gallery)
+[<img align="left" src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/g_plus_s_3d_256.png" title="G+Smo">](http://gs.jku.at/gismo/wiki/public/Gallery)
 G+Smo (Geometry + Simulation Modules, pronounced "gismo") is a new
 open-source C++ library that brings together mathematical tools for
 geometric design and numerical simulation. It is developed mainly by
@@ -48,13 +48,13 @@ Communication and links
 * Twitter: https://twitter.com/gismolib
 
 ---
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/gs_logo.jpg" height="80" title="G+S">][gismo]
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/motor_logo.jpg"     height="80" title="MOTOR">](http://motor-project.eu)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/fwf_logo1.png"      height="80" title="FWF">](https://www.fwf.ac.at/)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/ricam_logo_big.jpg" height="80" title="RICAM">](http://www.ricam.oeaw.ac.at)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/logooeaw.jpg"       height="80" title="OAW">](http://www.oeaw.ac.at/)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/ag_logo.png"        height="80" title="AG">](http://www.ag.jku.at)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/numa_logo.png"      height="80" title="NuMa">](http://www.numa.uni-linz.ac.at)
-[<img src="https://ricamsvn.ricam.oeaw.ac.at/trac/gismo/raw-attachment/wiki/public/Gallery/jkulogo_short.jpg"  height="80" title="JKU">](http://www.jku.at)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/gs_logo.jpg" height="80" title="G+S">][gismo]
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/motor_logo.jpg"     height="80" title="MOTOR">](http://motor-project.eu)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/fwf_logo1.png"      height="80" title="FWF">](https://www.fwf.ac.at/)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/ricam_logo_big.jpg" height="80" title="RICAM">](http://www.ricam.oeaw.ac.at)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/logooeaw.jpg"       height="80" title="OAW">](http://www.oeaw.ac.at/)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/ag_logo.png"        height="80" title="AG">](http://www.ag.jku.at)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/numa_logo.png"      height="80" title="NuMa">](http://www.numa.uni-linz.ac.at)
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/jkulogo_short.jpg"  height="80" title="JKU">](http://www.jku.at)
 [<img src="https://www.inria.fr/var/inria/storage/images/medias/inria/images-corps/logo-inria-institutionnel-couleur/422541-6-eng-GB/logo-inria-institutionnel-couleur_large.png"  height="80" title="Inria">](https://www.inria.fr/centre/sophia)
 [<img src="http://univ-cotedazur.fr/contenus-riches/images/logos/logo-uca"  height="65" title="Inria">](http://univ-cotedazur.fr/en)
