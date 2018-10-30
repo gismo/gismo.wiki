@@ -46,103 +46,53 @@ isogeometric analysis before adopting FEA practices.
 <table align="left" border="0">
     <tr>
       <td valign="top"> <!-- TODO: This tag gets border from CSS -->
-        <ul>
-          <li>
             <strong>Developers</strong>
-            <ul>
-              <li>Andrea Bressan</li>
-              <li>Florian Buchegger</li>
-              <li>Antonella Falini</li>
-              <li>Michael Haberleitner</li>
-              <li>Christoph Hofer</li>
-              <li>
-                <a class="ext-link" href="http://www.numa.uni-linz.ac.at/~chofreither/"><span class="icon">&#x200B;</span>Clemens Hofreither</a>
-              </li>
-              <li>Mario Kapl</li>
-              <li>
-                <a class="ext-link" href="https://www.dk-compmath.jku.at/people/gkiss/index_html"><span class="icon">&#x200B;</span>Gabor Kiss</a>
-              </li>
-              <li>Stefan Kleiss</li>
-              <li>
-                <a class="ext-link" href="http://www.angelos-m.info"><span class="icon">&#x200B;</span>Angelos Mantzaflaris</a>
-              </li>
-              <li>
-                <a class="ext-link" href="https://people.ricam.oeaw.ac.at/s.matculevich"><span class="icon">&#x200B;</span>Svetlana Matculevich</a>
-              </li>
-              <li>
-                <a class="ext-link" href="http://www.moorestephen.weebly.com"><span class="icon">&#x200B;</span>Stephen Moore</a>
-              </li>
-              <li>
-                <a class="ext-link" href="http://www.ag.jku.at/~mokris/"><span class="icon">&#x200B;</span>Dominik Mokris</a>
-              </li>
-              <li>
-                <a class="ext-link" href="http://www.numa.uni-linz.ac.at/~rafetseder/index.en.shtml"><span class="icon">&#x200B;</span>Katharina Rafetseder</a>
-              </li>
-              <li>Felix Scholz</li>
-              <li>
-                <a class="ext-link" href="http://www.numa.uni-linz.ac.at/~jarle/"><span class="icon">&#x200B;</span>Jarle Sogn</a>
-              </li>
-              <li>Jaka Speh</li>
-              <li>
-                <a class="ext-link" href="http://www.numa.uni-linz.ac.at/~stefant/personal/"><span class="icon">&#x200B;</span>Stefan Takacs</a>
-              </li>
-              <li>J&#xFC;rgen Vogl</li>
-              <li>Harald Weiner</li>
-              <li>Rainer Schneckenleitner</li>
-            </ul>
-          </li>
-        </ul>
+              <br>Andrea Bressan
+              <br>Florian Buchegger
+              <br>Antonella Falini
+              <br>Michael Haberleitner
+              <br>Christoph Hofer
+              <br><a class="ext-link" href="http://www.numa.uni-linz.ac.at/~chofreither/"><span class="icon">&#x200B;</span>Clemens Hofreither</a>
+              <br>Mario Kapl
+              <br><a class="ext-link" href="https://www.dk-compmath.jku.at/people/gkiss/index_html"><span class="icon">&#x200B;</span>Gabor Kiss</a>
+              <br>Stefan Kleiss
+              <br><a class="ext-link" href="http://www.angelos-m.info"><span class="icon">&#x200B;</span>Angelos Mantzaflaris</a>
+              <br><a class="ext-link" href="https://people.ricam.oeaw.ac.at/s.matculevich"><span class="icon">&#x200B;</span>Svetlana Matculevich</a>
+              <br><a class="ext-link" href="http://www.moorestephen.weebly.com"><span class="icon">&#x200B;</span>Stephen Moore</a>
+               <br><a class="ext-link" href="http://www.ag.jku.at/~mokris/"><span class="icon">&#x200B;</span>Dominik Mokris</a>
+               <br><a class="ext-link" href="http://www.numa.uni-linz.ac.at/~rafetseder/index.en.shtml"><span class="icon">&#x200B;</span>Katharina Rafetseder</a>
+              <br>Felix Scholz
+              <br><a class="ext-link" href="http://www.numa.uni-linz.ac.at/~jarle/"><span class="icon">&#x200B;</span>Jarle Sogn</a>
+              <br>Jaka Speh
+              <br><a class="ext-link" href="http://www.numa.uni-linz.ac.at/~stefant/personal/"><span class="icon">&#x200B;</span>Stefan Takacs</a>
+              <br>J&#xFC;rgen Vogl
+              <br>Harald Weiner
+              <br>Rainer Schneckenleitner
       </td>
       <td valign="top">
-        <ul>
-          <li>
             <strong>Scientific board</strong>
-            <ul>
-              <li>
-                <a class="ext-link" href="http://www.ag.jku.at/jue_bio_en.htm"><span class="icon">&#x200B;</span>Bert Juettler</a>
-              </li>
-              <li>
-                <a class="ext-link" href="http://www.numa.uni-linz.ac.at/~ulanger"><span class="icon">&#x200B;</span>Ulrich Langer</a>
-              </li>
-              <li>
-                <a class="ext-link" href="http://www.numa.uni-linz.ac.at/~zulehner"><span class="icon">&#x200B;</span>Walter Zulehner</a>
-              </li>
-            </ul>
-          </li>
-        </ul>
+            <br><a class="ext-link" href="http://www.ag.jku.at/jue_bio_en.htm"><span class="icon">&#x200B;</span>Bert Juettler</a>
+            <br><a class="ext-link" href="http://www.numa.uni-linz.ac.at/~ulanger"><span class="icon">&#x200B;</span>Ulrich Langer</a>
+            <br><a class="ext-link" href="http://www.numa.uni-linz.ac.at/~zulehner"><span class="icon">&#x200B;</span>Walter Zulehner</a>
       </td>
       <td valign="top">
-        <ul>
-          <li>
             <strong>External contributors</strong>
-            <ul>
-              <li><a class="ext-link" href="http://www.mathematik.uni-kl.de/en/das/members/msc-anmol-goyal/"><span class="icon">&#x200B;</span>Anmol Goyal</a> (TU. Kaiserslautern) </li>
-              <li><a class="ext-link" href="http://www.imp.p.lodz.pl/staff.html"><span class="icon">&#x200B;</span>Andrzej Jaeschke</a> (Lodz University of Technology) </li>
-              <li><a class="ext-link" href="http://vis.uni-kl.de/people/lohfink"><span class="icon">&#x200B;</span>Anna-Pia Lohfink</a> (TU. Kaiserslautern) </li>
-              <li><a class="ext-link" href="http://ta.twi.tudelft.nl/nw/users/matthias"><span class="icon">&#x200B;</span>Matthias M&#xF6;ller</a> (TU. Delft) </li>
-              <li><a class="ext-link" href="http://www.mathematik.uni-kl.de/en/das/members/dipl-math-alexander-shamanskiy"><span class="icon">&#x200B;</span>Alexander Shamanskiy</a> (TU. Kaiserslautern) </li>
-              <li><a class="ext-link" href="http://ta.twi.tudelft.nl/nw/users/rtielen"><span class="icon">&#x200B;</span>Roel Tielen</a> (TU. Delft) </li>
-              <li><a class="ext-link" href="http://www.mathematik.uni-kl.de/en/das/members/dipl-tech-math-oliver-weeger"><span class="icon">&#x200B;</span>Oliver Weeger</a> (TU. Kaiserslautern) </li>
-              <li><a class="ext-link" href="http://xiayang.weebly.com"><span class="icon">&#x200B;</span>Yang Xia</a> (U. Hong Kong) </li>
-            </ul>
-          </li>
-        </ul>
+            <br><a class="ext-link" href="http://www.mathematik.uni-kl.de/en/das/members/msc-anmol-goyal/"><span class="icon">&#x200B;</span>Anmol Goyal</a> (TU. Kaiserslautern)
+            <br><a class="ext-link" href="http://www.imp.p.lodz.pl/staff.html"><span class="icon">&#x200B;</span>Andrzej Jaeschke</a> (Lodz University of Technology)
+             <br><a class="ext-link" href="http://vis.uni-kl.de/people/lohfink"><span class="icon">&#x200B;</span>Anna-Pia Lohfink</a> (TU. Kaiserslautern)
+             <br><a class="ext-link" href="http://ta.twi.tudelft.nl/nw/users/matthias"><span class="icon">&#x200B;</span>Matthias M&#xF6;ller</a> (TU. Delft)
+             <br><a class="ext-link" href="http://www.mathematik.uni-kl.de/en/das/members/dipl-math-alexander-shamanskiy"><span class="icon">&#x200B;</span>Alexander Shamanskiy</a> (TU. Kaiserslautern)
+             <br><a class="ext-link" href="http://ta.twi.tudelft.nl/nw/users/rtielen"><span class="icon">&#x200B;</span>Roel Tielen</a> (TU. Delft)
+             <br><a class="ext-link" href="http://www.mathematik.uni-kl.de/en/das/members/dipl-tech-math-oliver-weeger"><span class="icon">&#x200B;</span>Oliver Weeger</a> (TU. Kaiserslautern)
+              <br><a class="ext-link" href="http://xiayang.weebly.com"><span class="icon">&#x200B;</span>Yang Xia</a> (U. Hong Kong)
       </td>
       <td valign="top">
-        <ul>
-          <li>
             <strong>Past developers</strong>
-            <ul>
-              <li><a class="ext-link" href="http://www.dsi.unifi.it/users/giannell/index.html"><span class="icon">&#x200B;</span>Carlotta Giannelli</a> (U. Florence) </li>
-              <li><a class="ext-link" href="http://www.ewi.tudelft.nl/en/the-faculty/departments/applied-mathematics/numerical-analysis/people/postdoc/ir-f-khatami/"><span class="icon">&#x200B;</span>Faraz Khatami</a> (TU. Delft) </li>
-              <li>David Mayer </li>
-              <li><a class="ext-link" href="http://www.ag.jku.at/~nguyen/"><span class="icon">&#x200B;</span>Manh Dang Nguyen</a> (U. Florida) </li>
-              <li>
-                <a class="ext-link" href="http://www.ag.jku.at/~pauley/"><span class="icon">&#x200B;</span>Michael Pauley</a>
-              </li>
-            </ul>
-          </li>
-        </ul>
+            <br><a class="ext-link" href="http://www.dsi.unifi.it/users/giannell/index.html"><span class="icon">&#x200B;</span>Carlotta Giannelli</a> (U. Florence)
+            <br><a class="ext-link" href="http://www.ewi.tudelft.nl/en/the-faculty/departments/applied-mathematics/numerical-analysis/people/postdoc/ir-f-khatami/"><span class="icon">&#x200B;</span>Faraz Khatami</a> (TU. Delft) 
+            <br>David Mayer
+            <br><a class="ext-link" href="http://www.ag.jku.at/~nguyen/"><span class="icon">&#x200B;</span>Manh Dang Nguyen</a> (U. Florida)
+            <br><a class="ext-link" href="http://www.ag.jku.at/~pauley/"><span class="icon">&#x200B;</span>Michael Pauley</a>
       </td>
     </tr>
 </table>
