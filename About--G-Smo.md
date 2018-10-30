@@ -48,7 +48,7 @@ isogeometric analysis before adopting FEA practices.
       <td valign="top"> <!-- TODO: This tag gets border from CSS -->
         <ul>
           <li>
-            <strong>Current Developers</strong>
+            <strong>Developers</strong>
             <ul>
               <li>Andrea Bressan</li>
               <li>Florian Buchegger</li>
