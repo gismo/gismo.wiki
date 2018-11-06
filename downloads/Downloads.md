@@ -15,7 +15,7 @@ Compilation status:
 
 A better way to obtain the latest revision from [​GitHub][github] and additionally have the convinience to receive updates of the code is to use Git or SVN. On **Linux**/**macOS**, you may checkout the latest revision using
 * Subversion: `svn co https://github.com/gismo/gismo/trunk gismo`
-* Git:        `git clone https://github.com/gismo/gismo.git`
+* Git:        `git clone https://github.com/gismo/gismo.git` or `git clone git@github.com:gismo/gismo.git` (this uses ssh)
 
 On **Windows**:
 If you use subversion you may use the
