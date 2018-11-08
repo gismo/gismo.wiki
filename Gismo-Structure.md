@@ -3,7 +3,7 @@
 
 Gismo itself has at the moment 1 superproject with 3 submodules that can be found under extensions.
 
-The superproject, called gismo-stable (or short gismo) is under https://github.com/gismo/gismo/ - former gismo/trunk/stable on RICAM-SVN
+The superproject, called gismo-stable (or short gismo) is under https://github.com/gismo/gismo
 
 The 3 submodules, that are private and only reachable for allowed users, are:
 * unsupported
