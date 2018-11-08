@@ -17,4 +17,5 @@
   * [[Code formatting|Contributing#code-style-and-formatting]]
 * [[FAQ|Frequently-asked-questions]]
 * [[Gallery]]
+* [[Project Structure|Gismo-Structure]]
 * [[Code documentation|http://gismo.github.io]]
