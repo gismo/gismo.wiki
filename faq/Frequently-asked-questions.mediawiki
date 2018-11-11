@@ -15,17 +15,17 @@ If you are referring to code which you have developed and is (or will become) pa
 * The following publications:
 
  @incollection{lmmt2015,
-  title =	 {Multipatch discontinuous {G}alerkin isogeometric analysis},
-  author =	 {Ulrich Langer and Angelos Mantzaflaris and Stephen Moore and Ioannis Toulopoulos},
-  year =	 {2015},
+  title =        {Multipatch discontinuous {G}alerkin isogeometric analysis},
+  author =       {Ulrich Langer and Angelos Mantzaflaris and Stephen Moore and Ioannis Toulopoulos},
+  year =         {2015},
   arxiv =        {http://arxiv.org/abs/1411.2478},
   booktitle =    {Isogeometric Analysis and Applications},
-  series =	 {Lecture Notes in Computational Science and Engineering},
-  url =		 {http://link.springer.com/chapter/10.1007/978-3-319-23315-4_1},
+  series =       {Lecture Notes in Computational Science and Engineering},
+  url =	         {http://link.springer.com/chapter/10.1007/978-3-319-23315-4_1},
   publisher= {Springer},
   pages= {1-32},
   isbn={978-3-319-23315-4},
-  doi="10.1007/978-3-319-23315-4_1",
+  doi="10.1007/978-3-319-23315-4_1"
  }
 
  @article{jlmmz2014,
@@ -39,7 +39,7 @@ If you are referring to code which you have developed and is (or will become) pa
   pages     =  {961-962},
   year      =  2014,
   url       =  {http://dx.doi.org/10.1002/pamm.201410461},
-  note      =  {Special Issue: 85th Annual Meeting of the Int. Assoc. of Appl. Math. and Mech. (GAMM), Erlangen 2014}
+  note      =  {Special Issue: 85th GAMM, Erlangen 2014}
  }
 
 ==== How to compile only one executable instead of all ? ====
