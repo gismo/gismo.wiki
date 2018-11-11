@@ -6,13 +6,14 @@ There are currently two entries that can be used, here are the bibtex data:
  @misc{gismoweb,
  author = {Angelos Mantzaflaris and ... and others (see website)},
  title  = {G+Smo (Geometry plus Simulation modules) v0.8.1},
- howpublished = {http://gs.jku.at/gismo},
- year         = {2017}
+ howpublished = {http://github.com/gismo},
+ year         = {2018}
  }
 
 If you are referring to code which you have developed and is (or will become) part of the library then you can add your name (or other relevant authors) in the list of authors.
 
 * The following publications:
+
  @incollection{lmmt2015,
   title =	 {Multipatch discontinuous {G}alerkin isogeometric analysis},
   author =	 {Ulrich Langer and Angelos Mantzaflaris and Stephen Moore and Ioannis Toulopoulos},
@@ -26,7 +27,7 @@ If you are referring to code which you have developed and is (or will become) pa
   isbn={978-3-319-23315-4},
   doi="10.1007/978-3-319-23315-4_1",
  }
- 
+
  @article{jlmmz2014,
   author    =  {Bert Juettler and Ulrich Langer and Angelos Mantzaflaris and Stephen Moore and Walter Zulehner},
   title     =  {Geometry + Simulation Modules: Implementing Isogeometric Analysis},
@@ -150,13 +151,13 @@ There are many ways to get such a the solution:
  // Using the QR decomposition (with column pivoting for accuracy)
  gsVector<T> x = A.colPivHouseholderQr().solve(b);
 
- 
+
  // Using the QR decomposition (with full pivoting for more accuracy - but slower)
  gsVector<T> x = A.fullPivHouseholderQr().solve(b);
- 
+
  // Using the SVD decomposition (most accurate method)
  gsVector<T> x = A.jacobiSvd(Eigen::ComputeThinU | Eigen::ComputeThinV).solve(b);
- 
+
  // Using the normal equations (will not work good if A is ill-conditioned)
  gsVector<T> x = (A.transpose() * A).ldlt().solve(A.transpose() * b);
 
