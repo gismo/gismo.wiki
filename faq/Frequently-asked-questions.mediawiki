@@ -21,7 +21,7 @@ If you are referring to code which you have developed and is (or will become) pa
   arxiv =        {http://arxiv.org/abs/1411.2478},
   booktitle =    {Isogeometric Analysis and Applications},
   series =       {Lecture Notes in Computational Science and Engineering},
-  url =	         {http://link.springer.com/chapter/10.1007/978-3-319-23315-4_1},
+  url =          {http://link.springer.com/chapter/10.1007/978-3-319-23315-4_1},
   publisher= {Springer},
   pages= {1-32},
   isbn={978-3-319-23315-4},
