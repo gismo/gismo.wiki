@@ -198,6 +198,9 @@ description of each option follows:
   The location for installation of the library, e.g. */usr/local* on
   some Linux systems.
 
+* `NOSNIPPTES`:
+  Turn to `ON` if you want to build doxygen documentation without building snippets - fastens up doxygen build.
+
 ## Source directory tree
 
 The source tree consists of the following sub-folders:
