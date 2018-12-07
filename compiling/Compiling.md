@@ -201,6 +201,9 @@ description of each option follows:
 * `NOSNIPPTES`:
   Turn to `ON` if you want to build doxygen documentation without building snippets - fastens up doxygen build.
 
+* `GISMO_WARNINGS`:
+  Turn to `ON` if you want see more warnings. This is useful to clean up the code during development.
+
 ## Source directory tree
 
 The source tree consists of the following sub-folders:
