@@ -54,6 +54,11 @@ If you use **Visual Studio 2017 (or newer)** or **[CLion](https://www.jetbrains.
 * **Recommended**:
   * [Paraview](http://www.paraview.org/download "paraview.org") for visualization: **G+Smo** can produce Paraview files for 
   visualization of geometric objects. These can be opened as soon as Paraview is installed on your system.
+  * An IDE with CMake support like:
+    * CLion (free for students), all major systems
+    * Visual Studio Community 2017, Windows and macOS
+    * Qt Creator
+    * ...
 
 ## Configuring and building
 
