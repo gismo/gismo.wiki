@@ -1,14 +1,18 @@
 [data]:https://github.com/gismo/data
 [gsUnitTest]:https://github.com/gismo/gsUnitTest
 
-Gismo itself has at the moment 1 superproject with 3 submodules that can be found under extensions.
+Gismo itself has at the moment 1 superproject with 5 submodules that can be found under extensions.
 
 The superproject, called gismo-stable (or short gismo) is under https://github.com/gismo/gismo
 
-The 3 submodules, that are private and only reachable for allowed users, are:
-* unsupported
-* motor
+The 5 submodules, that are mainly private and only reachable for allowed users, are:
+* [unsupported]
+* [motor]
 * [gsUnitTest]
+* [gsElasticity]
+* [gsExaStencils]
+
+With `cmake . -DGISMO_<submodule>=ON` one can include them into the project.
 
 ### Folder structure
 ##### Gismo
@@ -22,6 +26,8 @@ gismo                      build with `make gismo`
 ├── examples                 Examples, build with `make examples`
 ├── extensions               Optional additional features that can be compiled along G+Smo
 │   ├── ...
+│   ├── gsElasticity           gsElasticity submodule
+│   ├── gsExaStencils          gsExaStencils submodule
 │   ├── gsUnitTest             gsUnitTest submodule
 │   ├── motor                  motor submodule
 │   └── unsupported            unsupported submodule
