@@ -14,18 +14,19 @@ Compilation status:
 [![](https://scan.coverity.com/projects/7344/badge.svg "coverity.com")](https://scan.coverity.com/projects/filiatra-gismo)
 
 A better way to obtain the latest revision from [​GitHub][github] and additionally have the convinience to receive updates of the code is to use Git or SVN. On **Linux**/**macOS**, you may checkout the latest revision using
-* Subversion: `svn co https://github.com/gismo/gismo/trunk gismo`
-* Git:        
-  `git clone https://github.com/gismo/gismo.git` or \
+* Git:
+  `git clone https://github.com/gismo/gismo.git` (recommend) or \
   `git clone git@github.com:gismo/gismo.git` (this uses ssh)
+* Subversion: `svn co https://github.com/gismo/gismo/trunk gismo`
+
 
 On **Windows**:
+For git you can use [GitHub Windows client](https://windows.github.com) or any other client.
 If you use subversion you may use the
 [TortoiseSVN](http://tortoisesvn.net/downloads.html) client to check
 out the repository, using the same URL as above. It is recommended
 that during installation you choose to have the svn.exe available in
-your PATH environmental variable. For git you can use
-[GitHub Windows client](https://windows.github.com) or any other client.
+your PATH environmental variable.
 
 If you are interested in a specific version of the library you can download zip files of [specific releases](https://github.com/gismo/gismo/releases).
 
