@@ -25,7 +25,7 @@ are a C++ compiler and the [CMake](http://www.cmake.org) configuration
 tools. In detail:
 
 As an example, on a clean Ubuntu installation, the packages *g++*, *libstdc++* and *libstdc++-dev* are needed (as well 
-as *cmake*, and possibly *svn*).
+as *cmake*, and possibly *svn* or *git*).
 
 * **Operating systems:**
   * MS Windows
@@ -36,7 +36,7 @@ as *cmake*, and possibly *svn*).
 
 > Note: On Windows, it is recommended that during installation you choose to have the CMake tools added to your `PATH` 
 environmental variable.\
-If you use Visual Studio 2017 (or newer) or [CLion](https://www.jetbrains.com/clion/), you may not need to install CMake cause it's bundled with this IDEs.
+If you use **Visual Studio 2017 (or newer)** or **[CLion](https://www.jetbrains.com/clion/)**, you **need not to install CMake** cause it's bundled with this IDEs - select the **UNIX Build Tools target** in the ***Visual Studio Installer***.
 
 * **Compilers** tested include recent versions of:
   * [GNU GCC](https://gcc.gnu.org "gcc.gnu.org")
