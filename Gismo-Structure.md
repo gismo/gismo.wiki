@@ -1,5 +1,9 @@
 [data]:https://github.com/gismo/data
 [gsUnitTest]:https://github.com/gismo/gsUnitTest
+[unsupported]:https://github.com/gismo/unsupported
+[motor]:https://github.com/gismo/motor
+[gsElasticity]:https://github.com/gismo/gsElasticity
+[gsExaStencils]:https://github.com/gismo/gsExaStencils
 
 Gismo itself has at the moment 1 superproject with 5 submodules that can be found under extensions.
 
