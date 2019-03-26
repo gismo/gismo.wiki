@@ -60,6 +60,8 @@ If you use **Visual Studio 2017 (or newer)** or **[CLion](https://www.jetbrains.
     * Qt Creator
     * ...
 
+> Note: if your IDE supports CMake, let it do the base configuration for you
+
 ## Configuring and building
 
 The compilation requires configuration using CMake at a new, empty
