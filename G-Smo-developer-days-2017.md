@@ -9,7 +9,7 @@ The G+Smo developers days will take place February 1-3, 2017.
 
 Organizers: Matthias Möller, Deborah Dongor (contact: D.M.Dongor@tudelft.nl)
 
-[[Previous event in 2015|G+Smo-developer-days-2015]] [[Next event in 2018|G+Smo-developer-days-2018]]
+[[Previous event in 2015|G+Smo-developer-days-2015]] - [[Next event in 2018|G+Smo-developer-days-2018]]
 
 ## Information
 
