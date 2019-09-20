@@ -1,4 +1,4 @@
-## Axel Plugin
+## Axl Plugin
 
 Plugin for the [Axel Modeler](http://axel.inria.fr). In order to compile and use the Axel plugin, first we need to 
 fetch and compile Axel. Then we can compile the plugin in gismo. Detailed instructions follow.
