@@ -21,6 +21,6 @@ Time | Tuesday | Wednesday | Thursday | Friday
 12:00 - 13:30pm | Lunch break    | Lunch break | Lunch break | Lunch | 
 13:30 - 16:30pm |*Tutorial 2* <br> Geometry    | *Tutorial 4* <br> Writing code | Presentations from participants|  | 
 16:30 - 18:00pm |Hands-on session  <br>      | Hands-on session <br>   | Hands-on session   |  |
-                |                              | 19:00 Dinner at [Schlosscafe](http://www.linz.at/english/Tourism/1149.asp)   | 18:30 [Glühwein/Punsch session](http://www.christkindlmarkt-linz.at)   |  |
+|                              | 19:00 Dinner at [Schlosscafe](http://www.linz.at/english/Tourism/1149.asp)   | 18:30 [Glühwein/Punsch session](http://www.christkindlmarkt-linz.at)   |  |
 
 [Material for participants](https://people.ricam.oeaw.ac.at/gismo/workshop/linz15)
