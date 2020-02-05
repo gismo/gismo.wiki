@@ -20,11 +20,11 @@ The 6 submodules, that are mainly private and only reachable for allowed users, 
 
 With `cmake . -DGISMO_<submodule>=ON` one can include them into the project.
 
-`-DGISMO_UNSUPPORTED=ON`
-`-DGISMO_MOTOR=ON`
-`-DGISMO_ELASTICITY=ON`
-`-DGISMO_EXASTENCILS=ON`
-`-DGISMO_COMPFLOW=ON`
+* `-DGISMO_UNSUPPORTED=ON`
+* `-DGISMO_MOTOR=ON`
+* `-DGISMO_ELASTICITY=ON`
+* `-DGISMO_EXASTENCILS=ON`
+* `-DGISMO_COMPFLOW=ON`
 
 > Note: we may plan that all extension will be switchable in this way - regardless of submodule or not.
 
