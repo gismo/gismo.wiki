@@ -5,7 +5,7 @@
 [gsElasticity]:https://github.com/gismo/gsElasticity
 [gsExaStencils]:https://github.com/gismo/gsExaStencils
 
-Gismo itself has at the moment 1 superproject with 5 submodules that can be found under extensions.
+Gismo itself has at the moment 1 superproject with 6 submodules that can be found under extensions.
 
 The superproject, called gismo-stable (or short gismo) is under https://github.com/gismo/gismo
 
@@ -15,6 +15,7 @@ The 5 submodules, that are mainly private and only reachable for allowed users, 
 * [gsUnitTest]
 * [gsElasticity]
 * [gsExaStencils]
+* [gsCompFlow]
 
 With `cmake . -DGISMO_<submodule>=ON` one can include them into the project.
 
@@ -22,6 +23,7 @@ With `cmake . -DGISMO_<submodule>=ON` one can include them into the project.
 `-DGISMO_MOTOR=ON`
 `-DGISMO_ELASTICITY=ON`
 `-DGISMO_EXASTENCILS=ON`
+`-DGISMO_COMPFLOW=ON`
 
 > Note: we may plan that all extension will be switchable in this way - regardless of submodule or not.
 
@@ -37,6 +39,7 @@ gismo                      build with `make gismo`
 ├── examples                 Examples, build with `make examples`
 ├── extensions               Optional additional features that can be compiled along G+Smo
 │   ├── ...
+│   ├── gsCompFlow             gsCompFlow submodule
 │   ├── gsElasticity           gsElasticity submodule
 │   ├── gsExaStencils          gsExaStencils submodule
 │   ├── gsUnitTest             gsUnitTest submodule
