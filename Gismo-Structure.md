@@ -4,12 +4,13 @@
 [motor]:https://github.com/gismo/motor
 [gsElasticity]:https://github.com/gismo/gsElasticity
 [gsExaStencils]:https://github.com/gismo/gsExaStencils
+[gsCompFlow]:https://github.com/gismo/gsCompFlow
 
 Gismo itself has at the moment 1 superproject with 6 submodules that can be found under extensions.
 
 The superproject, called gismo-stable (or short gismo) is under https://github.com/gismo/gismo
 
-The 5 submodules, that are mainly private and only reachable for allowed users, are:
+The 6 submodules, that are mainly private and only reachable for allowed users, are:
 * [unsupported]
 * [motor]
 * [gsUnitTest]
