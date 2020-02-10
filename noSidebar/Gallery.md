@@ -187,7 +187,7 @@ For IGA, the ability to obtain exact, non-singular parameterizations of not only
   <caption align="top">
     <p>We solve the Poisson Equation on a triangle domain with three patches in the new basis of multipatch B-splines with enhanced smoothness (MPBES).</p>
     <p>The first picture shows the domain and the exact solution, the second picture compares the derivative of the numerical solutions that are achieved
-       using C^0^ multipatch (on the left) and the new MPBES (on the right).
+       using C0 multipatch (on the left) and the new MPBES (on the right).
        <a href="http://www.ag.jku.at/pubs/2015bjm.pdf">Buchegger et al.</a></p>
   </caption>
   <tr align=center>
@@ -204,7 +204,7 @@ For IGA, the ability to obtain exact, non-singular parameterizations of not only
 Poisson Equation solving on a tunnel-shaped domain with ten patches with MPBES using adaptive refinement.
 
 The first picture shows the domain and the exact solution, the second picture shows the mesh after seven adaptive refinement steps.
-<a href="http://www.ag.jku.at/pubs/2015bjm.pdf Buchegger et al.</a>
+<a href="http://www.ag.jku.at/pubs/2015bjm.pdf"> Buchegger et al.</a>
   </caption>
   <tr align=center>
     <td><a href="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/TunnelPatchesAndSolution.png">
