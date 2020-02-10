@@ -129,7 +129,7 @@ For IGA, the ability to obtain exact, non-singular parameterizations of not only
     <p>A G-shaped volume domain. We solve a diffusion problem with adaptively refined THB-splines.</p>
     <p>The color corresponds to the value of the solution of the problem. Four levels of adaptive refinement are used here.</p>
     <p>The refinement is driven by a residual error estimator and is concentrated to the regions of activity of the solution.</p>
-    The parametric element mesh with elements are colored according to the hierarchical level of refinement. Giannelli et al. 
+    The parametric element mesh with elements are colored according to the hierarchical level of refinement. <a href="https://www.sciencedirect.com/science/article/pii/S0045782515003540">Giannelli et al.</a> 
     <a href="http://gs.jku.at/pubs/NFNreport30.pdf">tech. report</a>
   </caption>
   <tr align=center>
