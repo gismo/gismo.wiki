@@ -14,4 +14,4 @@ Topics include
 * Adaptivity using hierarchical splines
 * Extension modules such as Trilinos and IPOPT
 
-First session will start at 10:00 on Thursday March 13. More details will appear on this page later.
+First session will start at 10:00 on Thursday March 12. More details will appear on this page later.
