@@ -17,7 +17,7 @@ The current status of the compilation on Linux, macOS and MS Windows is:
 [![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true "appveyor.com")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
 
 > Short version: Go to the source directory and type `make`. G+Smo will build in the *./build* subfolder. Alternatively 
-call `cmake [path to gismo source]` from the folder of your choice.
+call `cmake [path to gismo source]` from the build-folder of your choice. Afterward you can start the build with `make` or `cmake --build .` (Last one works also under Windows with Visual Studio, no call of `nmake` is needed, and the setting of the compiler still works from cmake).
 
 ## Prerequisites
 The library uses standard C++ code and has minimal requirements. These
