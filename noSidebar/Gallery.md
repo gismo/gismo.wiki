@@ -218,7 +218,7 @@ The first picture shows the domain and the exact solution, the second picture sh
   <caption align="top">
     <p>Vector field visualization using line integral convolution. First two images show a scalar field in addition, the last two fields show results of a linear elasticity equation. 
        Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
-       http://motor-project.eu
+       https://cordis.europa.eu/project/id/678727
   </caption>
   <tr align=center>
     <td><a href="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/lic-collage.jpg">
@@ -235,7 +235,7 @@ The first picture shows the domain and the exact solution, the second picture sh
   <caption align="top">
     <p>Surface visualization. Pictures on the right show different modi: All outer surfaces, UV-surface, UW-surface, VW-surface.
        Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
-       http://motor-project.eu
+       https://cordis.europa.eu/project/id/678727
   </caption>
   <tr align=center>
     <td><a href="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/solid-collage.jpg">
@@ -252,7 +252,7 @@ The first picture shows the domain and the exact solution, the second picture sh
   <caption align="top">
     <p>Glyph based visualization of scalar fields (color, shape) and vector fields (rotation).
        Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
-       http://motor-project.eu
+       https://cordis.europa.eu/project/id/678727
   </caption>
   <tr align=center>
     <td><a href="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/superquadrics-collage.jpg">
@@ -267,7 +267,7 @@ The first picture shows the domain and the exact solution, the second picture sh
   <caption align="top">
     <p>Volume visualization using opacity. Top left image shows the result of a simple heat equation on a cube, remaining images show the possibility to isolate areas of a chosen range of scalar values by changing the transfer function.
        Accessible in class gsRender for 3D NURBS and 3D B-Splines.</p>
-       http://motor-project.eu
+       https://cordis.europa.eu/project/id/678727
   </caption>
   <tr align=center>
     <td><a href="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/volume-collage.jpg">
