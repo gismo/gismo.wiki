@@ -177,4 +177,4 @@ European Union.
 <!-- Refernces -->
 [gismo]: http://www.gs.jku.at "G+S"
 [example]: http://www.ag.jku.at/example "EXAMPLE"
-[motor]: http://motor-project.eu "MOTOR"
+[motor]: https://cordis.europa.eu/project/id/678727 "MOTOR"
