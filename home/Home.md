@@ -8,7 +8,7 @@ geometric design and numerical simulation. It is developed mainly by
 researchers and PhD students. It implements the relatively new
 paradigm of [isogeometric analysis](http://en.wikipedia.org/wiki/Isogeometric_analysis), which suggests the use of
 a unified framework in the design and analysis pipeline.
-G+Smo is an object-oriented, cross-platform, template C++ library and
+**G+Smo** is an object-oriented, cross-platform, template C++ library and
 follows the generic programming principle, with a focus on both
 efficiency and ease of use.
 The library is partitioned into smaller entities, called modules.
