@@ -14,12 +14,18 @@ Compilation status:
 [![](https://scan.coverity.com/projects/7344/badge.svg "coverity.com")](https://scan.coverity.com/projects/filiatra-gismo)
 
 A better way to obtain the latest revision from [​GitHub][github] and additionally have the convinience to receive updates of the code is to use Git or SVN. On **Linux**/**macOS**, you may checkout the latest revision using
-* Git:
-  `git clone https://github.com/gismo/gismo.git` (recommend) or \
-  `git clone git@github.com:gismo/gismo.git` (this uses ssh)
-* Subversion: `svn co https://github.com/gismo/gismo/trunk gismo`
-
-
+* Git: (recommend)
+  ```
+  git clone https://github.com/gismo/gismo.git
+  ```
+  or (using ssh)
+  ```
+  git clone git@github.com:gismo/gismo.git
+  ```
+* Subversion: 
+  ```
+  svn co https://github.com/gismo/gismo/trunk gismo
+  ```
 On **Windows**:
 For git you can use [GitHub Windows client](https://windows.github.com) or any other client.
 If you use subversion you may use the
