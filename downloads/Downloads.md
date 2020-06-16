@@ -13,7 +13,9 @@ Compilation status:
 [![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true "appveyor.com")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
 [![](https://scan.coverity.com/projects/7344/badge.svg "coverity.com")](https://scan.coverity.com/projects/filiatra-gismo)
 
-A better way to obtain the latest revision from [​GitHub][github] and additionally have the convinience to receive updates of the code is to use Git or SVN. On **Linux**/**macOS**, you may checkout the latest revision using
+A better way to obtain the latest revision from [​GitHub][github] and additionally have the convinience to receive updates of the code is to use Git or SVN. 
+
+On **Linux**/**macOS**, you may checkout the latest revision using
 * Git: (recommend)
   ```
   git clone https://github.com/gismo/gismo.git
