@@ -36,7 +36,7 @@ as *cmake*, and possibly *svn* or *git*).
 
 > Note: On Windows, it is recommended that during installation you choose to have the CMake tools added to your `PATH` 
 environmental variable.\
-If you use **Visual Studio 2017 (or newer)** or **[CLion](https://www.jetbrains.com/clion/)**, you **need not to install CMake** cause it's bundled with this IDEs - select the **UNIX Build Tools target** in the ***Visual Studio Installer***.
+If you use **Visual Studio 2017 (or newer)** or **[CLion](https://www.jetbrains.com/clion/)**, you **can skip the installation of CMake** because it is bundled with these IDEs - select the **UNIX Build Tools target** in the ***Visual Studio Installer***.
 
 * **Compilers** tested include recent versions of:
   * [GNU GCC](https://gcc.gnu.org "gcc.gnu.org")
