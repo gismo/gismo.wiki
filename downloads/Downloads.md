@@ -51,11 +51,11 @@ Once you have Docker installed, you can run a G+Smo docker image by
 executing the following command:
 
 ```bash
-docker run --rm -ti mmoelle1/gismo:latest-gcc-release
+docker run --rm -ti mmoelle1/gismo:latest-ubuntu16.04-gcc5-release
 ```
 
-This will download the docker image `gismo:latest-gcc-release` from
-https://hub.docker.com/r/mmoelle1/gismo and start the
+This will download the docker image `gismo:latest-ubuntu16.04-gcc5-release`
+from https://hub.docker.com/r/mmoelle1/gismo and start the
 container. You will be logged in under username `gismo` with standard
 password `gismo`. The `--rm` flag to the `docker run` command ensures
 that the container is removed upon termination. The directory
@@ -63,7 +63,7 @@ that the container is removed upon termination. The directory
 example and tutorial applications can be run directly, e.g.:
 
 ```bash
-docker run --rm -ti mmoelle1/gismo:latest-gcc-release geometry_example
+docker run --rm -ti mmoelle1/gismo:latest-ubuntu16.04-gcc5-release geometry_example
 ```
 
 If you want to access data that is stored in a directory on your host
@@ -74,7 +74,7 @@ on your host computer (`$(pwd)`) accessible under `/home/gismo/shared`
 in the docker container you need start the docker image as follows:
 
 ```bash
-docker run --rm -ti -v $(pwd):/home/gismo/shared mmoelle1/gismo:latest-gcc-release
+docker run --rm -ti -v $(pwd):/home/gismo/shared mmoelle1/gismo:latest-ubuntu16.04-gcc5-release
 ```
 
 It is also possible to mount a directory on your host computer to a
@@ -82,13 +82,15 @@ directory of the Docker container and make it the working (`-w`) so
 that files generated inside the Docker container are accessible on
 your host computer:
 ```bash
-docker run --rm -ti -w/home/gismo/shared -v $(pwd):/home/gismo/shared mmoelle1/gismo:latest-gcc-release
+docker run --rm -ti -w/home/gismo/shared -v $(pwd):/home/gismo/shared mmoelle1/gismo:latest-ubuntu16.04-gcc5-release
 ```
 
 The following docker images are built nightly:
 
-* `latest-gcc-trilinos-release` built with GCC 7.x in Release mode with OpenMP enabled and [Trilinos](http://trilinos.org) support
-* `latest-gcc-release` built with GCC 7.x in Release mode with OpenMP enabled
-* `latest-gcc-debug` built with GCC 7.x in Debug mode with OpenMP enabled
-* `latest-clang-release` built with Clang 5.0 in Release mode
-* `latest-clang-debug` built with Clang 5.0 in Debug mode
+* `latest-ubuntu16.04-clang3.8-[release|debug]` built with Clang 3.8 in release/debug mode with OpenMP disabled
+* `latest-ubuntu16.04-gcc5-[release|debug]` built with GCC 5.x in release/debug mode with OpenMP enabled
+* `latest-ubuntu18.04-clang6.0-cxx11-[release|debug]` built with Clang 6.0 using C++11 standard in release/debug mode with OpenMP disabled
+* `latest-ubuntu18.04-gcc7-cxx11-[release|debug]` built with GCC 7.x using C++11 standard in release/debug mode with OpenMP enabled
+* `latest-ubuntu20.04-clang10-cxx14-[release|debug]` built with Clang 10 using C++14 standard in release/debug mode with OpenMP disabled
+* `latest-ubuntu20.04-gcc9-cxx14-[release|debug]` built with GCC 9.x using C++14 standard in release/debug mode with OpenMP enabled
+* `latest-ubuntu16.04-gcc5-cxx11-trilinos-[release|debug]` built with GCC 5.x using C++11 standard in Release|Debug mode with OpenMP and MPI enabled and [Trilinos](http://trilinos.org) support
