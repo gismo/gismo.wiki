@@ -42,10 +42,6 @@ After downloading the sources you can continue in the
 **[[Compiling section|Compiling]]**.
 
 ## Docker images
-
-Build status:
-[![pipeline status](https://gitlab.tudelft.nl/gismo/gismo-docker/badges/master/pipeline.svg)](https://gitlab.tudelft.nl/gismo/gismo-docker/-/commits/master)
-
 Docker images of **G+Smo** can be obtained from
 https://hub.docker.com/r/mmoelle1/gismo. To install docker for your
 platform (Windows, macOS, Linux, cloud platforms, etc.) follow the
