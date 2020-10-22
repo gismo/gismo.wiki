@@ -20,22 +20,19 @@ Time | Wednesday | Thursday | Friday
 
 ## Information
 
-The event gives the opportunity to interested users to interact.
-The developer days will include tutorials, remote hands on exchange short presentations and a round-table regarding current and future developments.
+The aim of this event is to introduce the participants to the C++ software library "Geometry plus Simulation Modules" (G+Smo), a software library for isogeometric analysis. We shall discuss existing capabilities, new or requested features as well as open problems related to geometry and simulation. There will be tutorials and (remote) hands-on sessions to initiate discussions and the development of ideas and prototypes.
 
+Topics include
 
-Topics
-
-* NURBS models and volumetric parameterizations
-* Isogeometric variational formulations made easy
-* Parallelization using openMP and MPI
-* Adaptivity using hierarchical splines
-* Solvers interface, using Trilinos
-* Optimization interface using IPOPT
+    Practical introduction to isogeometric analysis
+    C++ Repository setup, compilation and first examples
+    Linear algebra backend based on Eigen library
+    Using splines and multipatch representations
+    Working with isogeometric variational formulations
+    Adaptivity using hierarchical splines
+    Extension modules such as Trilinos and IPOPT
 
 There is no registration fee but registration is needed.
-
-Sufficient time will be devoted to hands-on programming in smaller rooms.
 
 Please register by contacting by e-mail [angelos.mantzaflaris(at)inria.fr](mailto:angelos.mantzaflaris@inria.fr) or
 Matthias Möller [M.Moller(at)tudelft.nl](mailto:M.Moller@tudelft.nl); 
