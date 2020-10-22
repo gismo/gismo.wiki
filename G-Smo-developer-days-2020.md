@@ -37,4 +37,5 @@ There is no registration fee but registration is needed.
 
 Sufficient time will be devoted to hands-on programming in smaller rooms.
 
-Please register by contacting by e-mail [angelos.mantzaflaris(at)oeaw.ac.at](mailto:angelos.mantzaflaris@oeaw.ac.at) by **March 19, the latest**.
+Please register by contacting by e-mail [angelos.mantzaflaris(at)inria.fr](mailto:angelos.mantzaflaris@inria.fr) or
+Matthias Möller [M.Moller(at)tudelft.nl](mailto:M.Moller@tudelft.nl); 
