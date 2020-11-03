@@ -10,7 +10,7 @@ Time | Wednesday | Thursday | Friday
 ---- |  ----- | ------- | ---------
 9:00 - 10:30 | | Tutorial 2<br> G+Smo | Tutorial 4<br> G+Smo
 10:30 - 11:00 | | Break | Break
-11:00 - 12:30 | | Tutorial 3<br> G+Smo | Tutorial 5<br> G+Smo
+11:00 - 12:30 | | Hands-on session | Tutorial 5<br> G+Smo
 12:30 - 14:00 | | Lunch break                 | Lunch break
 14:00 - 16:00 | Tutorial 1<br> Hello G+Smo  |  Developer presentations | Developer presentations 
 16:00 - 16:30 | Break | Break | Break
