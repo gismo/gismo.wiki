@@ -2,9 +2,7 @@ In this section we assume that you have successfully acquired the
 sources as described in [[the downloads section|Downloads]].
 
 The compilation is tested daily on several systems (Linux, Windows,
-macOS). However, if you experience a problem please report it in the
-mailing list [gismo(at)ricam.oeaw.ac.at](mailto:gismo@ricam.oeaw.ac.at)
-or directly at [GitHub](https://github.com/gismo/gismo/issues).
+macOS). However, if you experience a problem please report it at [GitHub issues](https://github.com/gismo/gismo/issues).
 
 You can review the daily compilation results on:
 
