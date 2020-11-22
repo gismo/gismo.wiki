@@ -6,13 +6,13 @@ macOS). However, if you experience a problem please report it at [GitHub issues]
 
 You can review the daily compilation results on:
 
-* [our CDash server](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
+* [our CDash server](https://cdash-ci.inria.fr/index.php?project=Gismo)
 * [the opensuse open build service](https://build.opensuse.org/package/show/home:filiatra/gismo)
 * [Canonical PPA servers](https://launchpad.net/~g+smo/+archive/ubuntu/upstream/+builds?build_text=&build_state=all)
 
 The current status of the compilation on Linux, macOS and MS Windows is: 
-[![](https://api.travis-ci.org/gismo/gismo.png "travis-ci.org")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable) 
-[![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true "appveyor.com")](https://cdash.ricam.oeaw.ac.at/index.php?project=Gismo-stable)
+[![](https://api.travis-ci.org/gismo/gismo.png "travis-ci.org")](https://cdash-ci.inria.fr/index.php?project=Gismo&filtercount=1&field1=site&compare1=63&value1=[travis]) 
+[![](https://ci.appveyor.com/api/projects/status/0dh25a609umy45ln?svg=true "appveyor.com")](https://cdash-ci.inria.fr/index.php?project=Gismo&filtercount=1&field1=site&compare1=63&value1=[appVeyor])
 
 > Short version: Go to the source directory and type `make`. G+Smo will build in the *./build* subfolder. Alternatively 
 call `cmake [path to gismo source]` from the build-folder of your choice. Afterward you can start the build with `make` or `cmake --build .` (Last one works also under Windows with Visual Studio, no call of `nmake` is needed, and the setting of the compiler still works from cmake).

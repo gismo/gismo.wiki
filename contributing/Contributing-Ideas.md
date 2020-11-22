@@ -1,7 +1,6 @@
 This page contains ideas for interested contributors that would like
 to get involved with the development of **G+Smo**.  You are mostly
-welcome to send your own ideas to [the
-mailing list](mailto:gismo@ricam.oeaw.ac.at) ([Subscribe](https://list.ricam.oeaw.ac.at/lists/listinfo/gismo)).
+welcome to send your own ideas on [GitHub issues](https://github.com/gismo/gismo/issues).
 
 We group the ideas under 3 umbrellas.
 

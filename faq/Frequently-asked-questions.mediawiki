@@ -195,4 +195,4 @@ To change from C++ 11 Standard to 98 or 14, type <code>cmake . -DCMAKE_CXX_STAND
 
 ==== Your question ? ====
 
-Send an e-mail to our mailing list [mailto:gismo@ricam.oeaw.ac.at] or join us in IRC channel #G+Smo on [http://freenode.net Freenode] and ask a question. The reply will be added here to help others.
+Send a message on https://github.com/gismo/gismo/issues or join us in IRC channel #G+Smo on [http://freenode.net Freenode] and ask a question. The reply will be added here to help others.

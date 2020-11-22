@@ -2,15 +2,13 @@ We encourage contributions to the library. Contributing to **G+Smo**
 is very profitable for both, the contributor and the library.
 
 We keep [[a page of ideas of possible contributions|Contributing-ideas]], where
-you could find one that is of your interest toimplement. Nevertheless,
-you are mostly welcome to send your ideas to
-[the mailing list](mailto:gismo@ricam.oeaw.ac.at) ([Subscribe](https://list.ricam.oeaw.ac.at/lists/listinfo/gismo)).
+you could find one that is of your interest to implement. Nevertheless,
+you are mostly welcome to send your ideas e.g. via [GitHub issues](https://github.com/gismo/gismo/issues).
 
 
 ## Feedback
 
-Post build and test reports to https://cdash.ricam.oeaw.ac.at.
-
+Post build and test reports to https://cdash-ci.inria.fr/index.php?project=Gismo
 This is done by
 ```
 $ make Experimental
