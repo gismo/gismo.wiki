@@ -1,4 +1,4 @@
-[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/gs_logo.jpg" height="80" title="G+S">][gismo]
+[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/gs_logo.jpg" height="80" title="G+S">]
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/motor_logo.jpg"     height="80" title="MOTOR">](https://cordis.europa.eu/project/id/678727)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/fwf_logo1.png"      height="80" title="FWF">](https://www.fwf.ac.at/)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/ricam_logo_big.jpg" height="80" title="RICAM">](http://www.ricam.oeaw.ac.at)
