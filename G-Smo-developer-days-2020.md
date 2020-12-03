@@ -13,9 +13,9 @@ Time | Wednesday | Thursday | Friday
 10:30 - 11:00 | | Break | Break
 11:00 - 12:30 | | Tutorial 3<br> Making a solver with expression assembler | G+Smo round-table
 12:30 - 14:00 | | Lunch break                 | Lunch break
-14:00 - 16:00 | Tutorial 1<br> General introduction to G+Smo<br> Linux, Windows and Docker deployment  |  Developer presentations | Developer presentations 
+14:00 - 16:00 | Tutorial 1<br> General introduction to G+Smo<br> Linux, macOS, Windows and Docker deployment  |  Developer presentations | Developer presentations 
 16:00 - 16:30 | Break | Break | Break
-16:30 - 18:00 | Hands-on session | Hands-on session | Wrap-up and closing
+16:30 - 18:00 | Hands-on session <br> Installation and getting started with G+Smo | Hands-on session | Wrap-up and closing
 
 
 ## Information
