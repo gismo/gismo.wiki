@@ -3,7 +3,7 @@ framework which aims at providing a unified development framework
 for isogeometric analysis, developed mainly in Linz, Austria.
 
 The development of the **G+Smo** library
-was initiated by during the summer of 2012, along with the
+was initiated in the summer of 2012, along with the
 kick-off meeting of the homonym Austrian National Research Network
 "Geometry + Simulation". The initial design and implementation of
 the library was envisaged by the library Coordinator.
