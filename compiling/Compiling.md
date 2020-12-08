@@ -34,15 +34,12 @@ as *cmake*, and possibly *svn* or *git*).
 
 > Note: On Windows, it is recommended that during installation you choose to have the CMake tools added to your `PATH` 
 environmental variable.\
-If you use **Visual Studio 2017 (or newer)** or **[CLion](https://www.jetbrains.com/clion/)**, you **can skip the installation of CMake** because it is bundled with these IDEs - select the **UNIX Build Tools target** in the ***Visual Studio Installer***.
+If you use **Visual Studio 2017/2019 (or newer)** or **[CLion](https://www.jetbrains.com/clion/)**, you **can skip the installation of CMake** because it is bundled with these IDEs - select the **UNIX Build Tools target** in the ***Visual Studio Installer***.
 
 * **Compilers** tested include recent versions of:
   * [GNU GCC](https://gcc.gnu.org "gcc.gnu.org")
   * MS Visual C++ 2010 or newer
-    * free [Build Tools for Visual Studio 2017](https://visualstudio.microsoft.com/us/downloads "All downloads -> Tools for Visual Studio 2017")\
-      from Workloads **Visual C++ build tools**\
-      from Individual components **Visual C++ tools for CMake**
-    * free [Visual Studio Community 2017](https://visualstudio.microsoft.com/us/vs/ "visualstudio.microsoft.com") for both, Windows and macOS\
+    * free [Visual Studio Community 2019](https://visualstudio.microsoft.com/vs/community "visualstudio.microsoft.com") for both, Windows and macOS\
       from Workloads **Desktop development with C++**\
       from Individual components **Git for Windows** and **GithHub extension for Visual Studio**
   * [Clang](http://clang.llvm.org "clang.llvm.org")
