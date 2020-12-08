@@ -62,6 +62,16 @@ If you use **Visual Studio 2017/2019 (or newer)** or **[CLion](https://www.jetbr
 The compilation requires configuration using CMake at a new, empty
 folder (~~in-source builds are disabled~~).
 
+#### Xcode Command line tools for macOS:
+
+On macOS Xcode command line tools should be installed. Use
+
+```bash
+ xcode-select --install
+```
+
+to start the installation wizard.
+
 #### CMake _for Linux/macOS_:
 
 A **Unix makefile** exists in the root source folder. Running `make` creates a sub folder named `build` and executes *CMake* and compilation inside that folder. Alternatively, choose your own build folder and execute *CMake* pointing to the sources by `cmake [path to source]`.
