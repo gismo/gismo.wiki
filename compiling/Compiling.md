@@ -60,7 +60,7 @@ If you use **Visual Studio 2017/2019 (or newer)** or **[CLion](https://www.jetbr
 ## Configuring and building
 
 The compilation requires configuration using CMake at a new, empty
-folder (~~in-source builds are disabled~~).
+folder (in-source builds are disabled).
 
 #### Xcode Command line tools for macOS:
 
