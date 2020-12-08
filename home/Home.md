@@ -40,7 +40,7 @@ News
 
 Communication and links
 ---
-* Github issues: https://github.com/gismo/gismo/issues
+* GitHub issues: https://github.com/gismo/gismo/issues
 * Sourceforge: http://g-smo.sourceforge.net
 * Internet Relay Chat (IRC): [join us in #G+Smo](irc://irc.freenode.net/G+Smo) on [Freenode](http://freenode.net).
 * Linkedin: https://www.linkedin.com/groups/G-Smo-8270530
