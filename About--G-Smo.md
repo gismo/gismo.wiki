@@ -37,7 +37,7 @@ secondly, we ensure code quality and cross-platform compatibility
 and, thirdly, we always explore new strategies better suited for
 isogeometric analysis before adopting FEA practices.
 
-## People
+## People [this list is outdated]
 
 **G+Smo** is jointly developed by several contributors at the Johannes Kepler University, and at the RICAM Institute of the Austrian Academy of Sciences. Moreover, contributions have been made by developers from third-party institutions.
 
