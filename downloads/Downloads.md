@@ -51,10 +51,10 @@ Once you have Docker installed, you can run a G+Smo docker image by
 executing the following command:
 
 ```bash
-docker run --rm -ti mmoelle1/gismo:latest-ubuntu16.04-gcc5-release
+docker run --rm -ti mmoelle1/gismo:ubuntu18.04-gcc7-cxx11-release
 ```
 
-This will download the docker image `gismo:latest-ubuntu16.04-gcc5-release`
+This will download the docker image `ubuntu18.04-gcc7-cxx11-release`
 from https://hub.docker.com/r/mmoelle1/gismo and start the
 container. You will be logged in under username `gismo` with standard
 password `gismo`. The `--rm` flag to the `docker run` command ensures
@@ -63,7 +63,7 @@ that the container is removed upon termination. The directory
 example and tutorial applications can be run directly, e.g.:
 
 ```bash
-docker run --rm -ti mmoelle1/gismo:latest-ubuntu16.04-gcc5-release geometry_example
+docker run --rm -ti mmoelle1/gismo:ubuntu18.04-gcc7-cxx11-release geometry_example
 ```
 
 If you want to access data that is stored in a directory on your host
@@ -74,7 +74,7 @@ on your host computer (`$(pwd)`) accessible under `/home/gismo/shared`
 in the docker container you need start the docker image as follows:
 
 ```bash
-docker run --rm -ti -v $(pwd):/home/gismo/shared mmoelle1/gismo:latest-ubuntu16.04-gcc5-release
+docker run --rm -ti -v $(pwd):/home/gismo/shared mmoelle1/gismo:ubuntu18.04-gcc7-cxx11-release
 ```
 
 It is also possible to mount a directory on your host computer to a
@@ -82,15 +82,14 @@ directory of the Docker container and make it the working (`-w`) so
 that files generated inside the Docker container are accessible on
 your host computer:
 ```bash
-docker run --rm -ti -w/home/gismo/shared -v $(pwd):/home/gismo/shared mmoelle1/gismo:latest-ubuntu16.04-gcc5-release
+docker run --rm -ti -w/home/gismo/shared -v $(pwd):/home/gismo/shared mmoelle1/gismo:ubuntu18.04-gcc7-cxx11-release
 ```
 
-The following docker images are built nightly:
+The following Docker images are built automatically for commits to the G+Smo stable branch:
 
-* `latest-ubuntu16.04-clang3.8-[release|debug]` built with Clang 3.8 in release/debug mode with OpenMP disabled
-* `latest-ubuntu16.04-gcc5-[release|debug]` built with GCC 5.x in release/debug mode with OpenMP enabled
-* `latest-ubuntu18.04-clang6.0-cxx11-[release|debug]` built with Clang 6.0 using C++11 standard in release/debug mode with OpenMP disabled
-* `latest-ubuntu18.04-gcc7-cxx11-[release|debug]` built with GCC 7.x using C++11 standard in release/debug mode with OpenMP enabled
-* `latest-ubuntu20.04-clang10-cxx14-[release|debug]` built with Clang 10 using C++14 standard in release/debug mode with OpenMP disabled
-* `latest-ubuntu20.04-gcc9-cxx14-[release|debug]` built with GCC 9.x using C++14 standard in release/debug mode with OpenMP enabled
-* `latest-ubuntu16.04-gcc5-cxx11-trilinos-[release|debug]` built with GCC 5.x using C++11 standard in Release|Debug mode with OpenMP and MPI enabled and [Trilinos](http://trilinos.org) support
+- `ubuntu16.04-clang5-cxx98-release` ![Docker Image Size (tag)](https://img.shields.io/docker/image-size/mmoelle1/gismo/ubuntu16.04-gcc5-cxx98-release) ([GCC](https://gcc.gnu.org/) 5.x, C++98, Release mode with OpenMP)
+- `ubuntu18.04-gcc7-cxx11-release` ![Docker Image Size (tag)](https://img.shields.io/docker/image-size/mmoelle1/gismo/ubuntu18.04-gcc7-cxx11-release) ([GCC](https://gcc.gnu.org/) 7.x, C++11, Release mode with OpenMP)
+- `ubuntu20.04-gcc10-cxx14-release` ![Docker Image Size (tag)](https://img.shields.io/docker/image-size/mmoelle1/gismo/ubuntu20.04-gcc10-cxx14-release) ([GCC](https://gcc.gnu.org/) 10.x, C++14, Release mode with OpenMP)
+
+
+
