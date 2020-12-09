@@ -5,7 +5,7 @@ The G+Smo Developer Days will be held online, from Wednesday 9 to Friday 11.
 [[Previous event in 2018|G-Smo-developer-days-2018]]
 
 
-## Preliminary schedule
+## Schedule
 Times are in Central European Time (CET) zone
 Time | Wednesday | Thursday | Friday
 ---- |  ----- | ------- | ---------
