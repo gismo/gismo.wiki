@@ -1,6 +1,8 @@
 **December 9-11, 2020, held remotely**
 
-The G+Smo Developer Days will be held online, from Wednesday 9 to Friday 11.
+[[img/group_photo_2020.gif]]
+
+The G+Smo Developer Days was be held online, from Wednesday 9 to Friday 11.
 
 [[Previous event in 2018|G-Smo-developer-days-2018]]
 
