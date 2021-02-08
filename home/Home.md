@@ -42,6 +42,7 @@ Communication and links
 ---
 * GitHub issues: https://github.com/gismo/gismo/issues
 * Slack Workspace: https://gismolib.slack.com
+* E-mail: gismo@inria.fr
 * Linkedin: https://www.linkedin.com/groups/8270530/
 * Twitter: https://twitter.com/gismolib
 * Sourceforge: http://g-smo.sourceforge.net
