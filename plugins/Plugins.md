@@ -212,6 +212,7 @@ The Paraview plugin can display multipatch geometries of
 
   [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geometry.png" height="450">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_geometry.png)
 * Volumes (change the layout to `Surface`)
+
   [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_volume.png" height="450">](https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/paraview_volume.png)
 
 We can specify the **Resolution** in **Properties** tab. There is also an option to plot the control net of given geometry.
