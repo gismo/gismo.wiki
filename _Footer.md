@@ -7,5 +7,5 @@
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/numa_logo.png"      height="80" title="NuMa">](http://www.numa.uni-linz.ac.at)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/jkulogo_short.jpg"  height="80" title="JKU">](http://www.jku.at)
 [<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="80" title="Inria">](https://www.inria.fr/centre/sophia)
-[<img src="http://univ-cotedazur.fr/contenus-riches/images/logos/logo-uca"  height="65" title="Inria">](http://univ-cotedazur.fr/en)
+[<img src="https://upload.wikimedia.org/wikipedia/fr/4/4f/Logo_universit%C3%A9_c%C3%B4te_azur.png"  height="65" title="Inria">](http://univ-cotedazur.fr/en)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/tudelft.png"  height="75" title="tud">](https://www.tudelft.nl)
