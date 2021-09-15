@@ -9,6 +9,7 @@ The G+Smo Developer Days was be held online, from Wednesday 9 to Friday 11.
 
 ## Schedule
 Times are in Central European Time (CET) zone
+
 Time | Wednesday | Thursday | Friday
 ---- |  ----- | ------- | ---------
 9:00 - 10:30 | | Tutorial 2<br> Geometry and splines in G+Smo| Tutorial 4<br> Parallel coding, Elasticity, Trilinos, IpOpt
@@ -17,7 +18,7 @@ Time | Wednesday | Thursday | Friday
 12:30 - 14:00 | | Lunch break                 | Lunch break
 14:00 - 16:00 | Tutorial 1<br> General introduction to G+Smo<br> Linux, macOS, Windows and Docker deployment  | • Christopher Provatidis (National Technical University of Athens): *Precursors of IsoGeometric Analysis* <br> • Sofia Imperatore (University of Florence): *Adaptive spline fitting techniques for turbine blade design*<br> • Teymur Heydarov (RICAM, Austian Academy of Sciences): *Multilevel representation of geometric features and related data structures for ASGM* <br> • Alessandro Giust (University of Linz): *Isogeometric Weighted Collocation based on Spline Projectors* <br> • Andrea Farahat & Pascal Weinmüller (RICAM & University of Linz): *Solving fourth order problems on multi-patch domains with isogeometric C^1 bases* | • Yang Xia (Dalian University of Technology): *Simulation of cracks with isogeometric analysis and peridynamic model* <br> • Roel Tielen (Delft University of Technology): *p-multigrid methods in G+Smo* <br> • Hugo Verhelst (Delft University of Technology): *Nonlinear Structural Analysis with G+Smo: implementations and applications*<br> • Theodore Omtzigt (Stillwater Supercomputing, Inc.): *Posit and Quire* <br> • Tycho van Velden (TU Delft): *An application of G+Smo in Rhino3D*
 16:00 - 16:30 | Break | Break | Break
-16:30 - 18:00 | Hands-on session <br> Installation and getting started with G+Smo | Hands-on session | Wrap-up and closing
+16:30 - 18:00 | Hands-on session <br> Installation and getting started with G+Smo | Hands-on session | Wrap-up and closing|
 
 
 ## Information
