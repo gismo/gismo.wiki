@@ -20,6 +20,8 @@
 * [[Plugins|Plugins]]
   * [[Axel|Plugins#axel-plugin]]
   * [[Paraview|Plugins#paraview-plugin]]
+* [[Features]]
+  * [[p-multigrid]]
 * [[Contributing|Contributing]]
   * [[Project ideas|Contributing-Ideas]]
   * [[Code formatting|Contributing#code-style-and-formatting]]
