@@ -27,7 +27,7 @@ Continue reading in the [[About section|https://github.com/gismo/gismo/wiki/Abou
 
 News
 ---
-* **Dec. 2021** Workshop [[G+Smo Developer days 2020|G-Smo-developer-days-2021]] held physically at Inria Sophia-Antipolis, France.
+* **Dec. 2021** Workshop [[G+Smo Developer days 2021|G-Smo-developer-days-2021]] held physically at Inria Sophia-Antipolis, France.
 * **Dec. 2020** Workshop [[G+Smo Developer days 2020|G-Smo-developer-days-2020]] held online.
 * **May 2018** Workshop [[G+Smo Developer days 2018|G-Smo-developer-days-2018]] takes place in Öckerö, Sweden.
 * **Nov. 2017** G+Smo tutorial presented at the [ARCADES School](http://arcades-network.eu/index.php/event/athens-school) taking place in Athens, Greece.
