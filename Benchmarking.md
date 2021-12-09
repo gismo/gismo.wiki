@@ -1,6 +1,6 @@
 We recently started the development of a benchmark suite as a starting point to identify performance bottlenecks in G+Smo and/or underlying libraries. We will soon publish instructions on how to run and use the benchmark suite together with a collection of benchmark results.
 
-# x86_64
+# x86_64 based systems
 
 ## Linux
 
@@ -8,7 +8,7 @@ We recently started the development of a benchmark suite as a starting point to 
 
 ## macOS
 
-# ARM
+# ARM based system
 
 ## Linux
 
@@ -16,8 +16,8 @@ We recently started the development of a benchmark suite as a starting point to 
 
 ## macOS
 
-# IBM Power
+# IBM Power based systems
 
 ## Linux
 
-# Other
+# Other systems
