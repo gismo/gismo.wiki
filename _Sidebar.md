@@ -30,4 +30,6 @@
 * [[Project Structure|Gismo-Structure]]
 * [[Code documentation|http://gismo.github.io]]
 * [[Benchmarking]]
-  * [[x86_64|Benchmarking#x86_64]]
+  * [[x86_64|Benchmarking#x86_64-based-systems]]
+  * [[ARM|Benchmarking#ARM-based-systems]]
+  * [[IBM Power|Benchmarking#IBM-Power-based-systems]]
