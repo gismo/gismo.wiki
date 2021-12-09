@@ -4,7 +4,7 @@
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/numa_logo.png"      height="80" title="NuMa">](http://www.numa.uni-linz.ac.at)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/jkulogo_short.jpg"  height="80" title="JKU">](http://www.jku.at)
 [<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="80" title="Inria">](https://www.inria.fr/centre/sophia)
-[<img src="https://commons.wikimedia.org/wiki/File:Logo_universit%C3%A9_c%C3%B4te_azur.png#/media/File:Logo_université_côte_azur.png"  height="65" title="Inria">](http://univ-cotedazur.fr/en)
+[<img src="https://commons.wikimedia.org/wiki/File:Logo_universit%C3%A9_c%C3%B4te_azur.png#/media/File:Logo_université_côte_azur.png"  height="65" title="University Cote Azure">](http://univ-cotedazur.fr/en)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/tudelft.png"  height="75" title="tud">](https://www.tudelft.nl)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/gs_logo.jpg" height="80" title="G+S">](http://gs.jku.at/)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/motor_logo.jpg"     height="80" title="MOTOR">](https://cordis.europa.eu/project/id/678727)
