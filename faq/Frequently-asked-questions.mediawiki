@@ -14,17 +14,16 @@ If you are referring to code which you have developed and is (or will become) pa
 
 * The following publications:
 
-@InProceedings{m2020,
-author="Mantzaflaris, Angelos",
-editor="Slamanig, Daniel and Tsigaridas, Elias and Zafeirakopoulos, Zafeirakis",
-title="An Overview of Geometry Plus Simulation Modules",
-booktitle="Mathematical Aspects of Computer and Information Sciences",
-year="2020",
-publisher="Springer International Publishing",
-address="Cham",
-pages="453--456",
-doi="https://doi.org/10.1007/978-3-030-43120-4_35"
-}
+ @InProceedings{m2020,
+  author="Mantzaflaris, Angelos",
+  title="An Overview of Geometry Plus Simulation Modules",
+  booktitle="Mathematical Aspects of Computer and Information Sciences",
+  year="2020",
+  publisher="Springer International Publishing",
+  address="Cham",
+  pages="453--456",
+  doi="https://doi.org/10.1007/978-3-030-43120-4_35"
+ }
 
  @incollection{lmmt2015,
   title =        {Multipatch discontinuous {G}alerkin isogeometric analysis},
