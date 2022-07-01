@@ -26,7 +26,7 @@ Time | Monday | Tuesday | Wednesday | Thursday | Friday
 The developer days will include extended tutorials, short presentations and a round-table regarding current and future developments.
 
 
-Topics
+### Topics
 
 * NURBS models and volumetric parameterizations
 * Isogeometric variational formulations made easy
@@ -35,13 +35,13 @@ Topics
 * Solvers interface, using Trilinos
 * Optimization interface using IPOPT
 
-Tutorials
+### Tutorials
 
 1. Introduction to IGA with G+Smo: C++ and Python API
 2. Geometry: 
 3. Simulation: generic expression assembler
-4.
-5. 
+4. Advanced spline methods: ...
+5. Structural analysis and optimization: ...
 
 
 
