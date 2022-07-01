@@ -35,6 +35,11 @@ Topics
 * Solvers interface, using Trilinos
 * Optimization interface using IPOPT
 
+Tutorials
+
+* Hello G+Smo
+* Geometry
+
 
 There is no registration fee and no financial support for participants.
 
