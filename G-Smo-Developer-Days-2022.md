@@ -15,7 +15,7 @@ Time | Monday | Tuesday | Wednesday | Thursday | Friday
 10:30 - 11:00 | | Break | Break | Break | Break
 11:00 - 12:30 | | preCICE<br> Contributed talks | G+Smo<br> Contributed talks | G+Smo<br>Contributed talks | G+Smo roundtable meeting
 12:30 - 14:00 | | Lunch meeting preCICE | Lunch break | Lunch break | Wrap-up (with lunch)
-14:00 - 16:00 | preCICE (1)  | G+Smo (1) | G+Smo (3) | G+Smo (5)
+14:00 - 16:00 | preCICE (1)  | G+Smo (1)<br>_Hello G+Smo and introduction to IGA_ | G+Smo (3) | G+Smo (5)
 16:00 - 16:30 | Break | Break | Break | Break
 16:30 - 18:00 | preCICE (2) | Hands-on session | Hands-on session | Hands-on session
 19:00 | | Dinner | | |
