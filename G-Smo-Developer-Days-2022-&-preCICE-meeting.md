@@ -45,11 +45,11 @@ _preCICE_
 
 _G+Smo_
 
-1. Introduction to IGA with G+Smo: C++ and Python API
-2. Geometry: 
-3. Simulation: generic expression assembler
-4. Advanced spline methods: ...
-5. Structural analysis and optimization: ...
+1. Introduction to IGA with G+Smo: _C++ and Python API_
+2. Geometry: _..._
+3. Simulation: _generic expression assembler_
+4. Advanced spline methods: _..._
+5. Structural analysis and optimization: _..._
 
 ### Registration
 
