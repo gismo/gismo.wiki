@@ -11,7 +11,7 @@ The G+Smo developers days will take place in Delft, from Monday 10th October at 
 ## Schedule
 Time | Monday | Tuesday | Wednesday | Thursday | Friday
 ---- |  ----- | ------- | --------- | -------- | ------
-9:00 - 10:30 | | Tutorial 2<br> G+Smo | Tutorial 4<br> G+Smo | Tutorial 6<br> preCICE |
+9:00 - 10:30 | | Tutorial 2<br> G+Smo | Tutorial 4<br> G+Smo | Tutorial 6<br> preCICE | Tutorial 8<br> preCICE
 10:30 - 11:00 | | Break | Break | Break | Break
 11:00 - 12:30 | | Tutorial 3<br> G+Smo | Tutorial 5<br> G+Smo | Tutorial 7<br> preCICE | Wrap-up and closing
 12:30 - 14:00 | | Lunch break | Lunch break | Lunch break | Lunch break
