@@ -23,7 +23,7 @@ Time | Monday | Tuesday | Wednesday | Thursday | Friday
 
 ## Information
 
-The developer days will include extended tutorials, short presentations and a round-table regarding current and future developments.
+The developer days will include extended tutorials, short presentations and a round-table regarding current and future developments. Sufficient time will be devoted to hands-on programming in smaller groups.
 
 
 ### Topics
@@ -43,10 +43,8 @@ The developer days will include extended tutorials, short presentations and a ro
 4. Advanced spline methods: ...
 5. Structural analysis and optimization: ...
 
-
+### Registration
 
 There is no registration fee and no financial support for participants.
-
-Sufficient time will be devoted to hands-on programming in smaller groups.
 
 Please register by contacting by e-mail [m.moller(at)tudelft.nl](mailto:m.moller@tudelft.nl) by **September 11, the latest**.
