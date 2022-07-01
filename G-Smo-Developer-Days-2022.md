@@ -15,7 +15,7 @@ Time | Monday | Tuesday | Wednesday | Thursday | Friday
 10:30 - 11:00 | | Break | Break | Break | Break
 11:00 - 12:30 | | Contributed talks<br> preCICE | Tutorial 3<br> G+Smo | Tutorial 5<br> G+Smo | Wrap-up and closing
 12:30 - 14:00 | | Lunch break | Lunch break | Lunch break | Lunch break
-14:00 - 16:00 | Tutorial 1<br> preCICE  | Tutorial 1<br> G+Smo / preCICE brainstorming | Contributed talks<br> G+Smo | Contributed talks<br> preCICE
+14:00 - 16:00 | Tutorial 1<br> preCICE  | Tutorial 1<br> G+Smo / preCICE brainstorming | Contributed talks<br> G+Smo | Contributed talks<br> G+Smo
 16:00 - 16:30 | Break | Break | Break | Break
 16:30 - 18:00 | Tutorial 2<br>preCICE | Hands-on session | Hands-on session | Hands-on session
 19:00 | | Dinner | | |
