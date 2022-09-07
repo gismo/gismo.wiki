@@ -39,9 +39,9 @@ The developer days will include extended tutorials, short presentations and a ro
 
 _preCICE_
 
-1. ...
-2. ...
-3. ...
+1. The basics: coupling of two simple Python codes using basic methods of the preCICE API
+2. Tools: configure, understand, and post-process preCICE simulations
+3. Implicit coupling: conjugate heat conduction scenario coupling OpenFOAM with Nutils
 
 _G+Smo_
 
@@ -56,3 +56,9 @@ _G+Smo_
 There is no registration fee and no financial support for participants.
 
 Please register by contacting by e-mail [m.moller(at)tudelft.nl](mailto:m.moller@tudelft.nl) by **September 11, the latest**.
+
+### Sponsors
+
+This event is sponsored by the [TU Delft Institute for Computational Science and Engineering (DCSE)](https://www.tudelft.nl/cse).
+
+<img src="https://d2k0ddhflgrk1i.cloudfront.net/TUDelft/Onderzoek/Thematische_samenwerking/Onderzoeksinstituten/TU%20Delft%20Institute%20for%20Computational%20Science%20and%20Engineering/DCSE%20logo%20bold.png" width="512px" alt="DCSE-logo">
