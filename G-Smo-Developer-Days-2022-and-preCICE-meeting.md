@@ -55,7 +55,7 @@ _G+Smo_
 
 There is no registration fee and no financial support for participants.
 
-Please register by contacting by e-mail [m.moller(at)tudelft.nl](mailto:m.moller@tudelft.nl) by **September 11, the latest**.
+Please register by completing this [form](https://forms.gle/decvjqsdNRs3FkJs8) by **September 11, the latest**. If you have problems please contact [m.moller(at)tudelft.nl](mailto:m.moller@tudelft.nl).
 
 ### Sponsors
 
