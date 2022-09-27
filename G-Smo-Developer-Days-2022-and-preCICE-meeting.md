@@ -11,13 +11,13 @@ The G+Smo developers days will take place in Delft, from Monday 10th October at 
 ## Schedule
 Time | Monday | Tuesday | Wednesday | Thursday | Friday
 ---- |  ----- | ------- | --------- | -------- | ------
-9:00 - 10:30 | | preCICE tutorial 3: _Implicit coupling_ | G+Smo tutorial 2: _Geometry_ | G+Smo tutorial 4: _Advanced spline methods_ | G+Smo contributed talks<br>
+9:00 - 10:30 | | preCICE tutorial 3: _Implicit coupling_ (Benjamin Uekermann) | G+Smo tutorial 2: _Geometry_ (Angelos Mantzaflaris) | G+Smo tutorial 4: _Advanced spline methods and structural analysis_ (Hugo Verhelst, Pascal Weinmueller) | G+Smo contributed talks<br> - Christos Karampatzakis: _Contact simulation in G+Smo_<br> - Jarle Sogn: _TBD_<br> - ...<br> - ...
 10:30 - 11:00 | | Break | Break | Break | Break
-11:00 - 12:30 | preCICE introduction | preCICE contributed talks<br> - David Schneider: _Flexible and Efficient Data Mapping in preCICE_<br> - Hugo Verhelst: _A first attempt of preCICE in G+Smo_ | G+Smo contributed talks<br> - Eva Turnerova: _Incompressible flow solver - current state_<br> - Hana Hornikova: _Incompressible flow solver - future plans_<br> - Felix Scholz: _High-Order Numerical Integration for Trimmed Isogeometric Analysis_ | G+Smo contributed talks<br> - Hugo Verhelst: _Comparison of smooth multipatch constructions for IGA_<br> - Ye Ji: _A very first attempt to construct analysis-suitable parameterization in G+Smo library_<br> - Michelangelo Marsala: _Point Cloud Data Fitting via G1 Smooth Spline Basis Functions_ | G+Smo roundtable meeting
-12:30 - 14:00 | Lunch break | preCICE-IGA lunch meeting | Lunch break | Lunch break | Wrap-up (with lunch)
-14:00 - 16:00 | preCICE tutorial 1: _The basics_  | G+Smo tutorial 1: _Introduction to IGA with G+Smo_ | G+Smo tutorial 3: _Simulation_ | G+Smo tutorial 5: _Structural analysis and optimization_
+11:00 - 12:30 | preCICE introduction (Benjamin Uekermann) | preCICE contributed talks<br> - David Schneider: _Flexible and Efficient Data Mapping in preCICE_<br> - Hugo Verhelst: _A first attempt of preCICE in G+Smo_ | G+Smo contributed talks<br> - Eva Turnerova: _Incompressible flow solver - current state_<br> - Hana Hornikova: _Incompressible flow solver - future plans_<br> - Felix Scholz: _High-Order Numerical Integration for Trimmed Isogeometric Analysis_ <br> - ... | G+Smo contributed talks<br> - Hugo Verhelst: _Comparison of smooth multipatch constructions for IGA_<br> - Ye Ji: _A very first attempt to construct analysis-suitable parameterization in G+Smo library_<br> - Michelangelo Marsala: _Point Cloud Data Fitting via G1 Smooth Spline Basis Functions_<br> - ... | G+Smo roundtable meeting (Angelos Mantzaflaris, Matthias Moeller)
+12:30 - 14:00 | Lunch break | preCICE-IGA lunch meeting (Angelos Mantzaflaris, Matthias Moeller, Benjamin Uekermann) | Lunch break | Lunch break | Wrap-up (with lunch)
+14:00 - 16:00 | preCICE tutorial 1: _The basics_ (Benjamin Uekermann) | G+Smo tutorial 1: _Introduction to IGA with G+Smo_ (Angelos Mantzaflaris) | G+Smo tutorial 3: _Simulation_ (Hugo Verhelst, Angelos Mantzaflaris) | G+Smo tutorial 5: _Efficient linear solvers and optimization_ (Jarle Sogn, Hugo Verhelst)
 16:00 - 16:30 | Break | Break | Break | Break
-16:30 - 18:00 | preCICE tutorial 2: _Tools_ | Hands-on session | Hands-on session | Hands-on session
+16:30 - 18:00 | preCICE tutorial 2: _Tools_ (Benjamin Uekermann) | Hands-on session | Hands-on session | Hands-on session
 19:00 | | Dinner | | |
 
 ## Information
