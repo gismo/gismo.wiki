@@ -2,7 +2,7 @@
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Delft, from Monday 10th October at 14:00 until Friday 14th afternoon.
+The G+Smo developers days will take place in Delft, from Monday 10th October at 11:00 until Friday 14th October afternoon.
 
 
 [[Previous event in 2021|G-Smo-developer-days-2021]]
@@ -47,14 +47,18 @@ _G+Smo_
 1. Introduction to IGA with G+Smo: _C++ and Python API_
 2. Geometry: _..._
 3. Simulation: _generic expression assembler_
-4. Advanced spline methods: _..._
-5. Structural analysis and optimization: _..._
+4. Advanced spline methods and structural analysis: _..._
+5. Efficient linear solvers and optimization: _..._
 
 ### Registration
 
 There is no registration fee and no financial support for participants.
 
 Please register by completing this [form](https://forms.gle/decvjqsdNRs3FkJs8) by **September 25, the latest**. If you have problems please contact [m.moller(at)tudelft.nl](mailto:m.moller@tudelft.nl).
+
+### Collaborative scratchpad
+
+Please use to [scratchpad](https://notes.inria.fr/CD21CV35SRSVLFD8Z4eSIg) to put ideas and suggestions before and during the workshop.
 
 ### Sponsors
 
