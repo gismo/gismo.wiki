@@ -38,9 +38,9 @@ The developer days will include extended tutorials, short presentations and a ro
 
 _preCICE_
 
-1. The basics: coupling of two simple Python codes using basic methods of the preCICE API
-2. Tools: configure, understand, and post-process preCICE simulations
-3. Implicit coupling: conjugate heat conduction scenario coupling OpenFOAM with Nutils
+1. The basics: _coupling of two simple Python codes using basic methods of the preCICE API_
+2. Tools: _configure, understand, and post-process preCICE simulations_
+3. Implicit coupling: _conjugate heat conduction scenario coupling OpenFOAM with Nutils_
 
 _G+Smo_
 
