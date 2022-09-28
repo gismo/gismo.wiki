@@ -45,7 +45,7 @@ _preCICE_
 _G+Smo_
 
 1. Introduction to IGA with G+Smo: _C++ and Python API_
-2. Geometry: _..._
+2. Geometry: _generic classes, surfaces and volumes, B-splines, hierarchical splines_
 3. Simulation: _generic expression assembler_
 4. Advanced spline methods and structural analysis: _..._
 5. Efficient linear solvers and optimization: _..._
