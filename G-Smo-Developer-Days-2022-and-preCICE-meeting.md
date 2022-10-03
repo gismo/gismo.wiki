@@ -18,7 +18,7 @@ Time | Monday | Tuesday | Wednesday | Thursday | Friday
 14:00 - 16:00 | preCICE tutorial 1: _The basics_ (Benjamin Uekermann) | G+Smo tutorial 1: _Introduction to IGA with G+Smo_ (Angelos Mantzaflaris) | G+Smo tutorial 3: _Simulation_ (Hugo Verhelst, Angelos Mantzaflaris) | G+Smo tutorial 5: _Efficient linear solvers and optimization_ (Jarle Sogn, Hugo Verhelst)
 16:00 - 16:30 | Break | Break | Break | Break
 16:30 - 18:00 | preCICE tutorial 2: _Tools_ (Benjamin Uekermann) | Hands-on session | Hands-on session | Hands-on session
-19:00 | | Dinner | | |
+19:00 | | Dinner at ['t Postkantoor](https://postkantoordelft.nl) | | |
 
 ## Information
 
