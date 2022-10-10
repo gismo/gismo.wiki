@@ -7,6 +7,7 @@ The G+Smo developers days will take place in Delft, from Monday 10th October at 
 
 [[Previous event in 2021|G-Smo-developer-days-2021]]
 
+Online participation via Zoom [app](https://tudelft.zoom.us/j/99644617168?pwd=M05mUUp4ZzRNazAreVVtRGpUcEFtUT09) or [browser](https://tudelft.zoom.us/wc/join/99644617168?wpk=wcpk711ed29dafed7be5b565c47b480ceb28).
 
 ## Schedule
 Time | Monday | Tuesday | Wednesday | Thursday | Friday
