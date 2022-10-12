@@ -4,6 +4,8 @@
 
 The G+Smo developers days will take place in Delft, from Monday 10th October at 11:00 until Friday 14th October afternoon.
 
+## Slack
+[here](https://join.slack.com/t/gismolib/shared_invite/zt-1hngrwl42-kT4uvyb3rgetC2asD19O7Q) is the slack link!
 
 [[Previous event in 2021|G-Smo-developer-days-2021]]
 
