@@ -204,6 +204,15 @@ If the Intel Compiler doesn't work, it could be a problem with the license file 
 
 To change from C++ 11 Standard to 98 or 14, type <code>cmake . -DCMAKE_CXX_STANDARD=xx</code> where <code>xx</code> is 98, 11 or 14.
 
+==== I am using G+Smo on WSL and I cannot open the ParaView results. ====
+
+To open the ParaView results when using WSL, you need to have [https://www.paraview.org/download/ ParaView] installed on Windows.
+Then you have two options:
+
+1. You can launch ParaView on Windows as usually, locate and open the desired files through the Windows Explorer as explained [https://learn.microsoft.com/en-us/windows/wsl/filesystems here].
+
+2. A second approach is to find the '''full path''' to the ParaView executable ( paraview.exe ) on Windows, and then call paraview by it's full path, which needs to be slightly modified as also explained [https://learn.microsoft.com/en-us/windows/wsl/filesystems here], through WSL. To make the whole process more efficient, once you have found the path, you can create a bash alias for it and call it <code>paraview</code>, which for the most part you can then use as if it was the native <code>paraview</code> command.
+
 ==== Your question ? ====
 
 Send a message on https://github.com/gismo/gismo/issues or join us in IRC channel #G+Smo on [http://freenode.net Freenode] and ask a question. The reply will be added here to help others.
