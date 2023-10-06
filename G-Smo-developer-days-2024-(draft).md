@@ -1,12 +1,12 @@
-**February 2023, [TU Delft, The Netherlands](http://www.tudelft.nl)**
+**February 2024, [Aristotle University of Thessaloniki, Greece](https://www.auth.gr/en/)**
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Delft, from Monday 10th October at 11:00 until Friday 14th October afternoon.
+The G+Smo developers days will take place in Thessaloniki, from ... at 11:00 until Friday ... afternoon, at the [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7).
 
 Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
-[[Previous event in 2021|G-Smo-developer-days-2021]]
+[[Previous event in 2021|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
 ## Schedule
 Time | Monday | Tuesday | Wednesday | Thursday | Friday
@@ -36,12 +36,6 @@ The developer days will include extended tutorials, short presentations and a ro
 
 ### Tutorials
 
-_preCICE_
-
-1. The basics: _coupling of two simple Python codes using basic methods of the preCICE API_
-2. Tools: _configure, understand, and post-process preCICE simulations_
-3. Implicit coupling: _conjugate heat conduction scenario coupling OpenFOAM with Nutils_
-
 _G+Smo_
 
 1. Introduction to IGA with G+Smo: _C++ and Python API_
@@ -54,7 +48,21 @@ _G+Smo_
 
 There is no registration fee and no financial support for participants.
 
-Please register by completing this [form](https://forms.gle/decvjqsdNRs3FkJs8) by **September 25, the latest**. If you have problems please contact [m.moller(at)tudelft.nl](mailto:m.moller@tudelft.nl).
+Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **_____, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
+
+### Venue & Accommodation
+The Faculty of Engineering is conveniently situated next to the city center of Thessaloniki and is easily accessible on foot, or by bus.
+
+Any accommodation in the center of the city is okay, since the campus is at walking distance.
+
+#### Some indicative recommendations:
+(ordered from closest to the University to closest to nightlife)
+- [ABC Hotel](https://www.hotelabc.gr/), 500m from the University.
+- [Pillow Urban Stay](https://pillowurbanstay.gr/), situated close to the University and the White Tower of Thessaloniki.
+- [Teight Hotel](https://www.teighthotel.gr/)
+- [Egnatia Palace](http://www.egnatiapalace.gr/)
+- [No.15 Ermou Hotel](http://www.no15ermouhotel.gr/)
+- [COLORS Urban Hotel](http://www.colorshotel.gr/)
 
 ### Collaborative scratchpad
 
