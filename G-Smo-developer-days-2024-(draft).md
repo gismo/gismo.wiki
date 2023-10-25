@@ -1,5 +1,7 @@
 **February 2024, [Aristotle University of Thessaloniki, Greece](https://www.auth.gr/en/)**
 
+Feb 28 - March 1, 2024
+
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
 The G+Smo developers days will take place in Thessaloniki, from ... at 11:00 until Friday ... afternoon, at the [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7).
