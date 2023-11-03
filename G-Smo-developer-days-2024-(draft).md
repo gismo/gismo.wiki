@@ -11,8 +11,8 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 [[Previous event in 2021|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
 ## Schedule
-| Wednesday | Thursday | Friday
-|--------- | -------- | ------
+Time| Wednesday | Thursday | Friday
+----|--------- | -------- | ------
 9:00 - 10:30 | | |  | 
 10:30 - 11:00| | | Coffee Break|
 11:00 - 13:00| | | |
