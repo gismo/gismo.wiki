@@ -17,7 +17,7 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 10:30 - 11:00| | | Coffee Break|
 11:00 - 13:00| | | |
 13:00 - 14:00| | Lunch | Lunch | 
-14:00 - 15:50| | | |
+14:00 - 15:30| | | |
 15:30 - 16:00| | Coffee | Coffee |
 16:00 - 17:30| | | |
 
