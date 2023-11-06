@@ -65,6 +65,17 @@ Any accommodation in the center of the city is okay, since the campus is at walk
 - [No.15 Ermou Hotel](http://www.no15ermouhotel.gr/)
 - [COLORS Urban Hotel](http://www.colorshotel.gr/)
 
+
+#### Getting there
+
+Thessaloniki has an international airport ([SKG](https://maps.app.goo.gl/wLdeYgNEBBdgeiVy8)) which has frequent flights to most major European airports, thus getting there by plane is by far the easiest option. There are frequent flights to/from Athens, so connecting flights with a layover there are also a good option.
+
+To get from the airport to the city center, you can catch bus line 01X ( or 01N during the night ) ( ticket costs 1.8€, takes ~1hr) which will take you to all the major places in the center, without doing all of the intermediate stops. If you prefer a little more comfort you can catch a taxi from the airport to the city ( it should be 20-30€ depending on the destination and the time of day).
+
+The bus stops that are close to the Faculty of Engineering are:
+- coming from the city center:  [AHEPA](https://maps.app.goo.gl/Mg5fU92eJBhDzkib9), [University of Macedonia](https://maps.app.goo.gl/KhzwRANk2q6dwYFU7)(Panepistimio Makedonias), [Fititiki Leschi](https://maps.app.goo.gl/2YT4AFqHsgVF3ynx5)
+- Going to the city center [AHEPA](https://maps.app.goo.gl/oJHffwfQFS5Zhwr19), [University of Macedonia](https://maps.app.goo.gl/auL9FiLiZDWNgGDU7)(Panepistimio Makedonias)
+
 ### Collaborative scratchpad
 
 Please use to [scratchpad](https://notes.inria.fr/CD21CV35SRSVLFD8Z4eSIg) to put ideas and suggestions before and during the workshop.
