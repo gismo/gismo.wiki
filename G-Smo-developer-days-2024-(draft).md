@@ -1,25 +1,28 @@
 **February 2024, [Aristotle University of Thessaloniki, Greece](https://www.auth.gr/en/)**
 
-Feb 28 - March 1, 2024
+March 4th - 6th, 2024
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Thessaloniki, from ... at 11:00 until Friday ... afternoon, at the [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7).
+The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 11:00 until Wednesday, March 6th afternoon, at the [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7).
 
 Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
 [[Previous event in 2021|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
 ## Schedule
-Time| Wednesday | Thursday | Friday
+
+On Monday, a visit to [BETA CAE Systems](https://www.beta-cae.com) has been arranged. BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to see what they offer and perhaps discuss possible collaborations.
+
+Time| Monday | Tuesday | Wednesday
 ----|--------- | -------- | ------
-9:00 - 10:30 | | |  | 
-10:30 - 11:00| Coffee Break|Coffee Break | |
-11:00 - 13:00| | | |
-13:00 - 14:00| Lunch | Lunch | | 
-14:00 - 15:30| | | |
+9:00 - 10:30 | Visit to BETA CAE Systems |              |  | 
+10:30 - 11:00| Coffee Break|Coffee Break  | |
+11:00 - 13:00|             |              | |
+13:00 - 14:00| Lunch       | Lunch        | | 
+14:00 - 15:30|             |              | |
 15:30 - 16:00| Coffee Break| Coffee Break |  |
-16:00 - 17:30| | | |
+16:00 - 17:30|             |              | |
 
 ## Information
 
@@ -52,7 +55,7 @@ There is no registration fee and no financial support for participants.
 Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **_____, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
 
 ### Venue & Accommodation
-The Faculty of Engineering is conveniently situated next to the city center of Thessaloniki and is easily accessible on foot, or by bus.
+The Faculty of Engineering is conveniently situated in the city center of Thessaloniki and is easily accessible on foot, or by bus.
 
 Any accommodation in the center of the city is okay, since the campus is at walking distance.
 
@@ -68,9 +71,9 @@ Any accommodation in the center of the city is okay, since the campus is at walk
 
 #### Getting there
 
-Thessaloniki has an international airport ([SKG](https://maps.app.goo.gl/wLdeYgNEBBdgeiVy8)) which has frequent flights to most major European airports, thus getting there by plane is by far the easiest option. There are frequent flights to/from Athens, so connecting flights with a layover there are also a good option.
+Thessaloniki has an international airport ([SKG](https://maps.app.goo.gl/wLdeYgNEBBdgeiVy8)) which offers flights from/to most major European airports, thus getting there by plane is by far the easiest option. There are frequent flights to/from Athens, so connecting flights with a layover there, are also a good option.
 
-To get from the airport to the city center, you can catch bus line 01X ( or 01N during the night ) ( ticket costs 1.8€, takes ~1hr) which will take you to all the major places in the center, without doing all of the intermediate stops. If you prefer a little more comfort you can catch a taxi from the airport to the city ( it should be 20-30€ depending on the destination and the time of day).
+To get from the airport to the city center, you can catch bus line [01X](https://telematics.oasth.gr/en/#lineDetails_61_01X%20:%20AIRPORT%20-%20INTERCITY%20BUS%20TERMINAL%20(VIA%20CITY%20CENTRE)_12-73) ( or [01N](https://telematics.oasth.gr/en/#lineDetails_146_01N%20:%20AIRPORT-INTERCITY%20BUS%20TERMINAL-NIGHT%20LINE_74-73) during the night ) ( ticket costs 1.8€, takes ~0.5-1hr depending on traffic) which will take you to all the major places in the center, without doing all of the intermediate stops. If you prefer a little more comfort you can catch a taxi from the airport to the city ( it should be 20-30€ depending on the destination and the time of day).
 
 The bus stops that are close to the Faculty of Engineering are:
 - coming from the city center:  [AHEPA](https://maps.app.goo.gl/Mg5fU92eJBhDzkib9), [University of Macedonia](https://maps.app.goo.gl/KhzwRANk2q6dwYFU7)(Panepistimio Makedonias), [Fititiki Leschi](https://maps.app.goo.gl/2YT4AFqHsgVF3ynx5)
