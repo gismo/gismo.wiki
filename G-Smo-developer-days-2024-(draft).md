@@ -51,7 +51,7 @@ _G+Smo_
 
 There is no registration fee and no financial support for participants.
 
-Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **_____, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
+Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **January 15, 2024, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
 
 ### Venue & Accommodation
 The Faculty of Engineering is conveniently situated in the city center of Thessaloniki and is easily accessible on foot, or by bus.
