@@ -10,19 +10,19 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
 [[Previous event in 2022|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
-## Schedule
+## Schedule (in progress)
 
 On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com). BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to get to know their software suites and discuss IGA-related topics and challenges.
 
 Time| Monday | Tuesday | Wednesday
 ----|--------- | -------- | ------
-9:00 - 10:30 | Visit to BETA CAE Systems |              |  | 
-10:30 - 11:00| Coffee Break|Coffee Break  | |
-11:00 - 13:00|             |              | |
-13:00 - 14:00| Lunch       | Lunch        | | 
-14:00 - 15:30|             |              | |
-15:30 - 16:00| Coffee Break| Coffee Break |  |
-16:00 - 17:30|             |              | |
+9:00 - 10:30 | Visit to BETA CAE Systems |  TBA | TBA | 
+10:30 - 11:00|             |Coffee Break  | Coffee Break|
+11:00 - 13:00|             | TBA          | TBA |
+13:00 - 14:00|             | Lunch        | Lunch| 
+14:00 - 15:30|             | TBA          | TBA |
+15:30 - 16:00|             | Coffee Break | Coffee Break |
+16:00 - 17:30|             | TBA          | TBA |
 
 ## Information
 
