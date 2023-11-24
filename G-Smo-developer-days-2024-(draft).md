@@ -17,7 +17,7 @@ On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com).
 Time| Monday | Tuesday | Wednesday
 ----|--------- | -------- | ------
 9:00 - 10:30 | All day Visit to BETA CAE Systems |  TBA | TBA | 
-10:30 - 11:00|^           |Coffee Break  | Coffee Break|
+10:30 - 11:00|            |Coffee Break  | Coffee Break|
 11:00 - 13:00|             | TBA          | TBA |
 13:00 - 14:00|             | Lunch        | Lunch| 
 14:00 - 15:30|             | TBA          | TBA |
