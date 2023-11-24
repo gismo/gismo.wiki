@@ -35,8 +35,7 @@ It is the opportunity to meet and network with other developpers, and work on id
 * Isogeometric variational formulations made easy
 * Parallelization using openMP and MPI
 * Adaptivity using hierarchical splines
-* Solvers interface, using Trilinos
-* Optimization interface using IPOPT
+* Optimization, solvers, etc..
 
 ### Tutorials
 
