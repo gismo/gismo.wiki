@@ -26,8 +26,8 @@ Time| Monday | Tuesday | Wednesday
 
 ## Information
 
-The developer days will include extended tutorials, short presentations and a round-table regarding current and future developments. Sufficient time will be devoted to hands-on programming in smaller groups.
-
+The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments. 
+It is the opportunity to meet and network with other developpers, and work on ideas and related topics.
 
 ### Topics
 
