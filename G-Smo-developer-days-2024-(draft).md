@@ -12,7 +12,7 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
 ## Schedule
 
-On Monday, a visit to [BETA CAE Systems](https://www.beta-cae.com) has been arranged. BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to see what they offer and perhaps discuss possible collaborations.
+On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com). BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to get to know their software suites and IGA-related topics and challenges.
 
 Time| Monday | Tuesday | Wednesday
 ----|--------- | -------- | ------
