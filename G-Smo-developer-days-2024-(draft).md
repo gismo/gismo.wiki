@@ -80,7 +80,7 @@ The bus stops that are close to the Faculty of Engineering are:
 
 ### Collaborative scratchpad
 
-Please use to [scratchpad](https://notes.inria.fr/CD21CV35SRSVLFD8Z4eSIg) to put ideas and suggestions before and during the workshop.
+Please use to [scratchpad](https://notes.inria.fr/7PnZyaPDSH-y6FqfPkb5HA#) to put ideas and suggestions before and during the workshop.
 
 ### Sponsors
 
