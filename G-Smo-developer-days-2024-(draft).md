@@ -54,7 +54,7 @@ There is no registration fee and no financial support for participants.
 Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **January 15, 2024, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
 
 ### Venue & Accommodation
-The Faculty of Engineering is conveniently situated in the city center of Thessaloniki and is easily accessible on foot, or by bus.
+The [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7) is conveniently situated in the city center of Thessaloniki and is easily accessible on foot, or by bus.
 
 Any accommodation in the center of the city is okay, since the campus is at walking distance.
 
