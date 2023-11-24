@@ -1,6 +1,6 @@
-**February 2024, [Aristotle University of Thessaloniki, Greece](https://www.auth.gr/en/)**
+**March 4th - 6th, 2024, [Aristotle University of Thessaloniki, Greece](https://www.auth.gr/en/)**
 
-March 4th - 6th, 2024
+
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
