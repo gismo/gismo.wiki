@@ -31,8 +31,8 @@ It is the opportunity to meet and network with other developpers, and work on id
 
 ### Topics
 
-* NURBS models and volumetric parameterizations
-* Isogeometric variational formulations made easy
+* Spline models, parameterizations, point-cloud fitting
+* Isogeometric variational formulations implementations
 * Parallelization using openMP and MPI
 * Adaptivity using hierarchical splines
 * Optimization, solvers, etc..
