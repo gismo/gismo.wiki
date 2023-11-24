@@ -8,7 +8,7 @@ The G+Smo developers days will take place in Thessaloniki, from Monday, March 4t
 
 Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
-[[Previous event in 2021|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
+[[Previous event in 2022|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
 ## Schedule
 
