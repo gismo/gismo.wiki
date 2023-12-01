@@ -10,6 +10,10 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
 [[Previous event in 2022|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
+## Sponsors
+
+
+
 ## Schedule (in progress)
 
 On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com). BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to get to know their software suites and discuss IGA-related topics and challenges.
@@ -82,5 +86,4 @@ The bus stops that are close to the Faculty of Engineering are:
 
 Please use to [scratchpad](https://notes.inria.fr/7PnZyaPDSH-y6FqfPkb5HA#) to put ideas and suggestions before and during the workshop.
 
-### Sponsors
 
