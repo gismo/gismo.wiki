@@ -13,7 +13,7 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 ## Sponsors
 
 [<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="80" title="Inria">](https://www.inria.fr/centre/sophia)
-[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/esmms_auth.jpg" height="80" title="Inria">](https://www.inria.fr/centre/sophia)
+[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/esmms_auth.jpg" height="80" title="Inria">](https://lmemd.meng.auth.gr/new_wordpress/en/home)
 [<img src="https://www.auth.gr/wp-content/uploads/banner-horizontal-black300ppi.png" height="80" title="AUTH">](https://www.auth.gr)
 [<img src="https://www.beta-cae.com/logos/logo_beta.svg?v=1.0" height="80" title="Beta">](https://www.beta-cae.com)
 
