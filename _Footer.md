@@ -7,5 +7,3 @@
 [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Logo_université_côte_azur.png/800px-Logo_université_côte_azur.png"  height="65" title="University Cote Azure">](http://univ-cotedazur.fr/en)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/tudelft.png"  height="75" title="tud">](https://www.tudelft.nl)
 [<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/gs_logo.jpg" height="80" title="G+S">](http://gs.jku.at/)
-[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/motor_logo.jpg"     height="80" title="MOTOR">](https://cordis.europa.eu/project/id/678727)
-[<img src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/fwf_logo1.png"      height="80" title="FWF">](https://www.fwf.ac.at/)
