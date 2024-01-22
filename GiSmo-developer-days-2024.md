@@ -17,7 +17,7 @@ Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 [<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/auth-logo.jpg" height="80" title="AUTH">](https://www.auth.gr) 
 [<img src="https://www.beta-cae.com/logos/logo_beta.svg?v=1.0" height="80" title="Beta">](https://www.beta-cae.com)
 
-## Schedule (in progress)
+## Schedule (tentative)
 
 On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com). BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to get to know their software suites and discuss IGA-related topics and challenges.
 
