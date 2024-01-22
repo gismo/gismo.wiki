@@ -29,7 +29,7 @@ Time| Monday | Tuesday | Wednesday
 13:00 - 14:00|             | Lunch        | Lunch| 
 14:00 - 15:30|             | G+Smo Tutorial 2   | TBA |
 15:30 - 16:00|             | Coffee Break | Coffee Break |
-16:00 - 17:30|             | G+Smo roundtable meeting  ([Scratchpad](https://notes.inria.fr/7PnZyaPDSH-y6FqfPkb5HA#))         | Hands-on Session |
+16:00 - 17:30|             | G+Smo roundtable meeting  ([Scratchpad](https://notes.inria.fr/7PnZyaPDSH-y6FqfPkb5HA#))         | Hands-on Session and closing |
 20:00 |             | Dinner at [D'Esperey](https://maps.app.goo.gl/o7HEunSu4b4Xo16s6) |  |
 
 ## Information
