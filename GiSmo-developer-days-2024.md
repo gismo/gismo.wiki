@@ -23,11 +23,11 @@ On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com).
 
 Time| Monday | Tuesday | Wednesday
 ----|--------- | -------- | ------
-9:00 - 10:30 | All day Visit to BETA CAE Systems |  Tutorial 1 | Tutorial 3 | 
+9:00 - 10:30 | All day Visit to BETA CAE Systems |  G+Smo Tutorial 1 | G+Smo Tutorial 3 | 
 10:30 - 11:00|            |Coffee Break  | Coffee Break|
-11:00 - 13:00|             | Contributed talks     | Contributed talks |
+11:00 - 13:00|             | <b>Contributed talks</b><br>Felix Scholz (U. Linz): Using G+Smo in Python with cppyy bindings <br> Jacques Zwar (TU Wien): Optimisation of microstructures <br> Jaewook Lee  (TU Wien): TBA <br> Ye Ji (TU Delft): Isogeometric analysis-suitable parameterization: Advancements inside and outside G+Smo <br> Michele Torre (U. Pavia): Numerical modeling of the cardiac tissue via an isogeometric collocation approach  | <b>Contributed talks</b><br> Matthias Möller (TU Delft): G+Smo interactive <br> Edwin Vollebregt (Vtech CMCC): Integrating G+SMO in the CONTACT software for wheel/rail contact evaluation <br> Michelangelo Marsala (U. Florence): TBA <br> Hugo Verhelst (U. Florence): TBA <br> Christos Karampatzakis (AUTH): TBA |
 13:00 - 14:00|             | Lunch        | Lunch| 
-14:00 - 15:30|             | Tutorial 2   | TBA |
+14:00 - 15:30|             | G+Smo Tutorial 2   | TBA |
 15:30 - 16:00|             | Coffee Break | Coffee Break |
 16:00 - 17:30|             | Round-table          | Hands-on Session |
 
