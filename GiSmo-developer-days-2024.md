@@ -23,11 +23,11 @@ On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com).
 
 Time| Monday | Tuesday | Wednesday
 ----|--------- | -------- | ------
-9:00 - 10:30 | All day Visit to BETA CAE Systems |  Tutorial 1 | Turorial 2 | 
+9:00 - 10:30 | All day Visit to BETA CAE Systems |  Tutorial 1 | Tutorial 3 | 
 10:30 - 11:00|            |Coffee Break  | Coffee Break|
-11:00 - 13:00|             | Contributed talks          | Contributed talks |
+11:00 - 13:00|             | Contributed talks     | Contributed talks |
 13:00 - 14:00|             | Lunch        | Lunch| 
-14:00 - 15:30|             | TBA          | TBA |
+14:00 - 15:30|             | Tutorial 2   | TBA |
 15:30 - 16:00|             | Coffee Break | Coffee Break |
 16:00 - 17:30|             | Round-table          | Hands-on Session |
 
