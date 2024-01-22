@@ -28,7 +28,7 @@ On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com).
 
 Time| Monday | Time| Tuesday | Wednesday
 ----|--------|-----| ------- | ------    
-08:45          |  Meet at the [White Tower of Thessaloniki](https://maps.app.goo.gl/z7HurhrCvPHHcbVH9) and depart by bus to [BETA](https://maps.app.goo.gl/H53PSrE8kAu3apbD7) |        |9:00 - 10:30 | G+Smo Tutorial 1 | G+Smo Tutorial 3 | 
+08:45          |  Meet at the [White Tower of Thessaloniki](https://maps.app.goo.gl/z7HurhrCvPHHcbVH9) and depart by bus to [BETA](https://maps.app.goo.gl/H53PSrE8kAu3apbD7) |9:00 - 10:30 | G+Smo Tutorial 1 | G+Smo Tutorial 3 | 
 09:30 - 10:00 | Coffee & meet up  |10:30 - 11:00| Coffee break  | Coffee break|
 10:00 - 10:30 | L. Rorris (BETA CAE): *BETA CAE Systems AG presentation.*        |11:00 - 13:00| <b>Contributed talks</b><br>Felix Scholz (U. Linz): *Using G+Smo in Python with cppyy bindings.* <br> Jacques Zwar (TU Wien): *Optimisation of microstructures.* <br> Jaewook Lee  (TU Wien): TBA <br> Ye Ji (TU Delft): *Isogeometric analysis-suitable parameterization: Advancements inside and outside G+Smo.* <br> Michele Torre (U. Pavia): *Numerical modeling of the cardiac tissue via an isogeometric collocation approach.*  | <b>Contributed talks</b><br> Matthias Möller (TU Delft): *G+Smo interactive.* <br> Edwin Vollebregt (Vtech CMCC): *Integrating G+SMO in the CONTACT software for wheel/rail contact evaluation.* <br> Michelangelo Marsala (U. Florence): TBA <br> Hugo Verhelst (U. Florence): TBA <br> Christos Karampatzakis (AUTH): TBA |
 10:30 - 11:00 | I. Chalkidis (BETA CAE): *Latest IGA developments in ANSA.*        |13:00 - 14:00| Lunch        | Lunch| 
