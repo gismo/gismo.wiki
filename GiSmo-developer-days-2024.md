@@ -38,7 +38,7 @@ Time| Monday | Time| Tuesday | Wednesday
 12:00 - 12:30 | A. Mantzaflaris (Inria): *An overview of Geometry plus Simulation Modules.* |20:00        | Dinner at [D'Esperey](https://maps.app.goo.gl/o7HEunSu4b4Xo16s6) |  |      
 12:30 - 13:30 | Lunch break | | |
 13:30 - 14:00 | V. Migkos (BETA CAE): *Pre-Post processing crash IGA models.* | | | 
-14:00 - 14:30 | A. Realli (U. Pavia) - *Some advances and applications in isogeometric analysis of coupled and complex problems.* | | |
+14:00 - 14:30 | A. Reali (U. Pavia) - *Some advances and applications in isogeometric analysis of coupled and complex problems.* | | |
 15:00         | Return to Thessaloniki city center |
 
 ## Information
