@@ -41,6 +41,8 @@ Time| Monday | Time| Tuesday | Wednesday
 14:00 - 14:30 | A. Reali (U. Pavia) - *Some advances and applications in isogeometric analysis of coupled and complex problems.* | | |
 15:00         | Return to Thessaloniki city center |
 
+The abstracts of all the scheduled presentations can be found [here](https://github.com/gismo/gismo/wiki/G-Smo-DevDays-24-%E2%80%90-Talks).
+
 ## Information
 
 The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments. 
