@@ -1,3 +1,9 @@
+### "*Transfinite elements: From FEM to IGA.*"
+
+**Christopher Provatidis ( NTU Athens )**
+
+The talk overviews older attempts toward the construction of large finite elements based on Coons-Gordon interpolation. A published work regarding the utilization of particular blending functions and trial functions for the construction of 'transfinite Bezier' elements, which accurately represent the geometry, is reviewed. The formulation is extended to cover the case of B-splines and NURBS.
+
 ### "*Some advances and applications in isogeometric analysis of coupled and complex problems.*"
 **Alessandro Reali ( University of Pavia )**
 
