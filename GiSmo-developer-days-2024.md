@@ -33,7 +33,7 @@ Time| Monday | Time| Tuesday | Wednesday
 10:00 - 10:30 | L. Rorris (BETA CAE): *BETA CAE Systems AG presentation.*        |11:00 - 13:00| <b>Contributed talks</b><br>- Felix Scholz (U. Linz): *Using G+Smo in Python with cppyy bindings.* <br>- Jacques Zwar (TU Wien): *Optimisation of microstructures.* <br>- Jaewook Lee  (TU Wien): TBA <br>- Ye Ji (TU Delft): *Isogeometric analysis-suitable parameterization: Advancements inside and outside G+Smo.* <br>- Michele Torre (U. Pavia): *Numerical modeling of the cardiac tissue via an isogeometric collocation approach.*  | <b>Contributed talks</b><br>- Matthias Möller (TU Delft): *G+Smo interactive.* <br>- Edwin Vollebregt (Vtech CMCC): *Integrating G+SMO in the CONTACT software for wheel/rail contact evaluation.* <br>- Michelangelo Marsala (U. Florence): TBA <br>- Hugo Verhelst (U. Florence): TBA <br>- Christos Karampatzakis (AUTH): TBA |
 10:30 - 11:00 | I. Chalkidis (BETA CAE): *Latest IGA developments in ANSA.*        |13:00 - 14:00| Lunch        | Lunch| 
 11:00 - 11:20 | Coffee break |14:00 - 15:30| G+Smo Tutorial 2: Geometry   | TBA |
-11:20 - 11:40 | C. Provatidis (NTUA): TBA |15:30 - 16:00| Coffee break | Coffee break |
+11:20 - 11:40 | C. Provatidis (NTUA): *Transfinite elements: From FEM to IGA.* |15:30 - 16:00| Coffee break | Coffee break |
 11:40 - 12:00 | A. Mantzaflaris (Inria): *INRIA introduction.* |16:00 - 17:30| G+Smo roundtable meeting  ([Scratchpad](https://notes.inria.fr/7PnZyaPDSH-y6FqfPkb5HA#))         | Hands-on Session and closing |
 12:00 - 12:30 | A. Mantzaflaris (Inria): *An overview of Geometry plus Simulation Modules.* |20:00        | Dinner at [D'Esperey](https://maps.app.goo.gl/o7HEunSu4b4Xo16s6) |  |      
 12:30 - 13:30 | Lunch break | | |
