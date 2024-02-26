@@ -56,3 +56,10 @@ In-vitro replicas of the human heart recapitulating several relevant features ar
 **Jacob Lotz ( TU Delft )**
 
 Periodic flows are omnipresent in a large number of industrial applications. Examples include the flow past wind turbines, rotating flows in turbomachines and the pulsatile flow of blood. Simulation of periodic flows is computationally demanding for design and control applications as they need a long time domain for periodicity in the flow to develop. We circumvent the problem by using a parametric POD-Galerkin reduced order model, which exploits the nature of the problem. The time-periodic basis contains information on space and time, allowing for a dimension reduction in both. We base the reduced order model on a full-order model in which we convert the initial value problem to a boundary value problem by applying a periodic boundary condition in time to compute the time-periodic states directly. We discretise the system using iso-geometric analysis and solve the incompressible Navier-Stokes equations. We apply the reduced-order model to flow past periodically heaving and pitching hydrofoils at a Reynolds number of order 10^3.
+
+
+### "*Geometrically Smooth Splines on Meshes.*"
+
+**Michelangelo Marsala ( University of Florence )
+
+Geometrically smooth spline functions are piecewice polynomial functions defined on a mesh, that satisfy properties of differentiability across shared edges; their unstructured nature provide them a wide range of applications like, for example, Isogeometric Analysis simulations on surfaces of arbitrary topology and point cloud fitting problems. In this presentation, we consider G1 splines on quadrangular meshes with given quadratic gluing data along shared edges. We describe briefly their properties, analyse their spaces, and provide dimension formula. The novel construction is then applied to solve two practical problems, that are the conversion of CAD models into spline geometries and the numerical computation of free oscillations on a shallow lake. 
