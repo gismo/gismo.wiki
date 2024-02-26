@@ -60,6 +60,15 @@ Periodic flows are omnipresent in a large number of industrial applications. Exa
 
 ### "*Geometrically Smooth Splines on Meshes.*"
 
-**Michelangelo Marsala ( University of Florence )
+**Michelangelo Marsala ( University of Florence )**
 
 Geometrically smooth spline functions are piecewice polynomial functions defined on a mesh, that satisfy properties of differentiability across shared edges; their unstructured nature provide them a wide range of applications like, for example, Isogeometric Analysis simulations on surfaces of arbitrary topology and point cloud fitting problems. In this presentation, we consider G1 splines on quadrangular meshes with given quadratic gluing data along shared edges. We describe briefly their properties, analyse their spaces, and provide dimension formula. The novel construction is then applied to solve two practical problems, that are the conversion of CAD models into spline geometries and the numerical computation of free oscillations on a shallow lake. 
+
+
+### "*Adaptive spline fitting with moving parameterizations.*"
+
+**Sofia Imperatore ( University of Florence )** 
+
+In this talk, we address the reconstruction of highly accurate computer-aided design models from real-world scattered point clouds. Specifically, we introduce two novel adaptive fitting schemes that combine moving parameterization methods with adaptive refinement using truncated hierarchical B-splines.
+In particular, the first proposed scheme alternates steps of surface fitting and parameter correction, hence optimizing the parameter locations associated with the input data separately from the control points of the (hierarchical) spline geometric model. The second proposed scheme jointly optimizes the parameter locations together with the control points.
+In the numerical examples, we apply the proposed procedure also to the reconstruction of aircraft engine components from scanned point data. The use of moving parameterization instead of fixed parameter values, when suitably combined with adaptive spline approximation, can significantly improve the resulting geometric model, thus outperforming state-of-the-art hierarchical spline model reconstruction schemes.
