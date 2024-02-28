@@ -4,26 +4,15 @@
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 11:00 until Wednesday, March 6th afternoon, at [OK!Thess](https://okthess.gr/), [Google Map](https://maps.app.goo.gl/2bTzufWF4EC21e796).
+The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 11:00 until Wednesday, March 6th afternoon, at [OK!Thess](https://okthess.gr), [Google Map](https://maps.app.goo.gl/2bTzufWF4EC21e796).
 
 Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
 [[Previous event in 2022|G-Smo-Developer-Days-2022-and-preCICE-meeting]]
 
-## Sponsors
-
-[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="70" title="Inria">](https://www.inria.fr/centre/sophia) 
-[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/esmms_auth.jpg" height="80" title="esmms">](https://lmemd.meng.auth.gr/new_wordpress/en/home) 
-[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/auth-logo.jpg" height="80" title="AUTH">](https://www.auth.gr) 
-[<img src="https://www.beta-cae.com/logos/logo_beta.svg?v=1.0" height="80" title="Beta">](https://www.beta-cae.com)
-
 ## Schedule (tentative)
 
 On Monday, we will have a visit to [BETA CAE Systems](https://www.beta-cae.com). BETA is a CAE software company, based in Thessaloniki, which offers a suite of programs covering the whole CAE workflow, from preprocessing, solving, post-processing, data management and more. In the recent years they have incorporated some IGA-related functionalities into their software and are aiming to better integrate IGA into the CAE pipeline. Thus it will be interesting to get to know their software suites and discuss IGA-related topics and challenges.
-
-
-
-
 
 
 Time| Monday | Time| Tuesday | Wednesday
@@ -55,6 +44,14 @@ It is the opportunity to meet and network with other developpers, and work on id
 * Parallelization using openMP and MPI
 * Adaptivity using hierarchical splines
 * Optimization, solvers, etc..
+
+## Sponsors
+
+[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="70" title="Inria">](https://www.inria.fr/centre/sophia) 
+[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/esmms_auth.jpg" height="80" title="esmms">](https://lmemd.meng.auth.gr/new_wordpress/en/home) 
+[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/auth-logo.jpg" height="80" title="AUTH">](https://www.auth.gr) 
+[<img src="https://www.beta-cae.com/logos/logo_beta.svg?v=1.0" height="80" title="Beta">](https://www.beta-cae.com)
+[<img src="https://okthess.gr/wp-content/uploads/2020/12/Logo@2x.png" height="80" title="OK!Thess">](https://okthess.gr)
 
 ### Tutorials
 
