@@ -4,7 +4,7 @@
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 11:00 until Wednesday, March 6th afternoon, at the [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7).
+The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 11:00 until Wednesday, March 6th afternoon, at [OK!Thess](https://okthess.gr/), [Google Map](https://maps.app.goo.gl/2bTzufWF4EC21e796).
 
 Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
