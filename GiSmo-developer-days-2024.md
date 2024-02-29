@@ -4,7 +4,7 @@
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 11:00 until Wednesday, March 6th afternoon, at [OK!Thess](https://okthess.gr), [Google Map](https://maps.app.goo.gl/2bTzufWF4EC21e796).
+The G+Smo developers days will take place in Thessaloniki, from Monday, March 4th at 08:45 until Wednesday, March 6th afternoon, at [OK!Thess](https://okthess.gr), [Google Map](https://maps.app.goo.gl/2bTzufWF4EC21e796).
 
 Slack: [here](https://join.slack.com/t/gismolib) is the slack invitation link!
 
@@ -69,10 +69,8 @@ There is no registration fee and no financial support for participants.
 
 Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **January 15, 2024, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
 
-### Venue & Accommodation
-The [Faculty of Engineering](https://maps.app.goo.gl/5QEqxyHhP2Yxix8V7) is conveniently situated in the city center of Thessaloniki and is easily accessible on foot, or by bus.
-
-Any accommodation in the center of the city is okay, since the campus is at walking distance.
+### Accommodation
+Any accommodation in the center of the city is okay.
 
 #### Some indicative recommendations:
 (ordered from closest to the University to closest to nightlife)
@@ -84,15 +82,17 @@ Any accommodation in the center of the city is okay, since the campus is at walk
 - [COLORS Urban Hotel](http://www.colorshotel.gr/)
 
 
-#### Getting there
+#### Getting to the venue
 
 Thessaloniki has an international airport ([SKG](https://maps.app.goo.gl/wLdeYgNEBBdgeiVy8)) which offers flights from/to most major European airports, thus getting there by plane is by far the easiest option. There are frequent flights to/from Athens, so connecting flights with a layover there, are also a good option.
 
 To get from the airport to the city center, you can catch bus line [01X](https://telematics.oasth.gr/en/#lineDetails_61_01X%20:%20AIRPORT%20-%20INTERCITY%20BUS%20TERMINAL%20(VIA%20CITY%20CENTRE)_12-73) ( or [01N](https://telematics.oasth.gr/en/#lineDetails_146_01N%20:%20AIRPORT-INTERCITY%20BUS%20TERMINAL-NIGHT%20LINE_74-73) during the night ) ( ticket costs 1.8€, takes ~0.5-1hr depending on traffic) which will take you to all the major places in the center, without doing all of the intermediate stops. If you prefer a little more comfort you can catch a taxi from the airport to the city ( it should be 20-30€ depending on the destination and the time of day).
 
-The bus stops that are close to the Faculty of Engineering are:
-- coming from the city center:  [AHEPA](https://maps.app.goo.gl/Mg5fU92eJBhDzkib9), [University of Macedonia](https://maps.app.goo.gl/KhzwRANk2q6dwYFU7)(Panepistimio Makedonias), [Fititiki Leschi](https://maps.app.goo.gl/2YT4AFqHsgVF3ynx5)
-- Going to the city center [AHEPA](https://maps.app.goo.gl/oJHffwfQFS5Zhwr19), [University of Macedonia](https://maps.app.goo.gl/auL9FiLiZDWNgGDU7)(Panepistimio Makedonias)
+You can buy tickets for the bus at kiosks ( places where they sell press, cigarettes etc. ) or you can buy the ticket vending machines on the bus. Please note that the machines do not give change and do not accept cards! So if you plan to use those, you need to have coins with you. The ticket price is 0.90€ for a single trip. 
+
+The bus stops that are close to OKThess, our event's venue, are:
+- coming from the city center: [Vaphopouleio](https://maps.app.goo.gl/VN9kcjCAbzogqZH47) bus lines 03K, 05, 05A, 06.
+- Going to the city center: [25is Martiou](https://maps.app.goo.gl/4NhQ9hViAWprnfXe6) bus lines 03K, 05, 05A, 06.
 
 ### Collaborative scratchpad
 
