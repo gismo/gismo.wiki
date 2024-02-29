@@ -94,6 +94,8 @@ The bus stops that are close to OKThess, our event's venue, are:
 - coming from the city center: [Vaphopouleio](https://maps.app.goo.gl/VN9kcjCAbzogqZH47) bus lines 03K, 05, 05A, 06.
 - Going to the city center: [25is Martiou](https://maps.app.goo.gl/4NhQ9hViAWprnfXe6) bus lines 03K, 05, 05A, 06.
 
+The ride with a taxi from the city center should not cost more than ~10€ (venue's address is Komotinis 2 ) . Also if you enjoy walking, you can walk along Thessaloniki's promenade ( it's beautiful but around ~4km long ) from the city center directly to the venue or even rent a shared bike for the commute ( via the "FREENOW" App ).
+
 ### Collaborative scratchpad
 
 Please use to [scratchpad](https://notes.inria.fr/7PnZyaPDSH-y6FqfPkb5HA#) to put ideas and suggestions before and during the workshop.
