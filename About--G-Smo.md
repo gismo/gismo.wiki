@@ -23,7 +23,7 @@ The main features of **G+Smo** include:
 * Hierarchical and truncated hierarchical B-splines of arbitrary dimension and polynomial degree.
 
 
-## Philoshophy
+## Philosophy
 
 The design and software development philosophy of **G+Smo** was triggered by the observation that simply augmenting existing libraries for geometric design or numerical analysis will not succeed, since the implementation of isogeometric methods requires a fundamentally new approach to unlock the full set of benefits of the isogeometric paradigm.
 
