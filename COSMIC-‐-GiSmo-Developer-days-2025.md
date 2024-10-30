@@ -28,9 +28,7 @@ It is the opportunity to meet and network with other developpers and with the CO
 ### Registration
 
 There is no registration fee and no financial support for participants.
-<!—-
-Please register by completing this [form](https://forms.gle/SDEBnEmbjEdr6gMt7) by **January 15, 2024, the latest**. If you have problems please contact [chriskarampatzakis@gmail.com](mailto:chriskarampatzakis@gmail.com).
-—>
+
 ### Accommodation
 
 
