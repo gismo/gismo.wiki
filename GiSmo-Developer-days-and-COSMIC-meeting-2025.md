@@ -36,4 +36,4 @@ There is no registration fee and no financial support for participants.
 ### Accommodation
 
 
-#### Getting to the venue
+#### Getting to Florence
