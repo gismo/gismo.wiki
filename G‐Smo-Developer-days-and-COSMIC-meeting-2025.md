@@ -8,6 +8,9 @@ The event is taking place jointly with a meeting of the project COSMIC.
 
 ## Schedule (TBA)
 
+Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
+
+
 ## Information
 
 The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments. 
