@@ -4,7 +4,8 @@
 
 The G+Smo developers days will take place in Florence, from Tuesday the 7th of January until Friday the 10th of January 2025.
 The event is taking place jointly with a meeting of the project COSMIC.
-[Previous event in 2023](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
+
+[Previous event in 2024](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
 
 ## Schedule (TBA)
 
