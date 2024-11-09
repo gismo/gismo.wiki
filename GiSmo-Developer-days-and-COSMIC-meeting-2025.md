@@ -48,7 +48,9 @@ It is the opportunity to meet and network with other developers and with the COS
 
 There is no registration fee and no financial support for participants.
 
-### Accommodation
+### Venue
+
+[Dipartimento di Matematica e Informatica 'Ulisse Dini' (DIMAI), U. Firenze](https://maps.app.goo.gl/LuXUYNzDyVsPTia19)
 
 
-#### Getting to Florence
+
