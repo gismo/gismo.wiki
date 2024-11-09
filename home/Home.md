@@ -27,7 +27,8 @@ Continue reading in the [[About section|https://github.com/gismo/gismo/wiki/Abou
 
 News
 ---
-* **March. 2024** Workshop [[G+Smo Developer days 2024|GiSmo-developer-days-2024]] held at AUTH, Beta CAE and OK!Thess, Thessaloniki, Greece.
+* **January 2025** Workshop [[G+Smo Developer days and COSMIC meeting 2025|GiSmo-Developer-days-and-COSMIC-meeting-2025]] held at the Univeristy of Florence, Italy.
+* **March 2024** Workshop [[G+Smo Developer days 2024|GiSmo-developer-days-2024]] held at AUTH, Beta CAE and OK!Thess, Thessaloniki, Greece.
 
 * **Oct. 2022** Workshop [[G+Smo Developer days 2022 & preCICE meeting|G-Smo-Developer-Days-2022-and-preCICE-meeting]] held physically at TU Delft, The Netherlands.
 * **Dec. 2021** Workshop [[G+Smo Developer days 2021|G-Smo-developer-days-2021]] held physically at Inria Sophia-Antipolis, France.
