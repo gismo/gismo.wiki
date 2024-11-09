@@ -7,9 +7,24 @@ The event is taking place jointly with a meeting of the project COSMIC.
 
 [Previous event in 2024](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
 
-## Schedule (TBA)
-
+## Schedule (preliminary)
 Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
+
+Time| Tuesday | Wednesday | Thursday | Friday
+----|---------|-----------| -------- | ------    
+09:00 - 10:00 |               | Cosmic talks       | G+Smo tutorial  1 | G+Smo tutorial 3
+10:00 - 10:30 |               | "                  | Contributed talks | Contributed talks
+10:30 - 11:00 |               | Coffee             | Coffee            |Coffee
+11:00 - 12:00 |               | Cosmic talks       | G+Smo tutorial 2  | Contributed talks
+12:00 - 12:30 |               | "                  | Contributed talks | "
+12:30 - 14:00 |               | Lunch              | Lunch             | Lunch
+14:00 - 15:00 | Cosmic Talks  | Cosmic Talks       | G+Smo tutorial 3  | Hands-on session
+15:00 - 16:00 | Industry talks| G+Smo introduction | Contributed talks | "
+16:00 - 16:30 | Coffee        |Coffee              |Coffee             | 
+16:30 - 17:00 | Industry talks| G+Smo/Cosmic table | G+Smo round table |
+17:00 - 17:30 | Industry talks| Hands-on session   | "                 |
+17:30 - 18:00 | Industry table| "                  | Hands-on session  |
+19:30         |               | Social dinner      |                   |
 
 
 ## Information
