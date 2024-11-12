@@ -38,6 +38,7 @@ It is the opportunity to meet and network with other developers and with the COS
 * Isogeometric variational formulations implementations
 * Parallelization using openMP and MPI
 * Adaptivity using hierarchical splines
+* Visualization
 * Optimization, solvers, etc..
 
 ## Sponsors
