@@ -8,7 +8,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 [Previous event in 2024](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
 
 ## Schedule
-Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
+from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
 
 <table>
 <tbody>
@@ -71,7 +71,7 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 <td>14:30-15:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-G. Sangalli<br> L.Leidinger</div></td>
+G. Sangalli<br> L. Leidinger</div></td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
