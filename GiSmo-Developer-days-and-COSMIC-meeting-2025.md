@@ -20,18 +20,18 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>09:00-09:30</td>
 <td rowspan=8>&nbsp;</td>
-<td>C. Bracco<br><i><sub></sub></i></td>
+<td>C. Bracco<br><i><sub>TBA</sub></i></td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> <i>Geometry</i></div></td>
 <td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Extensions & Modules</i></div></td>
 </tr>
 <tr>
 <td>09:30-10:00</td>
-<td>A. Bressan<br><i><sub></sub></i></td>
+<td>A. Bressan<br><i><sub>TBA</sub></i></td>
 </tr>
 <tr>
 <td>10:00-10:30</td>
-<td>M. Torre<br><i><sub></sub></i></td>
+<td>M. Torre<br><i><sub>TBA</sub></i></td>
 </tr>
 <tr>
 <td>10:30-11:00</td>
@@ -39,14 +39,14 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 </tr>
 <tr>
 <td>11:00-11:30</td>
-<td>E. Marino<br><i><sub></sub></i></td>
+<td>E. Marino<br><i><sub>TBA</sub></i></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Assembler</i></div></td>
 <td>F. Scholz<br><i><sub>r-adaptive isogeometric analysis by point cloud parameterization</sub></i></td>
 </tr>
 <tr>
 <td>11:30-12:00</td>
-<td>L. Sampoli</td>
-<td>H. Honnerová<br><i><sub></sub></i></td>
+<td>L. Sampoli<br><i><sub>TBA</sub></i></td>
+<td>H. Honnerová<br><i><sub>Incompressible flow simulation in G+Smo</sub></i></td>
 </tr>
 <tr>
 <td>12:00-12:30</td>
@@ -69,7 +69,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td>14:30-15:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-G. Sangalli<br><br> L. Leidinger<br><i><sub></sub></i></div></td>
+G. Sangalli<br><i><sub>TBA</sub></i><br> L. Leidinger<br><i><sub>TBA</sub></i></div></td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
@@ -90,9 +90,9 @@ G. Sangalli<br><br> L. Leidinger<br><i><sub></sub></i></div></td>
 <td>16:30-17:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-D. Mokriš<br><br> P. Barendrecht<br><i><sub></sub></i></div></td>
+D. Mokriš<br><i><sub>TBA</sub></i><br> P.Barendrecht<br><i><sub>TBA</sub></i></div></td>
 <td>M. Möller<br><i><sub>Interactive design-through-analysis with G+Smo</sub></i></td>
-<td>R. Aristio<br><i><sub></sub></i></td>
+<td>R. Aristio<br><i><sub>TBA</sub></i></td>
 </tr>
 <tr>
 <td>17:00-17:30</td>
