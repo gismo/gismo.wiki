@@ -24,8 +24,8 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 <td>&nbsp;</td>
 <td>C. Bracco</td>
 <td rowspan=3>
-<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Geometry</div></td>
-<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Modules</div></td>
+<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Geometry</div></td>
+<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Modules</div></td>
 </tr>
 <tr>
 <td>09:30-10:00</td>
@@ -46,7 +46,7 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 <td>11:00-11:30</td>
 <td>&nbsp;</td>
 <td>E. Marino</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Assembler</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Assembler</div></td>
 <td>F. Scholz</td>
 </tr>
 <tr>
@@ -70,27 +70,25 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 <tr>
 <td>14:00-14:30</td>
 <td> Welcome</td>
-<td></td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Shells and Solids</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Shells and Solids</div></td>
 <td>Hands-on session</td>
 </tr>
 <tr>
 <td>14:30-15:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-G. Sangalli L.Leidinger</div></td>
-<td>&nbsp;</td>
+G. Sangalli<br> L.Leidinger</div></td>
 <td>&nbsp;</td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
-<td>&nbsp;</td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">An overview of G+Smo</div></td>
 <td>Y. Ji</td>
 <td>&nbsp;</td>
 </tr>
 <tr>
 <td>15:30-16:00</td>
-<td>&nbsp;</td>
 <td>K. Key</td>
 <td>&nbsp;</td>
 </tr>
@@ -104,7 +102,7 @@ G. Sangalli L.Leidinger</div></td>
 <td>16:30-17:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-D. Mokris P. Barendrecht</div></td>
+D. Mokris<br> P. Barendrecht</div></td>
 <td>M. Moeller</td>
 <td>R. Aristio</td>
 <td>&nbsp;</td>
