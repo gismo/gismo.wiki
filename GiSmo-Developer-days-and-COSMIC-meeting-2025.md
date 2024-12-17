@@ -41,7 +41,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td>11:00-11:30</td>
 <td>E. Marino<br><i><sub></sub></i></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Assembler</i></div></td>
-<td>F. Scholz</td>
+<td>F. Scholz<br><i><sub>r-adaptive isogeometric analysis by point cloud parameterization</sub></i></td>
 </tr>
 <tr>
 <td>11:30-12:00</td>
@@ -52,7 +52,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td>12:00-12:30</td>
 <td>D. D'Angella<br><i><sub></sub></i></td>
 <td>M. Bahari <br><i><sub>Optimal mass Transportation for r-adaptive mesh generation</sub></i> </td>
-<td>K. Raval<br><i><sub></sub></i></td>
+<td>K. Raval<br><i><sub>Adaptive Refinement through non-uniform degree LR B-Splines in IGA</sub></i></td>
 </tr>
 <tr>
 <td>12:30-14:00</td>
@@ -74,7 +74,7 @@ G. Sangalli<br><br> L. Leidinger<br><i><sub></sub></i></div></td>
 <tr>
 <td>15:00-15:30</td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch</div></td>
-<td>Y. Ji<br><i><sub></sub></i></td>
+<td>Y. Ji<br><i><sub>Analysis-suitable parameterization for isogeometric analysis</sub></i></td>
 </tr>
 <tr>
 <td>15:30-16:00</td>
