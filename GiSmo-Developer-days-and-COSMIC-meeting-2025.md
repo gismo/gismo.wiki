@@ -10,22 +10,129 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 ## Schedule (preliminary)
 Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 
-Time| Tuesday | Wednesday | Thursday | Friday
-----|---------|-----------| -------- | ------    
-09:00 - 10:00 |               | Cosmic talks       | G+Smo tutorial  1 | G+Smo tutorial 3
-10:00 - 10:30 |               | "                  | Contributed talks | Contributed talks
-10:30 - 11:00 |               | Coffee             | Coffee            |Coffee
-11:00 - 12:00 |               | Cosmic talks       | G+Smo tutorial 2  | Contributed talks
-12:00 - 12:30 |               | "                  | Contributed talks | "
-12:30 - 14:00 |               | Lunch              | Lunch             | Lunch
-14:00 - 15:00 | Cosmic Talks  | Cosmic Talks       | G+Smo tutorial 3  | Hands-on session
-15:00 - 16:00 | Industry talks| G+Smo introduction | Contributed talks | "
-16:00 - 16:30 | Coffee        |Coffee              |Coffee             | 
-16:30 - 17:00 | Industry talks| G+Smo/Cosmic table | G+Smo round table |
-17:00 - 17:30 | Industry talks| Hands-on session   | "                 |
-17:30 - 18:00 | Industry table| "                  | Hands-on session  |
-19:30         |               | Social dinner      |                   |
+<table>
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr>
+<tr>
+<td>09:00-09:30</td>
+<td>&nbsp;</td>
+<td>C. Bracco</td>
+<td rowspan=3>
+<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Geometry</div></td>
+<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Modules</div></td>
+</tr>
+<tr>
+<td>09:30-10:00</td>
+<td>&nbsp;</td>
+<td>A. Bressan</td>
+</tr>
+<tr>
+<td>10:00-10:30</td>
+<td>&nbsp;</td>
+<td>M. Torre</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>10:30-11:00</td>
+<td>&nbsp;</td>
+<td style="text-align:center;" colspan="3">Coffee break</td>
+</tr>
+<tr>
+<td>11:00-11:30</td>
+<td>&nbsp;</td>
+<td>E. Marino</td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Assembler</div></td>
+<td>F. Scholz</td>
+</tr>
+<tr>
+<td>11:30-12:00</td>
+<td>&nbsp;</td>
+<td>L. Sampoli</td>
+<td>H. Honnerová</td>
+</tr>
+<tr>
+<td>12:00-12:30</td>
+<td>&nbsp;</td>
+<td>D. D'Angella</td>
+<td>M. Bahari</td>
+<td>K. Raval</td>
+</tr>
+<tr>
+<td>12:30-14:00</td>
+<td>&nbsp;</td>
+<td style="text-align:center;" colspan="3">Lunch break</td>
+</tr>
+<tr>
+<td>14:00-14:30</td>
+<td> Welcome</td>
+<td></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial: Shells and Solids</div></td>
+<td>Hands-on session</td>
+</tr>
+<tr>
+<td>14:30-15:00</td>
+<td rowspan=3>
+<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
+G. Sangalli L.Leidinger</div></td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>15:00-15:30</td>
+<td>&nbsp;</td>
+<td>Y. Ji</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>15:30-16:00</td>
+<td>&nbsp;</td>
+<td>K. Key</td>
+<td>&nbsp;</td>
+</tr>
 
+<tr>
+<td>16:00-16:30</td>
+<td style="text-align:center;" colspan="3">Coffee break</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>16:30-17:00</td>
+<td rowspan=3>
+<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
+D. Mokris P. Barendrecht</div></td>
+<td>M. Moeller</td>
+<td>R. Aristio</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>17:00-17:30</td>
+<td>Hands-on session</td>
+<td>G+Smo roundtable</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>17:30-18:00</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>19:30</td>
+<td>&nbsp;</td>
+<td>Social dinner</td>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
 
 ## Information
 
