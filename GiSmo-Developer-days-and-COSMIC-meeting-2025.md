@@ -63,7 +63,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>14:00-14:30</td>
 <td> Welcome</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris: An overview of G+Smo</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris:<br> An overview of G+Smo</div></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Shells and Solids</div></td>
 <td rowspan=4>Hands-on session<br> Closing</td>
 </tr>
