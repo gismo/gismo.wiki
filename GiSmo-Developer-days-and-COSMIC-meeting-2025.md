@@ -8,8 +8,6 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 [Previous event in 2024](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
 
 ## Schedule
-(stating Tuesday Jan. 7 afternoon, until Friday Jan. 10)
-
 <table>
 <tbody>
 <tr>
