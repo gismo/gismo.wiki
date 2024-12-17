@@ -2,13 +2,13 @@
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Florence, from Tuesday the 7th of January (from 14:20pm) until Friday the 10th of January 2025 (until 16:00pm).
+The G+Smo developers days will take place in Florence, from Tuesday the 7th of January (from 14:30pm) until Friday the 10th of January 2025 (until 16:00pm).\
 The event is taking place jointly with a meeting of the project COSMIC (PRIN project “COmputationally efficient local Spline methods for Multilevel IsogeometriC modeling”, funded by the Italian Ministry of University and Research).
 
 [Previous event in 2024](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
 
 ## Schedule
-from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
+(stating Tuesday Jan. 7 afternoon, until Friday Jan. 10)
 
 <table>
 <tbody>
@@ -24,8 +24,8 @@ from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
 <td rowspan=8>&nbsp;</td>
 <td>C. Bracco</td>
 <td rowspan=3>
-<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Geometry</div></td>
-<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Modules</div></td>
+<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Geometry</div></td>
+<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Modules</div></td>
 </tr>
 <tr>
 <td>09:30-10:00</td>
@@ -42,7 +42,7 @@ from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
 <tr>
 <td>11:00-11:30</td>
 <td>E. Marino</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Assembler</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Assembler</div></td>
 <td>F. Scholz</td>
 </tr>
 <tr>
@@ -63,8 +63,8 @@ from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
 <tr>
 <td>14:00-14:30</td>
 <td> Welcome</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">An overview of G+Smo</div></td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Shells and Solids</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris: An overview of G+Smo</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Shells and Solids</div></td>
 <td rowspan=4>Hands-on session<br> Closing</td>
 </tr>
 <tr>
@@ -107,7 +107,7 @@ D. Mokris<br> P. Barendrecht</div></td>
 <tr>
 <td>19:30</td>
 <td>&nbsp;</td>
-<td>Social dinner</td>
+<td><a href="#resto">Social dinner</a></td>
 <td>&nbsp;</td>
 </tr>
 </tbody>
@@ -115,7 +115,7 @@ D. Mokris<br> P. Barendrecht</div></td>
 
 ## Information
 
-The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments. 
+The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments.\
 It is the opportunity to meet and network with other developers and with the COSMIC team, and work on ideas and related topics.
 
 ### Topics
@@ -127,32 +127,31 @@ It is the opportunity to meet and network with other developers and with the COS
 * Visualization
 * Optimization, solvers, etc..
 
-## Sponsors
+### <a name="tut"></a>G+Smo Tutorials
+1. _Geometry_ (S. Imperatore & C. Karampatzakis)
+2. _Assembler_ (A. Mantzaflaris)
+3. _Solids and Shells_ (H. Verhelst)
+4. _Modules (F. Scholz, A. Mantzaflaris & H. Verhelst)
 
-### Tutorials
+
+### Venue
+
+Department of Mathematics and Computer Science\
+Viale Morgagni 67/A, 50134 Firenze ([map](https://www.google.it/maps/place/Dipartimento+di+Matematica+e+Informatica+%22Ulisse+Dini%22+-+Universit%C3%A0+degli+Studi+di+Firenze/@43.8033174,11.2430396,17z/data=!3m1!5s0x132a568420d4866b:0xa8275457c0d67b17!4m6!3m5!1s0x132a5686ecab3c4d:0x362419d1e8bdea57!8m2!3d43.8028416!4d11.2449982!16s%2Fg%2F1ptyx98kh?hl=it&entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D))
+
+<a name="resto">Social dinner</a>: Antico Ristoro di Cambi https://www.anticoristorodicambi.it/en \
+Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://www.google.it/maps/dir/''/Via+Sant'Onofrio,+1,+Firenze+FI/@43.7710781,11.2400317,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x132a56ad9fd7e6b9:0x246ab0222bc6b6b5!2m2!1d11.2422204!2d43.7710781))
+
+### Hotels (indicative)
+
+Residenza Marotta https://beb.it/residenzamarotta/it/ \
+Hotel Careggi https://hotelcareggi.com/ \
+Hotel Raffaello https://www.raffaellohotel.it/ \
+Hotel Cellai https://www.hotelcellai.it/it/ \
+Loggiato dei Serviti: https://www.loggiatodeiservitihotel.it/
+
+## Sponsors
 
 ### Registration
 
 There is no registration fee and no financial support for participants.
-
-### Venue
-
-Department of Mathematics and Computer Science
-Viale Morgagni 67/A
-50134
-Firenze ([link](https://www.google.it/maps/place/Dipartimento+di+Matematica+e+Informatica+%22Ulisse+Dini%22+-+Universit%C3%A0+degli+Studi+di+Firenze/@43.8033174,11.2430396,17z/data=!3m1!5s0x132a568420d4866b:0xa8275457c0d67b17!4m6!3m5!1s0x132a5686ecab3c4d:0x362419d1e8bdea57!8m2!3d43.8028416!4d11.2449982!16s%2Fg%2F1ptyx98kh?hl=it&entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D))
-
-Restaurant of the social dinner: Antico Ristoro di Cambi
-Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://www.google.it/maps/dir/''/Via+Sant'Onofrio,+1,+Firenze+FI/@43.7710781,11.2400317,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x132a56ad9fd7e6b9:0x246ab0222bc6b6b5!2m2!1d11.2422204!2d43.7710781))
-https://www.anticoristorodicambi.it/en/
-
-### Hotels (indicative)
-
-    Residenza Marotta https://beb.it/residenzamarotta/it/
-    Hotel Careggi https://hotelcareggi.com/
-    Hotel Raffaello https://www.raffaellohotel.it/
-    Hotel Cellai https://www.hotelcellai.it/it/
-    Loggiato dei Serviti: https://www.loggiatodeiservitihotel.it/
-
-
-
