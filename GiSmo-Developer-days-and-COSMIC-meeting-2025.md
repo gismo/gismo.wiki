@@ -73,7 +73,7 @@ G. Sangalli<br><i><sub>TBA</sub></i><br> L. Leidinger<br><i><sub>TBA</sub></i></
 </tr>
 <tr>
 <td>15:00-15:30</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch<br><i><sub>(present briefly yourself/your interests to the others)</sub></i></div></td>
 <td>Y. Ji<br><i><sub>Analysis-suitable parameterization for isogeometric analysis</sub></i></td>
 </tr>
 <tr>
