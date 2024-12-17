@@ -36,8 +36,6 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 <td>10:00-10:30</td>
 <td>&nbsp;</td>
 <td>M. Torre</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
 </tr>
 <tr>
 <td>10:30-11:00</td>
@@ -83,7 +81,6 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 G. Sangalli L.Leidinger</div></td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
-<td>&nbsp;</td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
@@ -116,7 +113,6 @@ D. Mokris P. Barendrecht</div></td>
 <td>17:00-17:30</td>
 <td>Hands-on session</td>
 <td>G+Smo roundtable</td>
-<td>&nbsp;</td>
 </tr>
 <tr>
 <td>17:30-18:00</td>
