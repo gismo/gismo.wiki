@@ -86,7 +86,7 @@ G. Sangalli<br> L.Leidinger</div></td>
 <tr>
 <td>16:00-16:30</td>
 <td style="text-align:center;" colspan="3">Coffee break</td>
-<td></td>
+<td rowspan=5></td>
 </tr>
 <tr>
 <td>16:30-17:00</td>
@@ -95,17 +95,14 @@ G. Sangalli<br> L.Leidinger</div></td>
 D. Mokris<br> P. Barendrecht</div></td>
 <td>M. Moeller</td>
 <td>R. Aristio</td>
-<td>&nbsp;</td>
 </tr>
 <tr>
 <td>17:00-17:30</td>
 <td>Hands-on session</td>
 <td>G+Smo roundtable</td>
-<td></td>
 </tr>
 <tr>
 <td>17:30-18:00</td>
-<td>&nbsp;</td>
 <td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
@@ -113,7 +110,6 @@ D. Mokris<br> P. Barendrecht</div></td>
 <td>19:30</td>
 <td>&nbsp;</td>
 <td>Social dinner</td>
-<td>&nbsp;</td>
 <td>&nbsp;</td>
 </tr>
 </tbody>
