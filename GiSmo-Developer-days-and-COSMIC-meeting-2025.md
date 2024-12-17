@@ -70,7 +70,7 @@ Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 16:00.
 <tr>
 <td>14:00-14:30</td>
 <td> Welcome</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">An overview of G+Smo</div></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">G+Smo Tutorial:<br> Shells and Solids</div></td>
 <td>Hands-on session</td>
 </tr>
@@ -83,7 +83,7 @@ G. Sangalli<br> L.Leidinger</div></td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">An overview of G+Smo</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch</div></td>
 <td>Y. Ji</td>
 <td>&nbsp;</td>
 </tr>
@@ -161,7 +161,7 @@ Restaurant of the social dinner: Antico Ristoro di Cambi
 Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://www.google.it/maps/dir/''/Via+Sant'Onofrio,+1,+Firenze+FI/@43.7710781,11.2400317,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x132a56ad9fd7e6b9:0x246ab0222bc6b6b5!2m2!1d11.2422204!2d43.7710781))
 https://www.anticoristorodicambi.it/en/
 
-# Hotels:
+### Hotels (indicative)
 
     Residenza Marotta https://beb.it/residenzamarotta/it/
     Hotel Careggi https://hotelcareggi.com/
