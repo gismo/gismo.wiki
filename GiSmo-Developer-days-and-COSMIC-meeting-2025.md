@@ -20,18 +20,18 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>09:00-09:30</td>
 <td rowspan=8>&nbsp;</td>
-<td>C. Bracco</td>
+<td>C. Bracco<br><i><sub></sub></i></td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> <i>Geometry</i></div></td>
-<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Modules</i></div></td>
+<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Extensions & Modules</i></div></td>
 </tr>
 <tr>
 <td>09:30-10:00</td>
-<td>A. Bressan</td>
+<td>A. Bressan<br><i><sub></sub></i></td>
 </tr>
 <tr>
 <td>10:00-10:30</td>
-<td>M. Torre</td>
+<td>M. Torre<br><i><sub></sub></i></td>
 </tr>
 <tr>
 <td>10:30-11:00</td>
@@ -39,20 +39,20 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 </tr>
 <tr>
 <td>11:00-11:30</td>
-<td>E. Marino</td>
+<td>E. Marino<br><i><sub></sub></i></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Assembler</i></div></td>
 <td>F. Scholz</td>
 </tr>
 <tr>
 <td>11:30-12:00</td>
 <td>L. Sampoli</td>
-<td>H. Honnerová</td>
+<td>H. Honnerová<br><i><sub></sub></i></td>
 </tr>
 <tr>
 <td>12:00-12:30</td>
-<td>D. D'Angella</td>
-<td>M. Bahari</td>
-<td>K. Raval</td>
+<td>D. D'Angella<br><i><sub></sub></i></td>
+<td>M. Bahari <br><i><sub>Optimal mass Transportation for r-adaptive mesh generation</sub></i> </td>
+<td>K. Raval<br><i><sub></sub></i></td>
 </tr>
 <tr>
 <td>12:30-14:00</td>
@@ -61,7 +61,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>14:00-14:30</td>
 <td> Welcome</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris:<br> <i>An overview of G+Smo</i></div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris<br> <i><sub>An overview of G+Smo</sub></i></div></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Shells and Solids</i></div></td>
 <td rowspan=4>Hands-on session<br> Closing</td>
 </tr>
@@ -69,16 +69,16 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td>14:30-15:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-G. Sangalli<br><br> L. Leidinger</div></td>
+G. Sangalli<br><br> L. Leidinger<br><i><sub></sub></i></div></td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch</div></td>
-<td>Y. Ji</td>
+<td>Y. Ji<br><i><sub></sub></i></td>
 </tr>
 <tr>
 <td>15:30-16:00</td>
-<td>K. Key</td>
+<td>K. Key<br><i><sub>Numerical Design of Lattices Structures</sub></i></td>
 </tr>
 
 <tr>
@@ -90,9 +90,9 @@ G. Sangalli<br><br> L. Leidinger</div></td>
 <td>16:30-17:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-D. Mokriš<br><br> P. Barendrecht</div></td>
-<td>M. Möller</td>
-<td>R. Aristio</td>
+D. Mokriš<br><br> P. Barendrecht<br><i><sub></sub></i></div></td>
+<td>M. Möller<br><i><sub>Interactive design-through-analysis with G+Smo</sub></i></td>
+<td>R. Aristio<br><i><sub></sub></i></td>
 </tr>
 <tr>
 <td>17:00-17:30</td>
@@ -129,7 +129,7 @@ It is the opportunity to meet and network with other developers and with the COS
 1. _Geometry_ (S. Imperatore & C. Karampatzakis)
 2. _Assembler_ (A. Mantzaflaris)
 3. _Solids and Shells_ (H. Verhelst)
-4. _Modules (F. Scholz, A. Mantzaflaris & H. Verhelst)
+4. _Extensions & Modules_ (F. Scholz, A. Mantzaflaris & H. Verhelst)
 
 
 ### Venue
