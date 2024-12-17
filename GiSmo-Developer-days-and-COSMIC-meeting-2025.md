@@ -152,6 +152,23 @@ There is no registration fee and no financial support for participants.
 
 ### Venue
 
+Department of Mathematics and Computer Science
+Viale Morgagni 67/A
+50134
+Firenze ([link](https://www.google.it/maps/place/Dipartimento+di+Matematica+e+Informatica+%22Ulisse+Dini%22+-+Universit%C3%A0+degli+Studi+di+Firenze/@43.8033174,11.2430396,17z/data=!3m1!5s0x132a568420d4866b:0xa8275457c0d67b17!4m6!3m5!1s0x132a5686ecab3c4d:0x362419d1e8bdea57!8m2!3d43.8028416!4d11.2449982!16s%2Fg%2F1ptyx98kh?hl=it&entry=ttu&g_ep=EgoyMDI0MTIxMS4wIKXMDSoASAFQAw%3D%3D))
+
+Restaurant of the social dinner: Antico Ristoro di Cambi
+Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://www.google.it/maps/dir/''/Via+Sant'Onofrio,+1,+Firenze+FI/@43.7710781,11.2400317,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x132a56ad9fd7e6b9:0x246ab0222bc6b6b5!2m2!1d11.2422204!2d43.7710781))
+https://www.anticoristorodicambi.it/en/
+
+# Hotels:
+
+    Residenza Marotta https://beb.it/residenzamarotta/it/
+    Hotel Careggi https://hotelcareggi.com/
+    Hotel Raffaello https://www.raffaellohotel.it/
+    Hotel Cellai https://www.hotelcellai.it/it/
+    Loggiato dei Serviti: https://www.loggiatodeiservitihotel.it/
+
 [Dipartimento di Matematica e Informatica 'Ulisse Dini' (DIMAI), U. Firenze](https://maps.app.goo.gl/LuXUYNzDyVsPTia19)
 
 
