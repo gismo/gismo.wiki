@@ -148,7 +148,7 @@ Hotel Raffaello https://www.raffaellohotel.it/ \
 Hotel Cellai https://www.hotelcellai.it/it/ \
 Loggiato dei Serviti: https://www.loggiatodeiservitihotel.it/
 
-## Sponsors
+### Sponsors
 
 ### Registration
 
