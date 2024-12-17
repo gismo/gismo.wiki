@@ -50,7 +50,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 </tr>
 <tr>
 <td>12:00-12:30</td>
-<td>D. D'Angella<br><i><sub></sub></i></td>
+<td>D. D'Angella<br><i><sub>TBA</sub></i></td>
 <td>M. Bahari <br><i><sub>Optimal mass Transportation for r-adaptive mesh generation</sub></i> </td>
 <td>K. Raval<br><i><sub>Adaptive Refinement through non-uniform degree LR B-Splines in IGA</sub></i></td>
 </tr>
