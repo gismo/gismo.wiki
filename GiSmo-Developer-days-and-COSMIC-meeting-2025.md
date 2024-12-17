@@ -22,8 +22,8 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td rowspan=8>&nbsp;</td>
 <td>C. Bracco</td>
 <td rowspan=3>
-<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Geometry</div></td>
-<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Modules</div></td>
+<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> <i>Geometry</i></div></td>
+<td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Modules</i></div></td>
 </tr>
 <tr>
 <td>09:30-10:00</td>
@@ -40,7 +40,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>11:00-11:30</td>
 <td>E. Marino</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Assembler</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Assembler</i></div></td>
 <td>F. Scholz</td>
 </tr>
 <tr>
@@ -61,8 +61,8 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>14:00-14:30</td>
 <td> Welcome</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris:<br> An overview of G+Smo</div></td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br> Shells and Solids</div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris:<br> <i>An overview of G+Smo</i></div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="tut">G+Smo Tutorial:</a><br><i>Shells and Solids</i></div></td>
 <td rowspan=4>Hands-on session<br> Closing</td>
 </tr>
 <tr>
