@@ -71,7 +71,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td>14:30-15:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-G. Sangalli<br> L. Leidinger</div></td>
+G. Sangalli<br><br> L. Leidinger</div></td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
@@ -92,8 +92,8 @@ G. Sangalli<br> L. Leidinger</div></td>
 <td>16:30-17:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-D. Mokris<br> P. Barendrecht</div></td>
-<td>M. Moeller</td>
+D. Mokriš<br><br> P. Barendrecht</div></td>
+<td>M. Möller</td>
 <td>R. Aristio</td>
 </tr>
 <tr>
