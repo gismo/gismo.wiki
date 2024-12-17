@@ -63,7 +63,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td> Welcome</td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">A. Mantzaflaris<br> <i><sub>An overview of G+Smo</sub></i></div></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="#tut">G+Smo Tutorial:</a><br><i>Shells and Solids</i></div></td>
-<td rowspan=4>Hands-on session<br><i><sub>Setup/compile G+Smo on your laptop</sub></i></td>
+<td rowspan=4>Hands-on session<br><i><sub>Coding in groups, spin-off new projects</sub></i></td>
 </tr>
 <tr>
 <td>14:30-15:00</td>
