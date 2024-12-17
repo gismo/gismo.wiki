@@ -96,7 +96,7 @@ D. Mokriš<br><i><sub>TBA</sub></i><br> P.Barendrecht<br><i><sub>TBA</sub></i></
 </tr>
 <tr>
 <td>17:00-17:30</td>
-<td rowspan=2>Hands-on session<br><i><sub>setup/compile G+Smo on your laptop</sub></i></td>
+<td rowspan=2>Hands-on session<br><i><sub>setup/compile G+Smo on your laptop (fingers crossed)</sub></i></td>
 <td rowspan=2>G+Smo roundtable<br><i><sub>Discussion on current and future developments. feature requests</sub></i></td>
 </tr>
 <tr>
