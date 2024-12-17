@@ -169,7 +169,5 @@ https://www.anticoristorodicambi.it/en/
     Hotel Cellai https://www.hotelcellai.it/it/
     Loggiato dei Serviti: https://www.loggiatodeiservitihotel.it/
 
-[Dipartimento di Matematica e Informatica 'Ulisse Dini' (DIMAI), U. Firenze](https://maps.app.goo.gl/LuXUYNzDyVsPTia19)
-
 
 
