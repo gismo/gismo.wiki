@@ -37,7 +37,7 @@ from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
 </tr>
 <tr>
 <td>10:30-11:00</td>
-<td style="text-align:center;" colspan="3">Coffee break</td>
+<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
 </tr>
 <tr>
 <td>11:00-11:30</td>
@@ -58,7 +58,7 @@ from Tuesday Jan. 7 afternoon (14:30), until Friday Jan. 10 (16:00).
 </tr>
 <tr>
 <td>12:30-14:00</td>
-<td style="text-align:center;" colspan="3">Lunch break</td>
+<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Lunch break</td>
 </tr>
 <tr>
 <td>14:00-14:30</td>
@@ -85,7 +85,7 @@ G. Sangalli<br> L. Leidinger</div></td>
 
 <tr>
 <td>16:00-16:30</td>
-<td style="text-align:center;" colspan="3">Coffee break</td>
+<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
 <td rowspan=5></td>
 </tr>
 <tr>
