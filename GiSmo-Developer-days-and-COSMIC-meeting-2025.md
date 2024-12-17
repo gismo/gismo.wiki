@@ -107,7 +107,7 @@ D. Mokriš<br><i><sub>TBA</sub></i><br> P.Barendrecht<br><i><sub>TBA</sub></i></
 <tr>
 <td>19:30</td>
 <td>&nbsp;</td>
-<td><a href="#resto">Social dinner</a></td>
+<td><a href="#resto">Social dinner</a> - <a href="https://maps.app.goo.gl/Uo7k9yVrWn6WGU2TA">map</a></td>
 <td>&nbsp;</td>
 </tr>
 </tbody>
@@ -140,7 +140,7 @@ Department of Mathematics and Computer Science\
 Viale Morgagni 67/A, 50134 Firenze ([map](https://maps.app.goo.gl/1EnwyfUoxwXDz7Md8))
 
 <a name="resto">Social dinner</a>: Antico Ristoro di Cambi https://www.anticoristorodicambi.it/en \
-Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://www.google.it/maps/dir/''/Via+Sant'Onofrio,+1,+Firenze+FI/@43.7710781,11.2400317,17z/data=!4m8!4m7!1m0!1m5!1m1!1s0x132a56ad9fd7e6b9:0x246ab0222bc6b6b5!2m2!1d11.2422204!2d43.7710781))
+Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://maps.app.goo.gl/Uo7k9yVrWn6WGU2TA))
 
 ### Hotels (indicative)
 
