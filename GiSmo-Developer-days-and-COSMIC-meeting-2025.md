@@ -73,7 +73,7 @@ G. Sangalli<br><i><sub>TBA</sub></i><br> L. Leidinger<br><i><sub>TBA</sub></i></
 </tr>
 <tr>
 <td>15:00-15:30</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch<br><i><sub>(present briefly yourself & your interests to the others)</sub></i></div></td>
+<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch<br><i><sub>present briefly yourself & your interests to the others</sub></i></div></td>
 <td>Y. Ji<br><i><sub>Analysis-suitable parameterization for isogeometric analysis</sub></i></td>
 </tr>
 <tr>
@@ -96,7 +96,7 @@ D. Mokriš<br><i><sub>TBA</sub></i><br> P.Barendrecht<br><i><sub>TBA</sub></i></
 </tr>
 <tr>
 <td>17:00-17:30</td>
-<td rowspan=2>Hands-on session<br><i><sub>Setup/compile G+Smo on your laptop</sub></i></td>
+<td rowspan=2>Hands-on session<br><i><sub>setup/compile G+Smo on your laptop</sub></i></td>
 <td rowspan=2>G+Smo roundtable<br><i><sub>Discussion on current and future developments. feature requests</sub></i></td>
 </tr>
 <tr>
