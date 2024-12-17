@@ -98,13 +98,11 @@ D. Mokris<br> P. Barendrecht</div></td>
 </tr>
 <tr>
 <td>17:00-17:30</td>
-<td>Hands-on session</td>
-<td>G+Smo roundtable</td>
+<td rowspan=2>Hands-on session</td>
+<td rowspan=2>G+Smo roundtable</td>
 </tr>
 <tr>
 <td>17:30-18:00</td>
-<td>&nbsp;</td>
-<td>&nbsp;</td>
 </tr>
 <tr>
 <td>19:30</td>
