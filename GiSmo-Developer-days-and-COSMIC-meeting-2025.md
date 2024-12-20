@@ -94,7 +94,7 @@ G. Sangalli<br><i><sub>TBA</sub></i><br> L. Leidinger<br><i><sub>TBA</sub></i></
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
 D. Mokriš<br><i><sub>TBA</sub></i><br> P.Barendrecht<br><i><sub>TBA</sub></i></div></td>
 <td>M. Möller<br><i><sub>Interactive design-through-analysis with G+Smo</sub></i></td>
-<td>R. Aristio<br><i><sub>IGA application advancement through G+Smo and Kratos Multiphysics integration</sub></i></td>
+<td>R. Aristio<br><i><sub>IGA application advancement through G+Smo & Kratos Multiphysics integration</sub></i></td>
 </tr>
 <tr>
 <td>17:00-17:30</td>
