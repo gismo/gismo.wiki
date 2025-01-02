@@ -22,18 +22,19 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <tr>
 <td>09:00-09:30</td>
 <td rowspan=8>&nbsp;</td>
-<td>C. Bracco<br><i><sub>TBA</sub></i></td>
+<td>C. Bracco<br><i><sub>Hierarchical spline spaces on multipatch geometries for isogeometric methods solving high-order problems
+</sub></i></td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="#tut">G+Smo Tutorial:</a><br> <i>Geometry</i></div></td>
 <td rowspan=3><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="#tut">G+Smo Tutorial:</a><br><i>Extensions & Modules</i></div></td>
 </tr>
 <tr>
 <td>09:30-10:00</td>
-<td>A. Bressan<br><i><sub>TBA</sub></i></td>
+<td>A. Bressan<br><i><sub>Overlapping patches for adaptivity</sub></i></td>
 </tr>
 <tr>
 <td>10:00-10:30</td>
-<td>M. Torre<br><i><sub>TBA</sub></i></td>
+<td>M. Torre<br><i><sub>Numerical modeling of the cardiac tissue via isogeometric approaches</sub></i></td>
 </tr>
 <tr>
 <td>10:30-11:00</td>
@@ -41,18 +42,18 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 </tr>
 <tr>
 <td>11:00-11:30</td>
-<td>E. Marino<br><i><sub>TBA</sub></i></td>
+<td>E. Marino<br><i><sub>When space curves and mechanics meet: the hidden modelling potential from metamaterials to personalized healthcare devices</sub></i></td>
 <td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;"><a href="#tut">G+Smo Tutorial:</a><br><i>Assembler</i></div></td>
 <td>F. Scholz<br><i><sub>r-adaptive isogeometric analysis by point cloud parameterization</sub></i></td>
 </tr>
 <tr>
 <td>11:30-12:00</td>
-<td>L. Sampoli<br><i><sub>TBA</sub></i></td>
+<td>L. Sampoli<br><i><sub>Hierarchical matrices for fast multi-patch IGA-BEMs</sub></i></td>
 <td>H. Honnerová<br><i><sub>Incompressible flow simulation in G+Smo</sub></i></td>
 </tr>
 <tr>
 <td>12:00-12:30</td>
-<td>D. D'Angella<br><i><sub>TBA</sub></i></td>
+<td>D. D'Angella<br><i><sub>A personal experience transitioning from academia to industry</sub></i></td>
 <td>M. Bahari <br><i><sub>Optimal mass Transportation for r-adaptive mesh generation</sub></i> </td>
 <td>K. Raval<br><i><sub>Adaptive Refinement through non-uniform degree LR B-Splines in IGA</sub></i></td>
 </tr>
@@ -71,7 +72,7 @@ The event is taking place jointly with a meeting of the project COSMIC (PRIN pro
 <td>14:30-15:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-G. Sangalli<br><i><sub>TBA</sub></i><br> L. Leidinger<br><i><sub>TBA</sub></i></div></td>
+G. Sangalli<br><i><sub>Space-time isogeometric analysis</sub></i><br> L. Leidinger<br><i><sub>IGA in LS-DYNA: Hot topics and open questions</sub></i></div></td>
 </tr>
 <tr>
 <td>15:00-15:30</td>
@@ -92,7 +93,7 @@ G. Sangalli<br><i><sub>TBA</sub></i><br> L. Leidinger<br><i><sub>TBA</sub></i></
 <td>16:30-17:00</td>
 <td rowspan=3>
 <div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-D. Mokriš<br><i><sub>TBA</sub></i><br> P.Barendrecht<br><i><sub>TBA</sub></i></div></td>
+D. Mokriš<br><i><sub>G+Smo at MTU Aero Engines AG</sub></i><br> P.Barendrecht<br><i><sub>Applications of G1+ surfaces in CAD</sub></i></div></td>
 <td>M. Möller<br><i><sub>Interactive design-through-analysis with G+Smo</sub></i></td>
 <td>R. Aristio<br><i><sub>IGA application advancement through G+Smo & Kratos Multiphysics integration</sub></i></td>
 </tr>
