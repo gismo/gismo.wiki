@@ -6,7 +6,7 @@ Address ([map](https://))
 
 The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Friday the 16th of January 2025 (until 13:00pm).\
 
-[Previous event in 2025](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2025)
+[Previous event in 2025](https://github.com/gismo/gismo/wiki/GiSmo-Developer-days-and-COSMIC-meeting-2025)
 
 ## Schedule
 <table width="100%">
