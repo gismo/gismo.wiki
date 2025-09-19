@@ -1,13 +1,12 @@
-**January 7-10, 2025, [University of Florence, Italy](https://www.unifi.it/)**\
-Department of Mathematics and Computer Science\
-Viale Morgagni 67/A, 50134 Firenze ([map](https://maps.app.goo.gl/1EnwyfUoxwXDz7Md8))
+**January 12-16, 2025, [University of West Bohemia, Pilsen, Czech Republic](https://www.zcu.cz/en)**\
+Department of Mathematics\
+Address ([map](https://))
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Florence, from Tuesday the 7th of January (from 14:30pm) until Friday the 10th of January 2025 (until 16:00pm).\
-The event is taking place jointly with a meeting of the project COSMIC (PRIN project “COmputationally efficient local Spline methods for Multilevel IsogeometriC modeling”, funded by the Italian Ministry of University and Research).
+The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Friday the 16th of January 2025 (until 13:00pm).\
 
-[Previous event in 2024](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2024)
+[Previous event in 2025](https://github.com/gismo/gismo/wiki/GiSmo-developer-days-2025)
 
 ## Schedule
 <table width="100%">
