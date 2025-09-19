@@ -1,5 +1,5 @@
 <!-- References -->
-[gismo]: http://gs.jku.at "G+Smo"
+[gismo]: https://github.com/gismo/gismo/wiki "G+Smo"
 
 [<img align="left" src="https://people.ricam.oeaw.ac.at/gismo/wiki/public/Gallery/g_plus_s_3d_256.png" title="G+Smo">](https://github.com/gismo/gismo/wiki/Gallery)
 **G+Smo** (*Geometry + Simulation Modules*, pronounced "gismo") is an
