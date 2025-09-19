@@ -22,7 +22,7 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 
 <tr>
 <td>09:00-09:30</td>
-<td>Monday</td>
+<td rowspan=7>&nbsp;</td>
 <td>Tuesday</td>
 <td>Wednesday</td>
 <td>Thursday</td>
@@ -30,8 +30,7 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 </tr><!--end row-->
 
 <tr>
-<td>09:00-09:30</td>
-<td>Monday</td>
+<td>09:30-10:00</td>
 <td>Tuesday</td>
 <td>Wednesday</td>
 <td>Thursday</td>
@@ -39,15 +38,90 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 </tr><!--end row-->
 
 <tr>
-<td>09:00-09:30</td>
-<td>Monday</td>
+<td>10:00-10:30</td>
 <td>Tuesday</td>
 <td>Wednesday</td>
 <td>Thursday</td>
 <td>Friday</td>
 </tr><!--end row-->
+
+<tr>
+<td>10:30-11:00</td>
+<td style="text-align:center;" colspan="4">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
+</tr>
+</tr><!--end row-->
+
+<tr>
+<td>11:00-11:30</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>11:30-12:00</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>12:00-14:00</td>
+<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Lunch break</td>
+<td rowspan=7>&nbsp;</td>
+</tr>
+</tr><!--end row-->
+
+<tr>
+<td>14:00-14:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>14:30-15:00</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>15:00-15:30</td>
+<td style="text-align:center;" colspan="4">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
+</tr><!--end row-->
+
+<tr>
+<td>15:30-16:00</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>16:30-17:00</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>17:00-17:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
 </tbody>
 </table>
+
 
 ## Information
 
