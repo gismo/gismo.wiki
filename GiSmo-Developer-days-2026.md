@@ -18,69 +18,44 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 <td>Wednesday</td>
 <td>Thursday</td>
 <td>Friday</td>
-</tr>
+</tr><!--end row-->
+
 <tr>
 <td>09:00-09:30</td>
-<td rowspan=8>&nbsp;</td>
-<td rowspan=8>&nbsp;</td>
-<td rowspan=8>&nbsp;</td>
-<td rowspan=8>&nbsp;</td>
-<td rowspan=8>&nbsp;</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
 
-<td>09:30-10:00</td>
+
+<tr>
+<td>09:00-09:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>09:00-09:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
 <td>10:30-11:00</td>
-<td>11:00-11:30</td>
-<td>11:30-12:00</td>
-<td>12:00-12:30</td>
-<td>12:30-14:00</td>
-<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Lunch break</td>
-</tr>
-
-<tr>
-<td>14:00-14:30</td>
-<td rowspan=8>&nbsp;</td>
-</tr>
-
-<tr>
-<td>14:30-15:00</td>
-</tr>
-<tr>
-<td>15:00-15:30</td>
-<td rowspan=2><div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">Participant Pitch<br><i><sub>present briefly yourself & your interests to the others</sub></i></div></td>
-<td>Y. Ji<br><i><sub>Analysis-suitable parameterization for isogeometric analysis</sub></i></td>
-</tr>
-<tr>
-<td>15:30-16:00</td>
-<td> Technical <br><i><sub>Talk</sub></i></td>
-</tr>
-
 <tr>
 <td>16:00-16:30</td>
-<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
-<td rowspan=5></td>
+<td style="text-align:center;" colspan="5">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
 </tr>
-<tr>
-<td>16:30-17:00</td>
-<td rowspan=3>
-<div style="width :100px ; white-space: normal; word-wrap: break-word; word-break: break-word;">
-D. Mokriš<br><i><sub>G+Smo at MTU Aero Engines AG</sub></i><br> P.Barendrecht<br><i><sub>Applications of G1+ surfaces in CAD</sub></i></div></td>
-<td> Technical <br><i><sub>Talk</sub></i></td>
-<td> Technical <br><i><sub>Talk</sub></i></td>
-</tr>
-<tr>
-<td>17:00-17:30</td>
-<td> Technical <br><i><sub>Talk</sub></i></td>
-<td> Technical <br><i><sub>Talk</sub></i></td>
-</tr>
-<tr>
-<td>17:30-18:00</td>
-</tr>
-<tr>
-<td>19:30</td>
-<td>&nbsp;</td>
-<td><a href="#resto">Social dinner</a> - <a href="https://maps.app.goo.gl/Uo7k9yVrWn6WGU2TA">map</a></td>
-<td>&nbsp;</td>
-</tr>
+</tr><!--end row-->
+
 </tbody>
 </table>
 
