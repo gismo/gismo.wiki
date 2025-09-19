@@ -22,16 +22,6 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 
 <tr>
 <td>09:00-09:30</td>
-<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; </td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-<td>Friday</td>
-</tr><!--end row-->
-
-
-<tr>
-<td>09:00-09:30</td>
 <td>Monday</td>
 <td>Tuesday</td>
 <td>Wednesday</td>
@@ -48,6 +38,16 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 <td>Friday</td>
 </tr><!--end row-->
 
+<tr>
+<td>09:00-09:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+</tbody>
+</table>
 
 ## Information
 
