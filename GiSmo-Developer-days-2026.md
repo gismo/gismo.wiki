@@ -152,12 +152,15 @@ Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
 As the venue is easily accessible by public transport from the city center (tram No. 4, about 10 mins, trams station directly at the venue), staying at a hotel there is recommended. You can find many hotels there, see [map](https://maps.app.goo.gl/c3XyECuBtw9f3kEbA), e.g.
 
-[Hotel Central](https://www.hotelcentral.cz/en/home/)
-[Hotel Plzeň](https://www.hotelplzen.cz/hotel/)
-[Hotel Rous](http://www.hotelrous.cz/)
-[Hotel Rango](http://www.rango.cz/)
-[Courtyard by Marriott Pilsen](https://www.marriott.com/en-us/hotels/prgpz-courtyard-pilsen/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0)
+[Hotel Central](https://www.hotelcentral.cz/en/home/)\
+[Hotel Plzeň](https://www.hotelplzen.cz/hotel/)\
+[Hotel Rous](http://www.hotelrous.cz/)\
+[Hotel Rango](http://www.rango.cz/)\
+[Courtyard by Marriott Pilsen](https://www.marriott.com/en-us/hotels/prgpz-courtyard-pilsen/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0)\
 
+The closest nice hotel to the venue is [Congress Center Parkhotel Plzeň](http://www.parkhotel-czech.eu/) (bus No. 30 + 8 mins walk).\
+
+We do not recommend to stay at [Hotel Ibis](https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=6734&merchantid=seo-maps-CZ-6734&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps) because it is located in an industrial zone and it is not easily accessible by public transport.
 
 ### Sponsors
 
