@@ -1,6 +1,6 @@
 **January 12-16, 2025, [University of West Bohemia, Pilsen, Czech Republic](https://www.zcu.cz/en)**\
-Department of Mathematics\
-Address ([map](https://))
+Department of Mathematics, Faculty of Applied Sciences\
+Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
@@ -146,8 +146,8 @@ It is the opportunity to meet and network with other developers and with the COS
 
 ### Venue
 
-Department of Mathematics and Computer Science\
-Viale Morgagni 67/A, 50134 Firenze ([map](https://maps.app.goo.gl/1EnwyfUoxwXDz7Md8))
+Department of Mathematics, Faculty of Applied Sciences\
+Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
 <a name="resto">Social dinner</a>: Antico Ristoro di Cambi https://www.anticoristorodicambi.it/en \
 Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://maps.app.goo.gl/Uo7k9yVrWn6WGU2TA))
