@@ -4,7 +4,7 @@ Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Friday the 16th of January 2025 (until 13:00pm).\
+The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Friday the 16th of January 2026 (until 13:00pm).
 
 [Previous event in 2025](https://github.com/gismo/gismo/wiki/GiSmo-Developer-days-and-COSMIC-meeting-2025)
 
@@ -143,22 +143,21 @@ It is the opportunity to meet and network with other developers and with the COS
 3. _Solids and Shells_ (H. Verhelst)
 4. _Extensions & Modules_ (F. Scholz, A. Mantzaflaris & H. Verhelst)
 
-
 ### Venue
 
 Department of Mathematics, Faculty of Applied Sciences\
 Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
-<a name="resto">Social dinner</a>: Antico Ristoro di Cambi https://www.anticoristorodicambi.it/en \
-Via S. Onofrio 1/R ("Porta San Frediano" Zone), Florence ([map](https://maps.app.goo.gl/Uo7k9yVrWn6WGU2TA))
-
 ### Hotels (indicative)
 
-Residenza Marotta https://beb.it/residenzamarotta/it/ \
-Hotel Careggi https://hotelcareggi.com/ \
-Hotel Raffaello https://www.raffaellohotel.it/ \
-Hotel Cellai https://www.hotelcellai.it/it/ \
-Loggiato dei Serviti: https://www.loggiatodeiservitihotel.it/
+As the venue is easily accessible by public transport from the city center (tram No. 4, about 10 mins, trams station directly at the venue), staying at a hotel there is recommended. You can find many hotels there, see [map](https://maps.app.goo.gl/c3XyECuBtw9f3kEbA), e.g.
+
+[Hotel Central](https://www.hotelcentral.cz/en/home/)
+[Hotel Plzeň](https://www.hotelplzen.cz/hotel/)
+[Hotel Rous](http://www.hotelrous.cz/)
+[Hotel Rango](http://www.rango.cz/)
+[Courtyard by Marriott Pilsen](https://www.marriott.com/en-us/hotels/prgpz-courtyard-pilsen/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0)
+
 
 ### Sponsors
 
