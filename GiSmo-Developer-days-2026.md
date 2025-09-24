@@ -143,14 +143,18 @@ It is the opportunity to meet and network with other developers and with the COS
 3. _Solids and Shells_ (H. Verhelst)
 4. _Extensions & Modules_ (F. Scholz, A. Mantzaflaris & H. Verhelst)
 
+### Registration
+
+There is no registration fee and no financial support for participants.
+
+### Sponsors
+
+[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)
 ### Venue
 
 Department of Mathematics, Faculty of Applied Sciences\
 Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
-### Registration
-
-There is no registration fee and no financial support for participants.
 
 ### Hotels (indicative)
 
@@ -169,7 +173,3 @@ We do not recommend to stay at [Hotel Ibis](https://all.accor.com/lien_externe.s
 ### Travel info
 
 The nearest airport to Pilsen is Prague (PRG). Traveling by train might also be convinient.
-
-### Sponsors
-
-[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)
