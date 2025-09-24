@@ -150,6 +150,7 @@ There is no registration fee and no financial support for participants.
 ### Sponsors
 
 [<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)
+
 ### Venue
 
 Department of Mathematics, Faculty of Applied Sciences\
