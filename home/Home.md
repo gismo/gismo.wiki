@@ -27,7 +27,7 @@ Continue reading in the [[About section|https://github.com/gismo/gismo/wiki/Abou
 
 News
 ---
-* **January 2026** Workshop [[G+Smo Developer days 2026|GiSmo-Developer-days-2026]] held at the University of West Bohemia, Pilsen, Czech Republic
+* **January 2026** Workshop [[G+Smo Developer days 2026|GiSmo-Developer-days-2026]] held at the Univ. of West Bohemia, Pilsen, Czech Republic.
 * **January 2025** Workshop [[G+Smo Developer days and COSMIC meeting 2025|GiSmo-Developer-days-and-COSMIC-meeting-2025]] held at the Univeristy of Florence, Italy.
 * **March 2024** Workshop [[G+Smo Developer days 2024|GiSmo-developer-days-2024]] held at AUTH, Beta CAE and OK!Thess, Thessaloniki, Greece.
 
