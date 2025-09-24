@@ -148,6 +148,10 @@ It is the opportunity to meet and network with other developers and with the COS
 Department of Mathematics, Faculty of Applied Sciences\
 Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
+### Registration
+
+There is no registration fee and no financial support for participants.
+
 ### Hotels (indicative)
 
 As the venue is easily accessible by public transport from the city center (tram No. 4, about 10 mins, trams station directly at the venue), staying at a hotel there is recommended. You can find many hotels there, see [map](https://maps.app.goo.gl/c3XyECuBtw9f3kEbA), e.g.
@@ -164,11 +168,8 @@ We do not recommend to stay at [Hotel Ibis](https://all.accor.com/lien_externe.s
 
 ### Travel info
 
+The nearest airport to Pilsen is Prague (PRG). Traveling by train might also be convinient.
 
 ### Sponsors
 
 [<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)
-
-### Registration
-
-There is no registration fee and no financial support for participants.
