@@ -126,7 +126,6 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 ## Information
 
 The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments.\
-It is the opportunity to meet and network with other developers and with the COSMIC team, and work on ideas and related topics.
 
 ### Topics
 
@@ -138,10 +137,7 @@ It is the opportunity to meet and network with other developers and with the COS
 * Optimization, solvers, etc..
 
 ### <a name="tut"></a>G+Smo Tutorials
-1. _Geometry_ (S. Imperatore & C. Karampatzakis)
-2. _Assembler_ (A. Mantzaflaris)
-3. _Solids and Shells_ (H. Verhelst)
-4. _Extensions & Modules_ (F. Scholz, A. Mantzaflaris & H. Verhelst)
+TBA
 
 ### Registration
 
@@ -149,7 +145,7 @@ There is no registration fee and no financial support for participants.
 
 ### Sponsors
 
-[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)
+[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="tudelft">](https://upload.wikimedia.org/wikipedia/de/b/b5/TU_Delft_Logo.svg)
 
 ### Venue
 
