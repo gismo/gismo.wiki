@@ -1,0 +1,174 @@
+**January 12-16, 2025, [University of West Bohemia, Pilsen, Czech Republic](https://www.zcu.cz/en)**\
+Department of Mathematics, Faculty of Applied Sciences\
+Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
+
+<!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
+
+The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Friday the 16th of January 2026 (until 13:00pm).
+
+You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gismo/dday/gismo_ddays_2026.pdf))
+
+[Previous event in 2025](https://github.com/gismo/gismo/wiki/GiSmo-Developer-days-and-COSMIC-meeting-2025)
+
+## Schedule
+<table width="100%">
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>09:00-09:30</td>
+<td rowspan=7>&nbsp;</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>09:30-10:00</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>10:00-10:30</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>10:30-11:00</td>
+<td style="text-align:center;" colspan="4">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
+</tr>
+</tr><!--end row-->
+
+<tr>
+<td>11:00-11:30</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>11:30-12:00</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+<td>Friday</td>
+</tr><!--end row-->
+
+<tr>
+<td>12:00-14:00</td>
+<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Lunch break</td>
+<td rowspan=7>&nbsp;</td>
+</tr>
+</tr><!--end row-->
+
+<tr>
+<td>14:00-14:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>14:30-15:00</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>15:00-15:30</td>
+<td style="text-align:center;" colspan="4">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
+</tr><!--end row-->
+
+<tr>
+<td>15:30-16:00</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>16:30-17:00</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+<tr>
+<td>17:00-17:30</td>
+<td>Monday</td>
+<td>Tuesday</td>
+<td>Wednesday</td>
+<td>Thursday</td>
+</tr><!--end row-->
+
+</tbody>
+</table>
+
+
+## Information
+
+The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments.
+
+### Topics
+
+* Spline models, parameterizations, point-cloud fitting
+* Isogeometric variational formulations implementations
+* Parallelization using openMP and MPI
+* Adaptivity using hierarchical splines
+* Visualization
+* Optimization, solvers, etc..
+
+### <a name="tut"></a>G+Smo Tutorials
+TBA
+
+### Registration
+
+There is no registration fee and no financial support for participants.
+
+### Sponsors
+
+[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)[<img align="left" src="https://upload.wikimedia.org/wikipedia/de/b/b5/TU_Delft_Logo.svg" height="100" title="tudelft">](https://www.tudelft.nl/en/)
+
+### Venue
+
+Department of Mathematics, Faculty of Applied Sciences\
+Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
+
+
+### Hotels (indicative)
+
+As the venue is easily accessible by public transport from the city center (tram No. 4, about 10 mins, trams station directly at the venue), staying at a hotel there is recommended. You can find many hotels there, see [map](https://maps.app.goo.gl/c3XyECuBtw9f3kEbA), e.g.
+
+[Hotel Central](https://www.hotelcentral.cz/en/home/)\
+[Hotel Plzeň](https://www.hotelplzen.cz/hotel/)\
+[Hotel Rous](http://www.hotelrous.cz/)\
+[Hotel Rango](http://www.rango.cz/)\
+[Courtyard by Marriott Pilsen](https://www.marriott.com/en-us/hotels/prgpz-courtyard-pilsen/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0)
+
+The closest nice hotel to the venue is [Congress Center Parkhotel Plzeň](http://www.parkhotel-czech.eu/) (bus No. 30 + 8 mins walk).
+
+We do not recommend to stay at [Hotel Ibis](https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=6734&merchantid=seo-maps-CZ-6734&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps) because it is located in an industrial zone and it is not easily accessible by public transport.
+
+### Travel info
+
+The nearest airport to Pilsen is Prague (PRG). Traveling by train might also be convinient.
