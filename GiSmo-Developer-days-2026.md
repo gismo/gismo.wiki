@@ -125,7 +125,7 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 
 ## Information
 
-The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments.\
+The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments.
 
 ### Topics
 
