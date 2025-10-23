@@ -147,7 +147,8 @@ There is no registration fee and no financial support for participants.
 
 ### Sponsors
 
-[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)[<img align="left" src="https://upload.wikimedia.org/wikipedia/de/b/b5/TU_Delft_Logo.svg" height="100" title="tudelft">](https://www.tudelft.nl/en/)\
+[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)[<img align="left" src="https://upload.wikimedia.org/wikipedia/de/b/b5/TU_Delft_Logo.svg" height="100" title="tudelft">](https://www.tudelft.nl/en/)
+<br>
 
 ### Venue
 
