@@ -147,7 +147,7 @@ There is no registration fee and no financial support for participants.
 
 ### Sponsors
 
-[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)[<img align="left" src="https://upload.wikimedia.org/wikipedia/de/b/b5/TU_Delft_Logo.svg" height="100" title="tudelft">](https://www.tudelft.nl/en/)
+[<img align="left" src="https://www.inria.fr/themes/custom/inria/logo/logo.svg" height="100" title="Inria">](https://www.inria.fr) [<img align="left" src="https://www.zcu.cz/en/assets/logo.svg" height="100" title="Inria">](https://www.zcu.cz/en)[<img align="left" src="https://upload.wikimedia.org/wikipedia/de/b/b5/TU_Delft_Logo.svg" height="100" title="tudelft">](https://www.tudelft.nl/en/)\
 
 ### Venue
 
@@ -176,8 +176,8 @@ Pilsen (or "Plzeň" in Czech) is located in the west part of the Czech Republic,
 **By plane:**\
 Fly to Vaclav Havel Airport Prague (PRG). From the airport, get on the bus no. 100 and go to the stop "Zličín". Then, use bus (Flixbus https://www.flixbus.cz/) to go to "Plzeň (CAN)" (Pilsen, Central Bus Station). Book your Flixbus seat in advance.
 
-By train:\
+**By train:**\
 Go to the station "Plzeň, hlavní nádraží" (Pilsen, main train station). Go to the public transport using the tunnel from the train station to the stop "Hlavní nádraží", get on the trolleybus no. 11, 15 or 16 and go 3 stops to the stop "U práce". Change to the tram no. 4 there which goes to the university (direction "Univerzita", get out on the stop "Technická"). Be careful, not every tram goes to the this stop, be sure that the final stop is "Univerzita", not "Bory").
 
-By bus:\
+**By bus:**\
 Go to the station "Plzeň (CAN)" (Pilsen, Central Bus Station).  Go to the public transport using the tunnel to the stop "CAN Skvrňanská". Get on the tram no. 2 and go 2 stops to the stop "Sady Pětatřicátníků". Change to the tram no. 4 there which goes to the university (direction "Univerzita", get out on the stop "Technická"). Be careful, not every tram goes to the this stop, be sure that the final stop is "Univerzita", not "Bory").
