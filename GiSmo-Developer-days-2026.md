@@ -173,7 +173,7 @@ We do not recommend to stay at [Hotel Ibis](https://all.accor.com/lien_externe.s
 
 Pilsen (or "Plzeň" in Czech) is located in the west part of the Czech Republic, halfway between Prague and Germany on the D5 motorway.
 
-By plane:\
+**By plane:**\
 Fly to Vaclav Havel Airport Prague (PRG). From the airport, get on the bus no. 100 and go to the stop "Zličín". Then, use bus (Flixbus https://www.flixbus.cz/) to go to "Plzeň (CAN)" (Pilsen, Central Bus Station). Book your Flixbus seat in advance.
 
 By train:\
