@@ -1,4 +1,4 @@
-**January 12-16, 2025, [University of West Bohemia, Pilsen, Czech Republic](https://www.zcu.cz/en)**\
+**January 12-16, 2026, [University of West Bohemia, Pilsen, Czech Republic](https://www.zcu.cz/en)**\
 Department of Mathematics, Faculty of Applied Sciences\
 Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
