@@ -19,77 +19,57 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 <td>Tuesday</td>
 <td>Wednesday</td>
 <td>Thursday</td>
-<td>Friday</td>
 </tr><!--end row-->
 
 <tr>
 <td>09:00-09:30</td>
 <td rowspan=7>&nbsp;</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-<td>Friday</td>
+<td rowspan=3>G+Smo Tutorial</td>
+<td rowspan=3>G+Smo Tutorial</td>
+<td rowspan=3>G+Smo Tutorial</td>
 </tr><!--end row-->
 
 <tr>
 <td>09:30-10:00</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-<td>Friday</td>
 </tr><!--end row-->
 
 <tr>
 <td>10:00-10:30</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-<td>Friday</td>
 </tr><!--end row-->
 
 <tr>
 <td>10:30-11:00</td>
-<td style="text-align:center;" colspan="4">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
+<td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Coffee break</td>
 </tr>
 </tr><!--end row-->
 
 <tr>
 <td>11:00-11:30</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-<td>Friday</td>
+<td rowspan=2>G+Smo Tutorial</td>
+<td rowspan=2>Techincal talks</td>
+<td rowspan=2>Techincal talks</td>
 </tr><!--end row-->
 
 <tr>
 <td>11:30-12:00</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-<td>Friday</td>
 </tr><!--end row-->
 
 <tr>
 <td>12:00-14:00</td>
 <td style="text-align:center;" colspan="3">&emsp;&emsp;&emsp;&emsp; Lunch break</td>
-<td rowspan=7>&nbsp;</td>
 </tr>
 </tr><!--end row-->
 
 <tr>
 <td>14:00-14:30</td>
-<td>Monday</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
+<td rowspan=2>Technical talks </td>
+<td rowspan=2>Technical talks</td>
+<td rowspan=2>Technical talks</td>
+<td rowspan=2>Technical talks</td>
 </tr><!--end row-->
 
 <tr>
 <td>14:30-15:00</td>
-<td>Monday</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
 </tr><!--end row-->
 
 <tr>
@@ -99,26 +79,17 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>15:30-16:00</td>
-<td>Monday</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
-</tr><!--end row-->
+<td rowspan=3> Coding session</td>
+<td rowspan=3> Coding session</td>
+<td rowspan=3> Coding session</td>
+<td rowspan=3> Coding session & Closing</td>
 
 <tr>
-<td>16:30-17:00</td>
-<td>Monday</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
+<td>16:00-17:00</td>
 </tr><!--end row-->
 
 <tr>
 <td>17:00-17:30</td>
-<td>Monday</td>
-<td>Tuesday</td>
-<td>Wednesday</td>
-<td>Thursday</td>
 </tr><!--end row-->
 
 </tbody>
