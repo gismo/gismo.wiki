@@ -4,7 +4,7 @@ Technická 8, 301 00 Plzeň ([map](https://maps.app.goo.gl/7CfLJYeXsuTNBjAQ8))
 
 <!--[Flyer](https://people.ricam.oeaw.ac.at/gismo/wiki/WikiStart/gs2018/2018GSmoDevDays.pdf)-->
 
-The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Thursday the 15th of January 2026 (until 13:00pm).
+The G+Smo developers days will take place in Pilsen, from Monday the 12th of January (from 14:30pm) until Thursday the 15th of January 2026.
 
 You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gismo/dday/gismo_ddays_2026.pdf))
 
