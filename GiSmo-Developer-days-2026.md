@@ -112,6 +112,9 @@ The developer days will include tutorials, short presentations, discussions and 
 ### <a name="tut"></a>G+Smo Tutorials
 TBA
 
+### <a name="tut"></a>Working groups
+TBA
+
 ### Registration
 
 There is no registration fee and no financial support for participants.
