@@ -8,7 +8,7 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 
 You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gismo/dday/gismo_ddays_2026.pdf))
 
-[GDays-files folder](https://unice-my.sharepoint.com/:f:/g/personal/angelos_mantzaflaris_unice_fr/IgC_55LSF0tvQbI3YPYxcqJsAUZqyta_KWCYN346IU2Z_mY)
+[GDays Files Folder](https://unice-my.sharepoint.com/:f:/g/personal/angelos_mantzaflaris_unice_fr/IgC_55LSF0tvQbI3YPYxcqJsAUZqyta_KWCYN346IU2Z_mY)
 
 [Previous event in 2025](https://github.com/gismo/gismo/wiki/GiSmo-Developer-days-and-COSMIC-meeting-2025)
 
