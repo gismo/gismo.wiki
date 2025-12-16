@@ -26,9 +26,9 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 <tr>
 <td>09:00-09:30</td>
 <td rowspan=7>&nbsp;</td>
-<td rowspan=3>G+Smo Tutorial 1</td>
-<td rowspan=3>G+Smo Tutorial 3</td>
-<td rowspan=3>G+Smo Tutorial 4</td>
+<td rowspan=3>Tutorial 1: Geometry - Visualization - Fitting (A. Mantzaflaris)</td>
+<td rowspan=3>Tutorial 3: Simulation - Assembly <br>Solid & Fluid mechanics (H. Verhelst, B. Bastl)</td>
+<td rowspan=3>Tutorial 4: Modules & Extensibility <br> Optimizers - Solvers (A. Mantzaflaris, H. Verhelst)</td>
 </tr><!--end row-->
 
 <tr>
@@ -47,7 +47,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>11:00-11:30</td>
-<td rowspan=2>G+Smo Tutorial 2</td>
+<td rowspan=2>Tutorial 2: Subdivision Schemes (D. Tolis)</td>
 <td rowspan=2>Techincal talks</td>
 <td rowspan=2>Techincal talks</td>
 </tr><!--end row-->
@@ -72,7 +72,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>14:30-15:00</td>
-<td>Participant 1-min pitch (all)</td>
+<td>Participant Intro (1-min pitch)</td>
 </tr><!--end row-->
 
 <tr>
@@ -82,10 +82,14 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>15:30-16:00</td>
-<td rowspan=3> Coding session</td>
-<td rowspan=3> Coding session</td>
-<td rowspan=3> Coding session</td>
-<td rowspan=3> Coding session & Closing</td>
+<td rowspan=3> WG1: Coding group 1<br>
+               WG2: Coding group 2</td>
+<td rowspan=3> WG1: Coding group 1<br>
+               WG2: Coding group 2</td>
+<td rowspan=3> WG1: Coding group 1<br>
+               WG2: Coding group 2</td>
+<td rowspan=3> Feedback on WG <br>
+               Developer Meeting</td>
 
 <tr>
 <td>16:00-17:00</td>
@@ -113,9 +117,12 @@ The developer days will include tutorials, short presentations, discussions and 
 * Optimization, solvers, etc..
 
 ### <a name="tut"></a>G+Smo Tutorials
-TBA
+1. Geometry - Visualization - Fitting (A. Mantzaflaris)
+2. Subdivision Schemes (D. Tolis)
+3. Simulation - Assembly - Solid & Fluid mechanics (H. Verhelst, B. Bastl)
+4. Modules & Extensibility Optimizers - Solvers (A. Mantzaflaris, H. Verhelst)
 
-### <a name="tut"></a>Working groups
+### <a name="tut"></a>Working groups (WG)
 TBA
 
 ### Registration
