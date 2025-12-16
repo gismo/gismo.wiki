@@ -64,7 +64,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>14:00-14:30</td>
-<td rowspan=2> Welcome to U. West Bohemia (B. Bastl)<br/> Overview of G+Smo (A. Mantzaflaris) </td>
+<td rowspan=1> Welcome to U. West Bohemia (B. Bastl)<br/> Overview of G+Smo (A. Mantzaflaris) </td>
 <td rowspan=2>Technical talks</td>
 <td rowspan=2>Technical talks</td>
 <td rowspan=2>Technical talks</td>
@@ -72,6 +72,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>14:30-15:00</td>
+<td>Participant 1-min Pitch</td>
 </tr><!--end row-->
 
 <tr>
