@@ -72,7 +72,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>14:30-15:00</td>
-<td>Participant 1-min Pitch</td>
+<td>Participant 1-min pitch (all)</td>
 </tr><!--end row-->
 
 <tr>
