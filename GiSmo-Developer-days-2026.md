@@ -26,9 +26,9 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 <tr>
 <td>09:00-09:30</td>
 <td rowspan=7>&nbsp;</td>
-<td rowspan=3>G+Smo Tutorial</td>
-<td rowspan=3>G+Smo Tutorial</td>
-<td rowspan=3>G+Smo Tutorial</td>
+<td rowspan=3>G+Smo Tutorial 1</td>
+<td rowspan=3>G+Smo Tutorial 3</td>
+<td rowspan=3>G+Smo Tutorial 4</td>
 </tr><!--end row-->
 
 <tr>
@@ -47,7 +47,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>11:00-11:30</td>
-<td rowspan=2>G+Smo Tutorial</td>
+<td rowspan=2>G+Smo Tutorial 2</td>
 <td rowspan=2>Techincal talks</td>
 <td rowspan=2>Techincal talks</td>
 </tr><!--end row-->
@@ -64,7 +64,7 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 
 <tr>
 <td>14:00-14:30</td>
-<td rowspan=2>Technical talks </td>
+<td rowspan=2> Welcome talk (B. Bastl), Overview of G+Smo (A. Mantzaflaris) </td>
 <td rowspan=2>Technical talks</td>
 <td rowspan=2>Technical talks</td>
 <td rowspan=2>Technical talks</td>
