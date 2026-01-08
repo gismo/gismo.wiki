@@ -79,7 +79,7 @@ G+Smo and preCICE with Explicit and Implicit ALE</sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=7" target="_blank">Bert Juettler</a> (JKU Linz) <br> <sub>Algorithms and data structures for Cs-smooth
 RMB-splines of degree 2s + 1 </sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=3" target="_blank">Alberto Biliotti</a> (UniFi) <br> <sub>LR Splines implementation in G+SMO</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=9" target="_blank">Mattia Matucci</a> (INRIA, UniFi) <br> <sub>TBA</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=9" target="_blank">Mattia Matucci</a> (INRIA, UniFi) <br> <sub>HB-spline matrix assembly using the Hadamard format</sub><br>
 </td>
 <td rowspan=2>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=5" target="_blank">Maarten M. Hodzelmans</a> (TU/e) <br> <sub>Isogeometric analysis for explicit poroelastodynamics</sub><br>
