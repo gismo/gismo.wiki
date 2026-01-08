@@ -86,7 +86,7 @@ RMB-splines of degree 2s + 1 </sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=13" target="_blank">Lucas V. Venta </a> (UNIPV) <br> <sub>Adaptive Isogeometric Phase-Field Modeling in G+Smo</sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=4" target="_blank">Dhiraj S. Bombarde</a> (UNIPV) <br> <sub>TBA</sub><br>
 </td>
-<td rowspan=2>Technical talks</td>
+<td rowspan=2>Feedback on WG</td>
 </tr><!--end row-->
 
 <tr>
@@ -107,8 +107,7 @@ RMB-splines of degree 2s + 1 </sub><br>
                WG2: Coding group 2</td>
 <td rowspan=3> WG1: Coding group 1<br>
                WG2: Coding group 2</td>
-<td rowspan=3> Feedback on WG <br>
-               Developer Meeting</td>
+<td rowspan=3> Developer Meeting</td>
 
 <tr>
 <td>16:00-17:00</td>
