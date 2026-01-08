@@ -140,6 +140,9 @@ The developer days will include tutorials, short presentations, discussions and 
 3. Simulation - Assembly - Solid & Fluid mechanics (H. Verhelst, B. Bastl)
 4. Modules & Extensibility Optimizers - Solvers (A. Mantzaflaris, H. Verhelst)
 
+
+<a name="ct"></a>Contributed talks: [Abstracts](https://files.inria.fr/gismo/dday/abstracts_2026.pdf)
+
 ### <a name="tut"></a>Working groups (WG)
 TBA
 
