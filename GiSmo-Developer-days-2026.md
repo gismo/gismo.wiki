@@ -49,9 +49,9 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 <td>11:00-11:30</td>
 <td rowspan=2>Tutorial 2: Subdivision Schemes (D. Tolis)</td>
 <td rowspan=2>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=7" target="_blank">Ye Ji</a> (TU Delft) <br> <sub>TBA </sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=7" target="_blank">Ye Ji</a> (TU Delft) <br> <sub>Parametric Curve and Surface Intersections</sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=12" target="_blank">Felix Scholz</a> (MTU Aero Engines) <br> <sub>Geometry and G+Smo at MTU Aero Engines</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=13" target="_blank">Evrim Uzun</a> (TU/e) <br> <sub>TBA</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=13" target="_blank">Evrim Uzun</a> (TU/e) <br> <sub>Advanced Computational Modeling of Bonding and Debonding Processes for High-precision Equipmen</sub><br>
 </td>
 <td rowspan=2>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=11" target="_blank">Mark Riegler</a> (RWTH Aachen) <br> <sub>Design Optimization of Static Mixers Designed
@@ -84,7 +84,7 @@ RMB-splines of degree 2s + 1 </sub><br>
 <td rowspan=2>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=6" target="_blank">Maarten M. Hodzelmans</a> (TU/e) <br> <sub>Isogeometric analysis for explicit poroelastodynamics</sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=14" target="_blank">Lucas Venta Viñuela </a> (UNIPV) <br> <sub>Adaptive Isogeometric Phase-Field Modeling in G+Smo</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=4" target="_blank">Dhiraj S. Bombarde</a> (UNIPV) <br> <sub>TBA</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=4" target="_blank">Dhiraj S. Bombarde</a> (UNIPV) <br> <sub>Adaptive Isogeometric Phase-Field Modeling with Hierarchical B-Splines for Tumor Growth Forecasting</sub><br>
 </td>
 <td rowspan=2>Feedback from Working Groups</td>
 </tr><!--end row-->
