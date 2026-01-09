@@ -49,16 +49,16 @@ You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gism
 <td>11:00-11:30</td>
 <td rowspan=2>Tutorial 2: Subdivision Schemes (D. Tolis)</td>
 <td rowspan=2>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=6" target="_blank">Ye Ji</a> (TU Delft) <br> <sub>TBA </sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=11" target="_blank">Felix Scholz</a> (MTU Aero Engines) <br> <sub>Geometry and G+Smo at MTU Aero Engines</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=12" target="_blank">Evrim Uzun</a> (TU/e) <br> <sub>TBA</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=7" target="_blank">Ye Ji</a> (TU Delft) <br> <sub>TBA </sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=12" target="_blank">Felix Scholz</a> (MTU Aero Engines) <br> <sub>Geometry and G+Smo at MTU Aero Engines</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=13" target="_blank">Evrim Uzun</a> (TU/e) <br> <sub>TBA</sub><br>
 </td>
 <td rowspan=2>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=10" target="_blank">Mark Riegler</a> (RWTH Aachen) <br> <sub>Design Optimization of Static Mixers Designed
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=11" target="_blank">Mark Riegler</a> (RWTH Aachen) <br> <sub>Design Optimization of Static Mixers Designed
 As Lattice Structures</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=8" target="_blank">Jingya Li</a> (TU Delft) <br> <sub>Partitioned Fluid–Structure Interaction Based on
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=9" target="_blank">Jingya Li</a> (TU Delft) <br> <sub>Partitioned Fluid–Structure Interaction Based on
 G+Smo and preCICE with Explicit and Implicit ALE</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=14" target="_blank">Hugo M. Verhelst</a> (TU/e) <br> <sub>Towards a High-Performant G+Smo</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=15" target="_blank">Hugo M. Verhelst</a> (TU/e) <br> <sub>Towards a High-Performant G+Smo</sub><br>
 </td>
 </tr><!--end row-->
 
@@ -76,14 +76,14 @@ G+Smo and preCICE with Explicit and Implicit ALE</sub><br>
 <td>14:00-14:30</td>
 <td rowspan=1> Welcome to U. West Bohemia (B. Bastl)<br/> Overview of G+Smo (A. Mantzaflaris) </td>
 <td rowspan=2>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=7" target="_blank">Bert Juettler</a> (JKU Linz) <br> <sub>Algorithms and data structures for Cs-smooth
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=8" target="_blank">Bert Juettler</a> (JKU Linz) <br> <sub>Algorithms and data structures for Cs-smooth
 RMB-splines of degree 2s + 1 </sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=3" target="_blank">Alberto Biliotti</a> (UniFi) <br> <sub>LR Splines implementation in G+SMO</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=9" target="_blank">Mattia Matucci</a> (INRIA, UniFi) <br> <sub>HB-spline matrix assembly using the Hadamard format</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=10" target="_blank">Mattia Matucci</a> (INRIA, UniFi) <br> <sub>HB-spline matrix assembly using the Hadamard format</sub><br>
 </td>
 <td rowspan=2>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=5" target="_blank">Maarten M. Hodzelmans</a> (TU/e) <br> <sub>Isogeometric analysis for explicit poroelastodynamics</sub><br>
-- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=13" target="_blank">Lucas Venta Viñuela </a> (UNIPV) <br> <sub>Adaptive Isogeometric Phase-Field Modeling in G+Smo</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=6" target="_blank">Maarten M. Hodzelmans</a> (TU/e) <br> <sub>Isogeometric analysis for explicit poroelastodynamics</sub><br>
+- <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=14" target="_blank">Lucas Venta Viñuela </a> (UNIPV) <br> <sub>Adaptive Isogeometric Phase-Field Modeling in G+Smo</sub><br>
 - <a href="https://files.inria.fr/gismo/dday/abstracts_2026.pdf#page=4" target="_blank">Dhiraj S. Bombarde</a> (UNIPV) <br> <sub>TBA</sub><br>
 </td>
 <td rowspan=2>Feedback from Working Groups</td>
