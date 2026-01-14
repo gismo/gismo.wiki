@@ -8,6 +8,8 @@ The G+Smo developers days will take place in Pilsen, from Monday the 12th of Jan
 
 You can find G+Smo Days 2026 poster there: ([poster](https://files.inria.fr/gismo/dday/gismo_ddays_2026.pdf))
 
+Informal social dinner - Pivovarská krčma ([map](https://maps.app.goo.gl/Lvw6UCSqsGKMNCa87))
+
 [ Discord link](https://discord.gg/E5SNuvwm)
 
 [GDays Files Folder](https://unice-my.sharepoint.com/:f:/g/personal/angelos_mantzaflaris_unice_fr/IgC_55LSF0tvQbI3YPYxcqJsAUZqyta_KWCYN346IU2Z_mY)
