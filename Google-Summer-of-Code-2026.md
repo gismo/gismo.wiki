@@ -131,6 +131,8 @@ In this project, we build on top of our [try gismo](https://github.com/gismo/try
 **Project mentors**: 
 
 * [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess)  [Ye Ji](https://jiyess.github.io/) (TU Delft) 
-* [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) Iorgos Marmarou (University of Pavia) 
+* [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan)  Jingya Li (TU Delft)
+* [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) Georgios Marmarou (University of Pavia) 
+* [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) Alberto Biliotti (University of Florence)
 * [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) Pascal Weinmüller (MTU Aero Engines) 
 * [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) Maarten Hodzelmans (TU Eindhoven) 
