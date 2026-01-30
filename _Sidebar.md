@@ -26,6 +26,8 @@
   * [[Project ideas|Contributing-Ideas]]
   * [[Code formatting|Contributing#code-style-and-formatting]]
 * [[FAQ|Frequently-asked-questions]]
+* [[Events]]
+  * [[Google Summer of Code 2026]]
 * [[Gallery]]
 * [[Project Structure|Gismo-Structure]]
 * [[Code documentation|http://gismo.github.io]]
