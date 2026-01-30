@@ -56,7 +56,7 @@ In this project, you will develop GPU routines for the G+Smo library using [Kokk
 
 G+Smo's assembly has been shared-memory parallel for a long time (using OpenMP). In the last two years, we have interfaced the library with [PETSc](https://petsc.org/) for distributed linear algebra. Furthermore, we have started implementation of domain-decomposition methods for isogeometric analysis. In this project, we want to find the limits of our parallelism. Therefore, you will critically evaluate the domain-decomposition methods, the PETSc interface and run the code on High-Performance Computing (HPC) architectures (primarily CPU). Based on the bottlenecks, you will contribute to make the library more scalable.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)
 
 **Topics**: Distributed computing computing, isogeometric analysis
 
@@ -92,7 +92,7 @@ The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfa
 
 In this project, we build on top of our [try gismo](https://github.com/gismo/try_gismo) repository. The repository currently involves basic notebooks about splines, hosted by [Binder](https://mybinder.org/), which we like to expand towards more complicated examples involving simulation, optimization, etc. In this project, you will collaborate with developers/educators from our community to set-up several examples in Python and Julia, wrapped into notebooks. The project is a combination between theory, education and visualization. Optionally, we will expand the project towards self-hosting of notebooks for educational institutions.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
 
 **Topics**: Engineering education, Isogeometric Analysis, Applied Geometry
 
