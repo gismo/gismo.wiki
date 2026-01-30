@@ -105,18 +105,46 @@ In this project, we build on top of our [try gismo](https://github.com/gismo/try
 ## Project 5: Adaptive spline parameterization tools
 > Since G+Smo bridges CAD and FEA, the community is leader in parametrization methods for isogeometric analysis. This includes adaptive refinement, adaptive mesh deformation and mesh re-parametrization.
 
-**TODO: DESCRIPTIVE TEXT**
+G+Smo sits at the intersection of Computer-Aided Design (CAD) and numerical simulation, where spline parameterization quality is often a key bottleneck for robust and accurate isogeometric analysis (IGA). Inadequate parameterizations can lead to distorted elements, loss of regularity near corners or cusps, reduced solver robustness, and unreliable error indicators.
 
+This project aims to develop adaptive spline parameterization tools in G+Smo that systematically improve geometry mappings and analysis suitability. The focus is on r-adaptive methods and mesh deformation (updating control points while preserving spline topology), mesh-quality metrics, and indicator-driven adaptation loops, with particular attention to multi-patch interfaces and continuity constraints.
+
+In addition to core algorithms, the project will expose these tools through Python/Julia/Matlab interfaces and provide interactive notebooks for teaching and rapid prototyping. The deliverables will emphasize modular design, testing, documentation, and benchmark examples that can serve both research and educational purposes.
 
 **Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
 
-**Topics**: Applied geometry, spline parametrization
+**Topics**: Applied geometry, isogeometric analysis, computer-aided geometric design, spline parametrization
 
-**Difficulty**:
+**Difficulty**: Medium–Hard
 
-**Required skills**: 
+**Required skills**:  
+- Strong C++ programming skills  
+- Basic background in numerical methods and geometry processing  
+- Experience with Python for scripting and visualization  
+- Familiarity with splines / B-splines / NURBS or isogeometric analysis is a plus  
+- Knowledge of CMake and binding tools (e.g., pybind11) is beneficial  
 
-**Obtained skills**: 
+**Obtained skills**:  
+- Practical experience with analysis-suitable spline parameterization  
+- Implementation of mesh-quality indicators and adaptive workflows  
+- Multi-patch and interface handling strategies in IGA  
+- Open-source development practices in a mature scientific library  
+- Building language bindings and interactive educational notebooks  
+
+### Expected outcomes / Deliverables
+- Implementation of mesh-quality and regularity metrics for spline parameterizations in G+Smo.
+- An indicator-driven r-adaptive workflow for control-point relocation and mesh deformation.
+- Support for at least one multi-patch or interface-consistent adaptation scenario.
+- Python/Julia/Matlab bindings for the new functionality (at least one language).
+- Interactive notebooks demonstrating typical workflows and benchmark cases.
+- Documentation and unit tests integrated into the G+Smo codebase.
+
+### Possible milestones
+- **Phase 1:** Survey existing parameterization methods in G+Smo and implement diagnostic tools for Jacobian and distortion measures.
+- **Phase 2:** Develop r-adaptive algorithms and stopping criteria driven by quality indicators.
+- **Phase 3:** Extend the approach to simple multi-patch or interface-constrained geometries.
+- **Phase 4:** Expose the tools through scripting interfaces and prepare educational notebooks.
+
 
 ## Project 6: Subdivision surfaces???
 
