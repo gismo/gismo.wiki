@@ -162,6 +162,14 @@ However, the source code should be developed in the G+Smo repository,
 use the API of the CAD system and linked dynamically with it after
 compilation.
 
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+
+**Topics**:
+
+**Required skills**:
+
+**Obtained skills**:
+
 ## Project 7: Develop a plugin for ParaView
 > *If you like computer graphics and have a knowledge of OpenGL, VTK or even ParaView, then this can be an exciting project for you. You will gain insight on how a plugin mechanism works and on employing different open-source pieces of software to provide software solutions.*
 
@@ -186,6 +194,13 @@ knot-planes, using ParaView filters. Finally, a writer will allow us to
 write back spline data from within ParaView.  The final goal would be
 to contribute this plugin to ParaView.
 
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+
+**Topics**:
+
+**Required skills**:
+
+**Obtained skills**:
 
 ## Project 8: Half-face and V-rep data structures
 
@@ -204,6 +219,13 @@ In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+
+**Topics**:
+
+**Required skills**:
+
+**Obtained skills**:
 
 ## Project 9: Web database of Geometric models and benchmark simulation problems
 
@@ -226,6 +248,13 @@ will be able to contribute data, uploaded in various file formats. The
 internal representation and download format will be the open-source XML
 format of G+Smo.
 
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+
+**Topics**:
+
+**Required skills**:
+
+**Obtained skills**:
 
 ---
 
