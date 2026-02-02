@@ -72,7 +72,7 @@ G+Smo's assembly has been shared-memory parallel for a long time (using OpenMP).
 * The [`gsPetsc` module](https://github.com/gismo/gsPetsc) which interfaces PETSc to G+Smo.
 
 ## Project 3: Interface modularity
-*The G+Smo project has interfaces from C++ to Python, Julia and Matlab. However, interfacing its modules is still an open problem. Could you help us managing these dependencies?*
+> *The G+Smo project has interfaces from C++ to Python, Julia and Matlab. However, interfacing its modules is still an open problem. Could you help us managing these dependencies?*
 
 The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfaced from C++ to [Python](https://pypi.org/project/pygismo/) and to [Julia](https://github.com/gismo/Gismo.jl) and MATLAB (experimental) via [C](https://github.com/gismo/gsCInterface). However, to exploit the modularity of G+Smo in the other languages, we want to develop a clever design which allows optional modules to be fetched independently in the other languages.
 
@@ -148,6 +148,9 @@ In addition to core algorithms, the project will expose these tools through Pyth
 
 ## Project 6: Interface G+Smo to an open-source CAD system
 
+> *If you have programmed in BRL-CAD or Blender, e.g. at a past GSoC, you might be the right person for this task!
+You will gain insight on how a plugin mechanism works and how different open-source pieces of software can work together.*
+ 
 This idea regards the bi-directional communication between '''G+Smo'''
 and CAD/CAM software.  In particular, we aim at developing a plugin
 for open-source CAD applications. Promising possibilities include
@@ -159,10 +162,8 @@ However, the source code should be developed in the G+Smo repository,
 use the API of the CAD system and linked dynamically with it after
 compilation.
 
-If you have programmed in BRL-CAD or Blender, e.g. at a past GSoC, you might be the right person for this task!
-You will gain insight on how a plugin mechanism works and how different open-source pieces of software can work together.
-
 ## Project 7: Develop a plugin for ParaView
+> *If you like computer graphics and have a knowledge of OpenGL, VTK or even ParaView, then this can be an exciting project for you. You will gain insight on how a plugin mechanism works and on employing different open-source pieces of software to provide software solutions.*
 
 [ParaView](http://www.paraview.org) is an open-source data analysis and visualization
 application, built on top of the VTK library.  It is a standard tool
@@ -172,11 +173,11 @@ animations for time-dependent phenomena, processing volumetric data,
 and so on . However, it lacks built-in support for B-spline geometry
 representation (curves, surfaces, tri-variate volumes). Certainly, one
 can generate a mesh out of a B-spline geometry and create a ParaView
-input file. This is how '''G+Smo''' currently outputs visualization
+input file. This is how G+Smo currently outputs visualization
 data to ParaView.
 
 This project aims at implementing a plugin (dynamic library) for
-inputting and processing '''G+Smo''' data to ParaView. The first step is the
+inputting and processing G+Smo data to ParaView. The first step is the
 development of a plugin that contains a Reader for '''G+Smo''''s spline
 data file format. Apart from visualizing the spline geometry, one
 could display the control net of a B-spline geometry and also
@@ -185,16 +186,16 @@ knot-planes, using ParaView filters. Finally, a writer will allow us to
 write back spline data from within ParaView.  The final goal would be
 to contribute this plugin to ParaView.
 
-If you like computer graphics and have a knowledge of OpenGL, VTK or even ParaView, then this can be an exciting project for you. You will gain insight on how a plugin mechanism works and on employing different open-source pieces of software to provide software solutions.
-
 
 ## Project 8: Half-face and V-rep data structures
+
+> *This project requires some knowledge on geometric modeling, mesh processing and CAD data structures! You will get to work in central parts of a modeling kernel, and obtaining hands on experience in how CAM/CAD works.*
 
 A half-edge data structure is an efficient structure for representing
 the incidence information about the vertices, edges and faces of a
 mesh. For 3D meshes, a generalization to a half-face data structure is needed.
 We would like to develop a general purpose half-face data
-structure implementation within '''G+Smo'''; use this structure to improve
+structure implementation within G+Smo; use this structure to improve
 the efficiency and reduce code redundancy of 3D topology operations.
 
 This project will also upgrade the B-rep class of
@@ -203,15 +204,16 @@ In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
-This project requires some knowledge on geometric modeling, mesh processing and CAD data structures! You will get to work in central parts of a modeling kernel, and obtaining hands on experience in how CAM/CAD works.
-
 
 ## Project 9: Web database of Geometric models and benchmark simulation problems
 
+> *If you are font of web and server scripting, web development and design,
+then this task is for you! You will gain experience in working on a web-portal and in combining different web technologies.*
+
 This project regards the setup of a web database of geometry and simulation
 data.  The core task is the setup of a setup a suitable CMS (Content
-Managemnent System) and SQL database to support the website.
-The data processing will be done by a running '''G+Smo''' process in
+Management System) and SQL database to support the website.
+The data processing will be done by a running G+Smo process in
 the background, providing thumbnail generation, real-time computations
 and visualization and conversion of uploaded data.
 
@@ -222,11 +224,7 @@ boundary value problems with manufactured solutions, and so on, that we aim at
 adding to the database. In addition, the visitors of the web portal
 will be able to contribute data, uploaded in various file formats. The
 internal representation and download format will be the open-source XML
-format of '''G+Smo'''.
-
-If you are font of web and server scripting, web development and design,
-then this task is for you! You will gain experience in working on a web-portal and in combining different web technologies.
-
+format of G+Smo.
 
 
 ---
