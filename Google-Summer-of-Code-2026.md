@@ -164,7 +164,7 @@ You will gain insight on how a plugin mechanism works and how different open-sou
 
 ## Project 7: Develop a plugin for ParaView
 
-[http://www.paraview.org ParaView] is an open-source data analysis and visualization
+[ParaView](http://www.paraview.org) is an open-source data analysis and visualization
 application, built on top of the VTK library.  It is a standard tool
 for visualization in the numerical simulation community, e.g. for
 displaying the solution of finite element analysis, creating
