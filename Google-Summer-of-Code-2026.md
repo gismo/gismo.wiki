@@ -90,7 +90,7 @@ The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfa
 ## Project 4: G+Smo for engineering education
 > *G+Smo is widely used by academics, but not so much in teaching. We would like to build a series of interactive web-based tools (applets, notebooks, etc) in various programming languages which can be used in engineering education.*
 
-In this project, we build on top of our [try gismo](https://github.com/gismo/try_gismo) repository. The repository currently involves basic notebooks about splines, hosted by [Binder](https://mybinder.org/), which we like to expand towards more complicated examples involving simulation, optimization, etc. In this project, you will collaborate with developers/educators from our community to set-up several examples in Python and Julia, wrapped into notebooks. The project is a combination between theory, education and visualization. Optionally, we will expand the project towards self-hosting of notebooks for educational institutions.
+In this project, we build on top of our [try gismo](https://github.com/gismo/try_gismo) repository. The repository currently involves basic notebooks about splines, hosted by [Binder](https://mybinder.org/), which we like to expand towards more complicated examples involving simulation, optimization, etc. In this project, you will collaborate with developers/educators from our community to set-up several examples in Python and Julia, wrapped into notebooks hosted [Binder](https://mybinder.org/) or [Google Collab](https://colab.research.google.com/). The project is a combination between theory, education and visualization. Optionally, we will expand the project towards self-hosting of notebooks for educational institutions.
 
 **Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan) [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
 
@@ -258,16 +258,32 @@ format of G+Smo.
 
 ---
 
-**Project admins**: 
+# Our Team
 
-* [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [Angelos Mantzaflaris](https://www-sop.inria.fr/members/Angelos.Mantzaflaris/) (Inria Sophia-Antipolis) 
-* [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) [Hugo Verhelst](https://hugoverhelst.nl) (TU Eindhoven) 
+## Project admins
 
-**Project mentors**: 
+**[Angelos Mantzaflaris](https://www-sop.inria.fr/members/Angelos.Mantzaflaris/)** [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) - _Inria Sophia-Antipolis, Sophia-Antipilos, France_
 
-* [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess)  [Ye Ji](https://jiyess.github.io/) (TU Delft) 
-* [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan)  Jingya Li (TU Delft)
-* [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) Georgios Marmarou (University of Pavia) 
-* [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) Alberto Biliotti (University of Florence)
-* [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) Pascal Weinmüller
-* [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) Maarten Hodzelmans (TU Eindhoven) 
+
+
+**[Hugo Verhelst](https://hugoverhelst.nl)** [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)   - _TU Eindhoven, Eindhoven, The Netherlands_
+Hugo Verhelst is a post-doctoral researcher in mechanical engineering at TU Eindhoven. His research interests are the nonlinear mechanics of solid and shell structures (buckling, wrinkling, fracture), phase-field problems(phase-field fracture, mixture equations), high-performance compution for Isogometric Analysis (GPU-programming, distributed computing) and uncertainty quantification and reduced-order modeling in the Bayesian framework.
+
+## Project mentors
+
+**[Ye Ji](https://jiyess.github.io/)** [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) - _TU Delft, Delft, The Netherlands_
+
+**Jingya Li** [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan)  - _TU Delft, Delft, The Netherlands_
+Jingya Li is a PhD student at TU Delft focusing on coupled problems. In particular, her research involves coupled simulation of structures and fluids on the interface between water and air. She therefore focuses on the coupling of mechanics and fluid solvers within G+Smo and beyond, using the [preCICE](https://precice.org) ecosystem.
+
+**Georgios Marmarou** [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) - _University of Pavia, Pavia, Italy_
+Georgios Marmarou is a PhD student at the University of Pavia, focusing on fast formation methods for Isogeometric Analysis. His research involves efficient matrix-free assembly using GPU architectures for explicit dynamics.
+
+**Alberto Biliotti** [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) - _University of Florence, Florence, Italy_
+Alberto Biliotti is a PhD student at the University of Florence, focusing on efficient methods for spline fitting. His research focuses on the application of refinement schemes and deep learning to accelerate conventional fitting schemes. In addition, he contributes to the exposure of G+Smo in Python and Julia.
+
+**Pascal Weinmüller** [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) - _MTU Aero Engines, Munich, Germany_
+Pascal Weinmüller is a researcher in Computer-Aided Design at MTU Aero Engines. He obtained his PhD from the Johannes Keppler University in Linz, where he investigated spline constructions for multi-patch Isogeometric Analysis. 
+
+**Maarten Hodzelmans** [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) - _TU Eindhoven, Eindhoven, The Netherlands_
+Maarten Hodzelmans is a PhD researcher at TU Eindhoven, focusing on poroelastic simulations using Isogeometric Analysis. His work involves fast simulation of coupled poro-elastic equations, hence he is involved in the development of multi-field assembly algorithms, preferably for GPU architectures.
