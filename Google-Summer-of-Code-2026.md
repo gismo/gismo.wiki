@@ -162,7 +162,7 @@ compilation.
 If you have programmed in BRL-CAD or Blender, e.g. at a past GSoC, you might be the right person for this task!
 You will gain insight on how a plugin mechanism works and how different open-source pieces of software can work together.
 
-#Project 7: Develop a plugin for ParaView
+## Project 7: Develop a plugin for ParaView
 
 [http://www.paraview.org ParaView] is an open-source data analysis and visualization
 application, built on top of the VTK library.  It is a standard tool
@@ -188,7 +188,7 @@ to contribute this plugin to ParaView.
 If you like computer graphics and have a knowledge of OpenGL, VTK or even ParaView, then this can be an exciting project for you. You will gain insight on how a plugin mechanism works and on employing different open-source pieces of software to provide software solutions.
 
 
-#Project 8: Half-face and V-rep data structures
+## Project 8: Half-face and V-rep data structures
 
 A half-edge data structure is an efficient structure for representing
 the incidence information about the vertices, edges and faces of a
@@ -206,7 +206,7 @@ that will enable analysis-suitable geometric models.
 This project requires some knowledge on geometric modeling, mesh processing and CAD data structures! You will get to work in central parts of a modeling kernel, and obtaining hands on experience in how CAM/CAD works.
 
 
-#Project 9: Web database of Geometric models and benchmark simulation problems
+## Project 9: Web database of Geometric models and benchmark simulation problems
 
 This project regards the setup of a web database of geometry and simulation
 data.  The core task is the setup of a setup a suitable CMS (Content
