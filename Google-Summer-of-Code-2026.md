@@ -231,7 +231,7 @@ In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
 
 **Topics**:
 
