@@ -198,7 +198,7 @@ knot-planes, using ParaView filters. Finally, a writer will allow us to
 write back spline data from within ParaView.  The final goal would be
 to contribute this plugin to ParaView.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
 
 **Topics**:
 
