@@ -104,6 +104,7 @@ The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfa
 
 
 ## Project 4: G+Smo for engineering education
+
 > *G+Smo is widely used by academics, but not so much in teaching. We would like to build a series of interactive web-based tools (applets, notebooks, etc) in various programming languages which can be used in engineering education.*
 
 In this project, we build on top of our [try gismo](https://github.com/gismo/try_gismo) repository. The repository currently involves basic notebooks about splines, hosted by [Binder](https://mybinder.org/), which we like to expand towards more complicated examples involving simulation, optimization, etc. In this project, you will collaborate with developers/educators from our community to set-up several examples in Python and Julia, wrapped into notebooks hosted [Binder](https://mybinder.org/) or [Google Collab](https://colab.research.google.com/). The project is a combination between theory, education and visualization. Optionally, we will expand the project towards self-hosting of notebooks for educational institutions.
@@ -161,7 +162,7 @@ However, the source code should be developed in the G+Smo repository,
 use the API of the CAD system and linked dynamically with it after
 compilation.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala)[![Static Badge](https://img.shields.io/badge/@dtolis1999-0D9DE5)](https://github.com/dtolis1999)[![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) [![Static Badge](https://img.shields.io/badge/@dtolis1999-0D9DE5)](https://github.com/dtolis1999) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
 **Topics**:
 
@@ -233,7 +234,7 @@ In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala)[![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
 
 **Topics**:
 
