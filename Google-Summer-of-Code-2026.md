@@ -308,7 +308,9 @@ Jingya Li is a PhD student at TU Delft focusing on coupled problems. In particul
 Michelangelo Marsala is a post-doctoral researcher in the team Aromath of Inria. His research focuses on the construction of smooth spline constructions for multi-patch isogeometric analysis, based on subdivision surfaces.
 
 **Dimitrios Tolis** [![Static Badge](https://img.shields.io/badge/@dtolis1999-0D9DE5)](https://github.com/dtolis1999) - _Centre Inria at the Université Côte d'Azur, Sophia-Antipolis, France_.
-**TODO**
+Dimitrios Tolis is a PhD student in AROMATH team in 
+ Inria at Université Côte d'Azur. His reasearch focuses on geometrically continuous spline approximations from meshes and
+ their applications in isogeometric analysis.
 
 
 **Georgios Marmarou** [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) - _University of Pavia, Pavia, Italy_.
