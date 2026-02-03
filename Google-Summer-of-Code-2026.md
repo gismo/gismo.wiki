@@ -41,7 +41,7 @@ For every idea we provide some links to webpages and academic articles. We do no
 
 # Ideas List
 
-All proposed projects are part of ongoing academic work. Therefore, you will be able to contribute to ongoing research, supervised by members of our community who have extensive experience with student supervision across all levels. All developments will be made available open-source within the [gismo](https://github.com/gismo) organization, and possibly in open-access academic publications.
+All proposed projects are tasks that can boost your skills, and also the capabilities of G+Smo, and may of them are related to academic topics of interest of different members of the organization. Therefore, you are going to be contributing potentially to ongoing research, supervised by members of our community who have extensive experience with student supervision across all levels. All developments will be made available open-source within the [gismo](https://github.com/gismo) organization, and possibly in open-access academic publications.
 
 ## Project 1: GPU acceleration of G+Smo
 
