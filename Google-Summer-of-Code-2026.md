@@ -8,17 +8,27 @@ The G+Smo community consists of an active group of researchers from academia (e.
 
 In our [Ideas List](https://github.com/gismo/gismo/wiki/_new#ideas-list) we provide some ideas for possible projects participating in the Google Summer of Code 2026. These projects are indicative and broadly defined, leaving some room for adaptation to your personal profile and curiosities.
 
-#### Mentors 
+#### Potential Mentors 
 For every idea we list the mentors involved. These mentors (indicated with a ![Static Badge](https://img.shields.io/badge/blue-0D9DE5) badge) are G+Smo contributors from any level, coming from academic or industrial partners of the library. To guarantee organization-wide knowledge transfer and coordination, every project is associated to a project administrator and main developer of G+Smo (indicated with a ![Static Badge](https://img.shields.io/badge/green-008A00) badge).
 
 #### Topics
 Every idea comes with a list of topics. These topics represent "keywords" commonly used in the academic and software engineering communities to classify a topic. 
 
-#### Skills
-For every idea we list a set of **required** and **obtained** skills. Required skills typically consist of experience with programming languages, while obtained skills will be more related to academic skills related to Isogeometric Analysis, Computer-Aided Design or Numerical Simulation. During the contribution period, we aim to teach skills and provide a fruitful "learning on the job" experience for the contributors, as is common in our academic community.
+#### Required Skills
+For every idea we list a set of required skills. These skills typically consist of experience with programming languages, and sometimes also skills of academic nature, like Isogeometric Analysis, Computer-Aided Design or Numerical Simulation. The latter skills are typically optional, as we expect the contributors to get familiar with them while "learning on the job", which is common in our academic community.
+
+#### Expected Outcome
+For each project we provide a brief expected outcome. This outcome is an indication, which depends on the level of skill of the contributor, as well as their (academic) background. 
+
+#### Difficulty
+An indication of the difficulty is provided for every proposed project idea. This difficulty is an estimate, provided the required skills of the project are met. 
+
+#### Hours
+The size of each project is indicated in an estimated number of hours. A small project is estimated 90 hours, a medium project 175 hours and a large project 350. Even though the number of hours is an indication of the project duration, it serves as the basis for the planning of the projects.
 
 #### Related materials
 For every idea we provide some links to webpages and academic articles. We do not expect you to study this in detail, but rather provide them to give you an idea or where we are on the topic, and where we would like to go.
+
 
 ### What do we want to know from you?
 
@@ -39,15 +49,17 @@ All proposed projects are part of ongoing academic work. Therefore, you will be 
 
 In this project, you will develop GPU routines for the G+Smo library using [Kokkos](https://kokkos.org/), for example for spline evaluation, fast formation and solution of linear systems and post-processing of spline results. Besides writing code, you will focus of the design of the [gsKokkos](https://github.com/gismo/gsKokkos) for user-friendliness, extensibility and compatibility with the main G+Smo library and its optional modules. 
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)
+**Potential Mentors**: [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)
 
 **Topics**: GPU acceleration, isogeometric analysis, fast assembly
 
-**Difficulty**:
-
 **Required skills**: Fluency with C++, Parallel computing (CPU), Parallel computing (GPU, optional), Kokkos (optional)
 
-**Obtained skills**: Kokkos, Matrix assembly for PDEs, Performance analysis
+**Expected outcome**: The design of a submodule for easy implementation of the assembly and solution of partial differential equations using Kokkos, accompanied with a few examples.
+
+**Difficulty**: Medium
+
+**Hours**: 350
 
 **Related material**: We have started the [gsKokkos](https://github.com/gismo/gsKokkos) module where we interface with Kokkos. You'll be actively contributing to this module!
 
@@ -60,11 +72,13 @@ G+Smo's assembly has been shared-memory parallel for a long time (using OpenMP).
 
 **Topics**: Distributed computing computing, isogeometric analysis
 
-**Difficulty**:
-
 **Required skills**: Fluency with C++, Parallel computing (CPU), PETSc (optional), Finite Element Assembly (optional)
 
-**Obtained skills**: MPI, OpenMP, PETSc
+**Expected outcome**: A scaling analysis of the distributed parallel assembly algorithms in G+Smo applied to different physical problems, with suggestions for improvement (of which some might be worked out).
+
+**Difficulty**: Medium
+
+**Hours**: 175-350
 
 **Related material**: 
 
@@ -76,15 +90,17 @@ G+Smo's assembly has been shared-memory parallel for a long time (using OpenMP).
 
 The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfaced from C++ to [Python](https://pypi.org/project/pygismo/) and to [Julia](https://github.com/gismo/Gismo.jl) and MATLAB (experimental) via [C](https://github.com/gismo/gsCInterface). However, to exploit the modularity of G+Smo in the other languages, we want to develop a clever design which allows optional modules to be fetched independently in the other languages.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+**Potential Mentors**: [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
 **Topics**: Package management
 
-**Difficulty**:
-
 **Required skills**: Package management, C++, C, Python, Julia, MATLAB (optional)
 
-**Obtained skills**: ???
+**Expected outcome**: Working infrastructure for the management of separate sub-modules in the Python and Julia interfaces of G+Smo (MATLAB optional). 
+
+**Difficulty**: Hard
+
+**Hours**: 350
 
 
 ## Project 4: G+Smo for engineering education
@@ -92,59 +108,41 @@ The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfa
 
 In this project, we build on top of our [try gismo](https://github.com/gismo/try_gismo) repository. The repository currently involves basic notebooks about splines, hosted by [Binder](https://mybinder.org/), which we like to expand towards more complicated examples involving simulation, optimization, etc. In this project, you will collaborate with developers/educators from our community to set-up several examples in Python and Julia, wrapped into notebooks hosted [Binder](https://mybinder.org/) or [Google Collab](https://colab.research.google.com/). The project is a combination between theory, education and visualization. Optionally, we will expand the project towards self-hosting of notebooks for educational institutions.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan) [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
+**Potential Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan) [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
 
 **Topics**: Engineering education, Isogeometric Analysis, Applied Geometry
 
-**Difficulty**:
-
 **Required skills**: Jupyter notebooks, Python, Julia
 
-**Obtained skills**: ???
+**Expected outcome**: A series of explanatory Jupyter notebooks to be used inside Binder and Google Colab, related either to applied geometry (spline fundamentals, surface reconstruction, etc.) or the numerical solution of partial differential equations using Isogeometric Analysis.
+
+**Difficulty**: Easy
+
+**Hours**: 175
+
+**Related material**: Check out the Binder notebooks in our [try gismo](https://github.com/gismo/try_gismo) repository.
 
 ## Project 5: Adaptive spline parameterization tools
 > Since G+Smo bridges CAD and FEA, the community is leader in parametrization methods for isogeometric analysis. This includes adaptive refinement, adaptive mesh deformation and mesh re-parametrization.
 
-G+Smo sits at the intersection of Computer-Aided Design (CAD) and numerical simulation, where spline parameterization quality is often a key bottleneck for robust and accurate isogeometric analysis (IGA). Inadequate parameterizations can lead to distorted elements, loss of regularity near corners or cusps, reduced solver robustness, and unreliable error indicators.
-
-This project aims to develop adaptive spline parameterization tools in G+Smo that systematically improve geometry mappings and analysis suitability. The focus is on r-adaptive methods and mesh deformation (updating control points while preserving spline topology), mesh-quality metrics, and indicator-driven adaptation loops, with particular attention to multi-patch interfaces and continuity constraints.
-
-In addition to core algorithms, the project will expose these tools through Python/Julia/Matlab interfaces and provide interactive notebooks for teaching and rapid prototyping. The deliverables will emphasize modular design, testing, documentation, and benchmark examples that can serve both research and educational purposes.
+This project aims to develop adaptive spline parameterization tools in G+Smo that systematically improve geometry mappings and analysis suitability, learing to robust and accurate Isogeometric Analysis. The focus is on r-adaptive methods and mesh deformation (updating control points while preserving spline topology), mesh-quality metrics, and indicator-driven adaptation loops, with particular attention to multi-patch interfaces and continuity constraints. If time permits, the algorithms are exposed to Python, Julia or MATLAB to enable fast prototyping and educational use.
 
 **Mentors**: [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) 
 
 **Topics**: Applied geometry, isogeometric analysis, computer-aided geometric design, spline parametrization
 
-**Difficulty**: Medium–Hard
+**Required skills**:  C++, Python, basics of numerical analysis and applied geometry (optonal)
 
-**Required skills**:  
-- Strong C++ programming skills  
-- Basic background in numerical methods and geometry processing  
-- Experience with Python for scripting and visualization  
-- Familiarity with splines / B-splines / NURBS or isogeometric analysis is a plus  
-- Knowledge of CMake and binding tools (e.g., pybind11) is beneficial  
+**Expected outcome**: A working and extensible prototype performing indicator-driven r-adaptivity on multi-patch geometries.
 
-**Obtained skills**:  
-- Practical experience with analysis-suitable spline parameterization  
-- Implementation of mesh-quality indicators and adaptive workflows  
-- Multi-patch and interface handling strategies in IGA  
-- Open-source development practices in a mature scientific library  
-- Building language bindings and interactive educational notebooks  
+**Difficulty**: Hard
 
-### Expected outcomes / Deliverables
-- Implementation of mesh-quality and regularity metrics for spline parameterizations in G+Smo.
-- An indicator-driven r-adaptive workflow for control-point relocation and mesh deformation.
-- Support for at least one multi-patch or interface-consistent adaptation scenario.
-- Python/Julia/Matlab bindings for the new functionality (at least one language).
-- Interactive notebooks demonstrating typical workflows and benchmark cases.
-- Documentation and unit tests integrated into the G+Smo codebase.
+**Hours**: 350
 
-### Possible milestones
-- **Phase 1:** Survey existing parameterization methods in G+Smo and implement diagnostic tools for Jacobian and distortion measures.
-- **Phase 2:** Develop r-adaptive algorithms and stopping criteria driven by quality indicators.
-- **Phase 3:** Extend the approach to simple multi-patch or interface-constrained geometries.
-- **Phase 4:** Expose the tools through scripting interfaces and prepare educational notebooks.
+**Related material**: 
 
+1. Check out this paper on [r-adaptivity](https://doi.org/10.1007/s11424-022-1293-3)
+2. Check out this paper on [mesh reparametrization](https://doi.org/10.1016/j.cagd.2022.102081)
 
 ## Project 6: Interface G+Smo to an open-source CAD system
 
@@ -166,9 +164,15 @@ compilation.
 
 **Topics**:
 
-**Required skills**:
+**Required skills**: 
 
-**Obtained skills**:
+**Expected outcome**:
+
+**Difficulty**: Easy / Medium / Hard 
+
+**Hours**: 90 / 175 / 350
+
+**Related material**:
 
 ## Project 7: Develop a plugin for ParaView
 > *If you like computer graphics and have a knowledge of OpenGL, VTK or even ParaView, then this can be an exciting project for you. You will gain insight on how a plugin mechanism works and on employing different open-source pieces of software to provide software solutions.*
@@ -198,9 +202,17 @@ to contribute this plugin to ParaView.
 
 **Topics**:
 
-**Required skills**:
+**Required skills**: 
 
-**Obtained skills**:
+**Expected outcome**:
+
+**Difficulty**: Easy / Medium / Hard 
+
+**Hours**: 90 / 175 / 350
+
+**Related material**:
+
+
 
 ## Project 8: Half-face and V-rep data structures
 
@@ -223,9 +235,16 @@ that will enable analysis-suitable geometric models.
 
 **Topics**:
 
-**Required skills**:
+**Required skills**: 
 
-**Obtained skills**:
+**Expected outcome**:
+
+**Difficulty**: Easy / Medium / Hard 
+
+**Hours**: 90 / 175 / 350
+
+**Related material**:
+
 
 ## Project 9: Web database of Geometric models and benchmark simulation problems
 
@@ -252,9 +271,17 @@ format of G+Smo.
 
 **Topics**:
 
-**Required skills**:
+**Required skills**: 
 
-**Obtained skills**:
+**Expected outcome**:
+
+**Difficulty**: Easy / Medium / Hard 
+
+**Hours**: 90 / 175 / 350
+
+**Related material**:
+
+
 
 ---
 
@@ -262,28 +289,36 @@ format of G+Smo.
 
 ## Project admins
 
-**[Angelos Mantzaflaris](https://www-sop.inria.fr/members/Angelos.Mantzaflaris/)** [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) - _Centre Inria at the Université Côte d'Azur, Sophia-Antipolis, France_
+**[Angelos Mantzaflaris](https://www-sop.inria.fr/members/Angelos.Mantzaflaris/)** [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) - _Centre Inria at the Université Côte d'Azur, Sophia-Antipolis, France_.
 Angelos Mantzaflaris is a researcher in the team Aromath of Inria. I has expertise in pure and applied mathematics combined with advanced skills in computer science, ranging from complexity and computational issues, to scientific computing and software development.
 
 
-**[Hugo Verhelst](https://hugoverhelst.nl)** [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)   - _TU Eindhoven, Eindhoven, The Netherlands_
+**[Hugo Verhelst](https://hugoverhelst.nl)** [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)   - _TU Eindhoven, Eindhoven, The Netherlands_.
 Hugo Verhelst is a post-doctoral researcher in mechanical engineering at TU Eindhoven. His research interests are the nonlinear mechanics of solid and shell structures (buckling, wrinkling, fracture), phase-field problems(phase-field fracture, mixture equations), high-performance compution for Isogometric Analysis (GPU-programming, distributed computing) and uncertainty quantification and reduced-order modeling in the Bayesian framework.
 
 ## Project mentors
 
-**[Ye Ji](https://jiyess.github.io/)** [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) - _TU Delft, Delft, The Netherlands_
+**[Ye Ji](https://jiyess.github.io/)** [![Static Badge](https://img.shields.io/badge/@jiyess-0D9DE5)](https://github.com/jiyess) - _TU Delft, Delft, The Netherlands_.
+Ye Ji is a post-doctoral researcher at TU Delft, focusing on geometric modeling and isogeometric analysis. His works focus on mesh quality optimization, relocation-based adaptivity and structural analysis.
 
-**Jingya Li** [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan)  - _TU Delft, Delft, The Netherlands_
+**Jingya Li** [![Static Badge](https://img.shields.io/badge/@Crazy--Rich--Meghan-0D9DE5)](https://github.com/Crazy-Rich-Meghan)  - _TU Delft, Delft, The Netherlands_.
 Jingya Li is a PhD student at TU Delft focusing on coupled problems. In particular, her research involves coupled simulation of structures and fluids on the interface between water and air. She therefore focuses on the coupling of mechanics and fluid solvers within G+Smo and beyond, using the [preCICE](https://precice.org) ecosystem.
 
-**Georgios Marmarou** [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) - _University of Pavia, Pavia, Italy_
+**Michelangelo Marsala** [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) - _Centre Inria at the Université Côte d'Azur, Sophia-Antipolis, France_. 
+Michelangelo Marsala is a post-doctoral researcher in the team Aromath of Inria. His research focuses on the construction of smooth spline constructions for multi-patch isogeometric analysis, based on subdivision surfaces.
+
+**Dimitrios Tolis** [![Static Badge](https://img.shields.io/badge/@dtolis1999-0D9DE5)](https://github.com/dtolis1999) - _Centre Inria at the Université Côte d'Azur, Sophia-Antipolis, France_.
+**TODO**
+
+
+**Georgios Marmarou** [![Static Badge](https://img.shields.io/badge/@gmarmarou-0D9DE5)](https://github.com/gmarmarou) - _University of Pavia, Pavia, Italy_.
 Georgios Marmarou is a PhD student at the University of Pavia, focusing on fast formation methods for Isogeometric Analysis. His research involves efficient matrix-free assembly using GPU architectures for explicit dynamics.
 
-**Alberto Biliotti** [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) - _University of Florence, Florence, Italy_
+**Alberto Biliotti** [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) - _University of Florence, Florence, Italy_.
 Alberto Biliotti is a PhD student at the University of Florence, focusing on efficient methods for spline fitting. His research focuses on the application of refinement schemes and deep learning to accelerate conventional fitting schemes. In addition, he contributes to the exposure of G+Smo in Python and Julia.
 
-**Pascal Weinmüller** [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) - _MTU Aero Engines, Munich, Germany_
+**Pascal Weinmüller** [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) - _MTU Aero Engines, Munich, Germany_.
 Pascal Weinmüller is a researcher in Computer-Aided Design at MTU Aero Engines. He obtained his PhD from the Johannes Keppler University in Linz, where he investigated spline constructions for multi-patch Isogeometric Analysis. 
 
-**Maarten Hodzelmans** [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) - _TU Eindhoven, Eindhoven, The Netherlands_
+**Maarten Hodzelmans** [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) - _TU Eindhoven, Eindhoven, The Netherlands_.
 Maarten Hodzelmans is a PhD researcher at TU Eindhoven, focusing on poroelastic simulations using Isogeometric Analysis. His work involves fast simulation of coupled poro-elastic equations, hence he is involved in the development of multi-field assembly algorithms, preferably for GPU architectures.
