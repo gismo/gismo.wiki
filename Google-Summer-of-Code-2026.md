@@ -86,13 +86,14 @@ G+Smo's assembly has been shared-memory parallel for a long time (using OpenMP).
 * The [`gsPetsc` module](https://github.com/gismo/gsPetsc) which interfaces PETSc to G+Smo.
 
 ## Project 3: Interface modularity
+
 > *The G+Smo project has interfaces from C++ to Python, Julia and Matlab. However, interfacing its modules is still an open problem. Could you help us managing these dependencies?*
 
-The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfaced from C++ to [Python](https://pypi.org/project/pygismo/) and to [Julia](https://github.com/gismo/Gismo.jl) and MATLAB (experimental) via [C](https://github.com/gismo/gsCInterface). However, to exploit the modularity of G+Smo in the other languages, we want to develop a clever design which allows optional modules to be fetched independently in the other languages.
+The main repository of G+Smo, [gismo](https://github.com/gismo/gismo) is interfaced from C++ to [Python](https://pypi.org/project/pygismo/) and to [Julia](https://github.com/gismo/Gismo.jl) and MATLAB (experimental) via [C](https://github.com/gismo/gsCInterface). However, to exploit the modularity of G+Smo in the other languages, we want to develop a clever design which allows optional modules to be fetched independently in the other languages. This requires a reduction code inter-dependencies as well us modernisation of the CMake scripts.
 
 **Potential Mentors**: [![Static Badge](https://img.shields.io/badge/@Albe21072000-0D9DE5)](https://github.com/Albe21072000) [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
-**Topics**: Package management
+**Topics**: Package management, basics of shared libraries
 
 **Required skills**: Package management, C++, C, Python, Julia, MATLAB (optional)
 
@@ -164,17 +165,15 @@ compilation.
 
 **Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) [![Static Badge](https://img.shields.io/badge/@dtolis1999-0D9DE5)](https://github.com/dtolis1999) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
-**Topics**:
+**Topics**: Graphical user interface, interactive programming, operating systems
 
-**Required skills**: 
+**Required skills**: Requires skills: CAD kernels, GUI development
 
-**Expected outcome**:
+**Expected outcome**: Expected outcome: A graphical interface for functionalities in a third party opensource system
 
-**Difficulty**: Easy / Medium / Hard 
+**Difficulty**: Medium
 
-**Hours**: 90 / 175 / 350
-
-**Related material**:
+**Hours**: 350
 
 ## Project 7: Develop a plugin for ParaView
 
