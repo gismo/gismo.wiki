@@ -6,7 +6,7 @@ The G+Smo community consists of an active group of researchers from academia (e.
 
 # Guidelines (Contributor Guidance)
 
-In our [Ideas List](https://github.com/gismo/gismo/wiki/_new#ideas-list) we provide some ideas for possible projects participating in the Google Summer of Code 2026. These projects are indicative and broadly defined, leaving some room for adaptation to your personal profile and curiosities.
+In our [Ideas List](Google-Summer-of-Code-2026#ideas-list) we provide some ideas for possible projects participating in the Google Summer of Code 2026. These projects are indicative and broadly defined, leaving some room for adaptation to your personal profile and curiosities.
 
 #### Potential Mentors 
 For every idea we list the mentors involved. These mentors (indicated with a ![Static Badge](https://img.shields.io/badge/blue-0D9DE5) badge) are G+Smo contributors from any level, coming from academic or industrial partners of the library. To guarantee organization-wide knowledge transfer and coordination, every project is associated to a project administrator and main developer of G+Smo (indicated with a ![Static Badge](https://img.shields.io/badge/green-008A00) badge).
@@ -34,7 +34,7 @@ For every idea we provide some links to webpages and academic articles. We do no
 
 1. Provide a brief motivation why you are interested in G+Smo
 2. Provide details on your earlier experience with Computer-Aided Design and Computer-Aided Analysis (e.g., FEM, CFD)
-3. Tell us which project you are interested in (see the [Ideas List](https://github.com/gismo/gismo/wiki/_new#ideas-list)).
+3. Tell us which project you are interested in (see the [Ideas List]([Ideas List](Google-Summer-of-Code-2026#ideas-list))).
 4. Tell us how your skills relate to the skills required by the proposed project.
 
 ---
