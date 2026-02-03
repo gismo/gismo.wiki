@@ -201,7 +201,7 @@ knot-planes, using ParaView filters. Finally, a writer will allow us to
 write back spline data from within ParaView.  The final goal would be
 to contribute this plugin to ParaView.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz)
+**Mentors**:  [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
 **Topics**:
 
@@ -234,7 +234,7 @@ In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
 **Topics**:
 
@@ -270,7 +270,7 @@ will be able to contribute data, uploaded in various file formats. The
 internal representation and download format will be the open-source XML
 format of G+Smo.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
 **Topics**:
 
