@@ -123,6 +123,7 @@ In this project, we build on top of our [try gismo](https://github.com/gismo/try
 **Related material**: Check out the Binder notebooks in our [try gismo](https://github.com/gismo/try_gismo) repository.
 
 ## Project 5: Adaptive spline parameterization tools
+
 > Since G+Smo bridges CAD and FEA, the community is leader in parametrization methods for isogeometric analysis. This includes adaptive refinement, adaptive mesh deformation and mesh re-parametrization.
 
 This project aims to develop adaptive spline parameterization tools in G+Smo that systematically improve geometry mappings and analysis suitability, learing to robust and accurate Isogeometric Analysis. The focus is on r-adaptive methods and mesh deformation (updating control points while preserving spline topology), mesh-quality metrics, and indicator-driven adaptation loops, with particular attention to multi-patch interfaces and continuity constraints. If time permits, the algorithms are exposed to Python, Julia or MATLAB to enable fast prototyping and educational use.
@@ -141,8 +142,8 @@ This project aims to develop adaptive spline parameterization tools in G+Smo tha
 
 **Related material**: 
 
-1. Check out this paper on [r-adaptivity](https://doi.org/10.1007/s11424-022-1293-3)
-2. Check out this paper on [mesh reparametrization](https://doi.org/10.1016/j.cagd.2022.102081)
+* Check out this paper on [r-adaptivity](https://doi.org/10.1007/s11424-022-1293-3)
+* Check out this paper on [mesh reparametrization](https://doi.org/10.1016/j.cagd.2022.102081)
 
 ## Project 6: Interface G+Smo to an open-source CAD system
 
@@ -160,7 +161,7 @@ However, the source code should be developed in the G+Smo repository,
 use the API of the CAD system and linked dynamically with it after
 compilation.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala)[![Static Badge](https://img.shields.io/badge/@dtolis1999-0D9DE5)](https://github.com/dtolis1999)[![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
 **Topics**:
 
@@ -175,6 +176,7 @@ compilation.
 **Related material**:
 
 ## Project 7: Develop a plugin for ParaView
+
 > *If you like computer graphics and have a knowledge of OpenGL, VTK or even ParaView, then this can be an exciting project for you. You will gain insight on how a plugin mechanism works and on employing different open-source pieces of software to provide software solutions.*
 
 [ParaView](http://www.paraview.org) is an open-source data analysis and visualization
@@ -198,7 +200,7 @@ knot-planes, using ParaView filters. Finally, a writer will allow us to
 write back spline data from within ParaView.  The final goal would be
 to contribute this plugin to ParaView.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz)
 
 **Topics**:
 
@@ -231,7 +233,7 @@ In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala)[![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
 
 **Topics**:
 
