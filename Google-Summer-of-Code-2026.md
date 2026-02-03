@@ -263,7 +263,7 @@ format of G+Smo.
 ## Project admins
 
 **[Angelos Mantzaflaris](https://www-sop.inria.fr/members/Angelos.Mantzaflaris/)** [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) - _Centre Inria at the Université Côte d'Azur, Sophia-Antipolis, France_
-Angelos Mantzaflaris is a researcher in the team Aromath of Inria. I has expertise in pure and applied mathematics combined with advanced skills in computer science, ranging from complexity and computational issues, to computer programming and software development.
+Angelos Mantzaflaris is a researcher in the team Aromath of Inria. I has expertise in pure and applied mathematics combined with advanced skills in computer science, ranging from complexity and computational issues, to scientific computing and software development.
 
 
 **[Hugo Verhelst](https://hugoverhelst.nl)** [![Static Badge](https://img.shields.io/badge/@hverhelst-008A00)](https://github.com/hverhelst)   - _TU Eindhoven, Eindhoven, The Netherlands_
