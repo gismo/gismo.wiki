@@ -152,10 +152,10 @@ This project aims to develop adaptive spline parameterization tools in G+Smo tha
 > *If you have programmed in BRL-CAD or Blender, e.g. at a past GSoC, you might be the right person for this task!
 You will gain insight on how a plugin mechanism works and how different open-source pieces of software can work together.*
  
-This idea regards the bi-directional communication between '''G+Smo'''
+This idea regards the bi-directional communication between G+Smo
 and CAD/CAM software.  In particular, we aim at developing a plugin
 for open-source CAD applications. Promising possibilities include
-[http://brlcad.org BRL-CAD] and [http://www.blender.org Blender].
+[BRL-CAD](http://brlcad.org) and [Blender](http://www.blender.org).
 
 We are looking for students that have successfully worked in the past
 with other open-source projects and have experience with them.
@@ -202,19 +202,15 @@ to contribute this plugin to ParaView.
 
 **Mentors**:  [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
-**Topics**:
+**Topics**: Graphical output, visualization, GUI programming
 
-**Required skills**: 
+**Required skills**: VTK, C++, ParaView programming
 
-**Expected outcome**:
+**Expected outcome**: A cross-platform, interactive plugin for ParaView
 
-**Difficulty**: Easy / Medium / Hard 
+**Difficulty**: Medium
 
-**Hours**: 90 / 175 / 350
-
-**Related material**:
-
-
+**Hours**: 350
 
 ## Project 8: Half-face and V-rep data structures
 
@@ -227,25 +223,22 @@ We would like to develop a general purpose half-face data
 structure implementation within G+Smo; use this structure to improve
 the efficiency and reduce code redundancy of 3D topology operations.
 
-This project will also upgrade the B-rep class of
-'''G+Smo'''.
+This project will also upgrade the B-rep class of G+Smo.
 In particular, the class should be rebuild over the half-edge data structure.
 As a second step, a B-rep representation may be upgraded to a V-rep representation,
 that will enable analysis-suitable geometric models.
 
 **Mentors**: [![Static Badge](https://img.shields.io/badge/@Michelangelomarsala-0D9DE5)](https://github.com/Michelangelomarsala) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
-**Topics**:
+**Topics**: 3D mesh generation, mesh processing
 
-**Required skills**: 
+**Required skills**: C++ programming, geometric algorithms
 
-**Expected outcome**:
+**Expected outcome**: A robust data-structure for volumetric meshes, along with required topology iterators and operations
 
-**Difficulty**: Easy / Medium / Hard 
+**Difficulty**: Hard
 
-**Hours**: 90 / 175 / 350
-
-**Related material**:
+**Hours**: 350
 
 
 ## Project 9: Web database of Geometric models and benchmark simulation problems
@@ -271,18 +264,15 @@ format of G+Smo.
 
 **Mentors**: [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
 
-**Topics**:
+**Topics**: Geometry processing, web databases, metadata
 
-**Required skills**: 
+**Required skills**: Required skills: CAD data exchange, file formats, web programming, webGL
 
-**Expected outcome**:
+**Expected outcome**: A web portal along with a benchmark database, with proper metadata management and a search engine
 
-**Difficulty**: Easy / Medium / Hard 
+**Difficulty**: Medium
 
-**Hours**: 90 / 175 / 350
-
-**Related material**:
-
+**Hours**: 350
 
 
 ---
