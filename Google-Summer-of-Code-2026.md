@@ -267,7 +267,7 @@ will be able to contribute data, uploaded in various file formats. The
 internal representation and download format will be the open-source XML
 format of G+Smo.
 
-**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra)
+**Mentors**: [![Static Badge](https://img.shields.io/badge/@filiatra-008A00)](https://github.com/filiatra) [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller)
 
 **Topics**:
 
@@ -318,7 +318,7 @@ Georgios Marmarou is a PhD student at the University of Pavia, focusing on fast 
 Alberto Biliotti is a PhD student at the University of Florence, focusing on efficient methods for spline fitting. His research focuses on the application of refinement schemes and deep learning to accelerate conventional fitting schemes. In addition, he contributes to the exposure of G+Smo in Python and Julia.
 
 **Pascal Weinmüller** [![Static Badge](https://img.shields.io/badge/@weinmueller-0D9DE5)](https://github.com/weinmueller) - _MTU Aero Engines, Munich, Germany_.
-Pascal Weinmüller is a researcher in Computer-Aided Design at MTU Aero Engines. He obtained his PhD from the Johannes Keppler University in Linz, where he investigated spline constructions for multi-patch Isogeometric Analysis. 
+Pascal Weinmüller is currently a software developer in the geometry group at MTU Aero Engines. He obtained his PhD from Johannes Kepler University Linz, where he focused on smooth spline constructions for complex multi‑patch geometries in Isogeometric Analysis. His research interests include subdivision methods, advanced smooth geometry representations, and the numerical solution of fourth‑order partial differential equations.
 
 **Maarten Hodzelmans** [![Static Badge](https://img.shields.io/badge/@maartenhodz-0D9DE5)](https://github.com/maartenhodz) - _TU Eindhoven, Eindhoven, The Netherlands_.
 Maarten Hodzelmans is a PhD researcher at TU Eindhoven, focusing on poroelastic simulations using Isogeometric Analysis. His work involves fast simulation of coupled poro-elastic equations, hence he is involved in the development of multi-field assembly algorithms, preferably for GPU architectures.
