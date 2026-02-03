@@ -34,7 +34,7 @@ For every idea we provide some links to webpages and academic articles. We do no
 
 1. Provide a brief motivation why you are interested in G+Smo
 2. Provide details on your earlier experience with Computer-Aided Design and Computer-Aided Analysis (e.g., FEM, CFD)
-3. Tell us which project you are interested in (see the [Ideas List]([Ideas List](Google-Summer-of-Code-2026#ideas-list))).
+3. Tell us which project you are interested in (see the [Ideas List](Google-Summer-of-Code-2026#ideas-list)).
 4. Tell us how your skills relate to the skills required by the proposed project.
 
 ---
