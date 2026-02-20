@@ -68,6 +68,7 @@ isogeometric analysis before adopting FEA practices.
               <br>J&#xFC;rgen Vogl
               <br>Harald Weiner
               <br>Rainer Schneckenleitner
+              <br>Pascal Weinmüller
       </td>
       <td valign="top">
             <strong>Scientific board</strong>
