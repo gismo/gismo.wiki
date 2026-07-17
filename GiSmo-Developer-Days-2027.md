@@ -41,11 +41,14 @@ There is no registration fee and no financial support for participants.
 
 ### Sponsors
 
-https://www.ag.jku.at/25years/AGJKUsplinekreisweissschriftantialias-en.png
+[<img align="left" src="https://www.ag.jku.at/25years/AGJKUsplinekreisweissschriftantialias-en.png" height="100" title="Inria">](https://ag.jku.at)
 
 ### Venue
 
-JKU SciencePark 
+JKU SciencePark 2
+- Lectures: S2 048
+- Working groups: S2 054, S2 044
+- Catering/Break room: S2 059
 
 ### Hotels (indicative)
 
