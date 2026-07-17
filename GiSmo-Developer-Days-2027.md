@@ -4,7 +4,7 @@ Institute of Applied Geometry
 Altenberger Str. 69  
 A-4040 Linz, Austria  
 
-The 10th edition of G+Smo developers days returns to its birthplace in  [JKU Linz](https://www.jku.at/campus/der-jku-campus/gebaeude/science-park-2/), from Monday the 11th of February until Thursday the 14th of February 2027.
+The 10th edition of G+Smo developers days returns to its birthplace at [JKU Linz](https://www.jku.at/campus/der-jku-campus/gebaeude/science-park-2/), from Monday the 11th of February until Thursday the 14th of February 2027.
 
 [GDays Files Folder](https://)
 
