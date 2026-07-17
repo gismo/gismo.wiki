@@ -1,8 +1,12 @@
-**February 11-14, 2027, [Johannes Kepler University, Linz, Austria](https://www.jku.at)**\
-Institute of Applied Geometry, Department of Mathematics,\
-SciencePark, Linz ([map](https://ag.jku.at))
+**February 11-14, 2027**, [JKU SciencePark 2](https://www.jku.at/campus/der-jku-campus/gebaeude/science-park-2/)
 
-After 12 years, the 10th edition of G+Smo developers days returns to its birthplace in Linz, from Monday the 11th of February until Thursday the 14th of February 2027.
+[Johannes Kepler University](https://www.jku.at)  
+[Faculty of Natural Sciences and Engineering](https://www.tn.jku.at/)  
+Institute of Applied Geometry  
+Altenberger Str. 69  
+A-4040 Linz, Austria  
+
+The 10th edition of G+Smo developers days returns to its birthplace in Linz, from Monday the 11th of February until Thursday the 14th of February 2027.
 
 [GDays Files Folder](https://)
 
@@ -46,7 +50,7 @@ There is no registration fee and no financial support for participants.
 
 ### Venue
 
-JKU SciencePark 2
+[JKU SciencePark 2](https://www.jku.at/campus/der-jku-campus/gebaeude/science-park-2/):
 - Lectures: S2 048
 - Working groups: S2 054, S2 044
 - Catering/Break room: S2 059
