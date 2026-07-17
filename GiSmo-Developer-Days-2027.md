@@ -2,7 +2,7 @@
 Institute of Applied Geometry, Department of Mathematics,\
 SciencePark, Linz ([map](https://ag.jku.at))
 
-After 12 years and , the G+Smo developers days returns to its birthplace in Linz, from Monday the 11th of February until Thursday the 14th of February 2027.
+After 12 years, the 10th edition of G+Smo developers days returns to its birthplace in Linz, from Monday the 11th of February until Thursday the 14th of February 2027.
 
 [GDays Files Folder](https://)
 
@@ -41,7 +41,8 @@ There is no registration fee and no financial support for participants.
 
 ### Sponsors
 
-[<img align="left" src="https://www.ag.jku.at/25years/AGJKUsplinekreisweissschriftantialias-en.png" height="100" title="Inria">](https://ag.jku.at)
+[<img src="https://www.ag.jku.at/25years/AGJKUsplinekreisweissschriftantialias-en.png" height="100" title="jku"/>](https://ag.jku.at)
+[<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="60" title="Inria">](https://www.inria.fr/centre/sophia) 
 
 ### Venue
 
@@ -52,12 +53,10 @@ JKU SciencePark 2
 
 ### Hotels (indicative)
 
-Please send an e-mail to [ag@jku.at](mailto:ag@jku.at) till end of June 2025.
-
-[Hotel Sommerhaus ***](http://www.sommerhaus-hotel.at/)
-Gasthof Lüftner **
-[Bildungshaus Sankt Magdalena ***](http://sanktmagdalena.at/bildung-seminarraeume-hotel/)
-[Harry's Home ***](https://www.harrys-home.com)
+- [Hotel Sommerhaus ***](http://www.sommerhaus-hotel.at/)
+- [Gasthof Lüftner **](http://www.gh-lueftner.at/)
+- [Bildungshaus Sankt Magdalena ***](http://sanktmagdalena.at/bildung-seminarraeume-hotel/)
+- [Harry's Home ***](https://www.harrys-home.com)
 
 ### Travel info
 
