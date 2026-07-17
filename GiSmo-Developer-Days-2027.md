@@ -2,9 +2,9 @@
 Institute of Applied Geometry, Department of Mathematics,\
 SciencePark, Linz ([map](https://ag.jku.at))
 
-After 12 years, the G+Smo developers days returns to its birthplace in Linz, from Monday the 11th of February until Thursday the 14th of February 2027.
+After 12 years and , the G+Smo developers days returns to its birthplace in Linz, from Monday the 11th of February until Thursday the 14th of February 2027.
 
-[GDays Files Folder](https://unice-my.sharepoint.com/:f:/g/personal/angelos_mantzaflaris_unice_fr/IgC_55LSF0tvQbI3YPYxcqJsAUZqyta_KWCYN346IU2Z_mY)
+[GDays Files Folder](https://)
 
 [Previous event in 2026](https://github.com/gismo/gismo/wiki/GiSmo-Developer-days-2026)
 
@@ -41,7 +41,7 @@ There is no registration fee and no financial support for participants.
 
 ### Sponsors
 
-TBA
+https://www.ag.jku.at/25years/AGJKUsplinekreisweissschriftantialias-en.png
 
 ### Venue
 
@@ -49,8 +49,12 @@ JKU SciencePark
 
 ### Hotels (indicative)
 
+Please send an e-mail to [ag@jku.at](mailto:ag@jku.at) till end of June 2025.
 
-TBA
+[Hotel Sommerhaus ***](http://www.sommerhaus-hotel.at/)
+Gasthof Lüftner **
+[Bildungshaus Sankt Magdalena ***](http://sanktmagdalena.at/bildung-seminarraeume-hotel/)
+[Harry's Home ***](https://www.harrys-home.com)
 
 ### Travel info
 
