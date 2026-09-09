@@ -44,6 +44,8 @@ There is no registration fee and no financial support for participants.
 
 [<img src="https://www.ag.jku.at/25years/AGJKUsplinekreisweissschriftantialias-en.png" height="100" title="jku"/>](https://ag.jku.at)
 [<img src="https://www-sop.inria.fr/members/Angelos.Mantzaflaris/jpg/inria_fr_rouge.png" height="60" title="Inria">](https://www.inria.fr/centre/sophia) 
+[<img src="https://www.mathworks.com/etc.clientlibs/mathworks/clientlibs/customer-ui/templates/common/resources/images/mathworks-logo.20260806155224309.svg" height="60" title="Inria">](https://www.mathworks.com) 
+
 
 ### Venue
 
