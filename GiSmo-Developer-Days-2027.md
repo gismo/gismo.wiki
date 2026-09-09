@@ -10,7 +10,6 @@ The 10th edition of G+Smo developers days returns to its birthplace at [JKU Linz
 
 [Previous event in 2026](https://github.com/gismo/gismo/wiki/GiSmo-Developer-days-2026)
 
-
 ## Information
 
 The developer days will include tutorials, short presentations, discussions and hands-on sessions around current and future developments.
