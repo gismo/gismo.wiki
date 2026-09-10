@@ -40,7 +40,7 @@ TBA
 
 ### Registration
 
-There is no registration fee and no financial support for participants. However registration is mandatory [Here]()
+There is no registration fee and no financial support for participants. However registration is mandatory [here](https://form.jotform.com/262514020408041).
 
 ### Sponsors
 
