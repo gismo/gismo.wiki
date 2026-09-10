@@ -16,12 +16,13 @@ The developer days will include tutorials, short presentations, discussions and 
 
 ### Topics
 
-* New modular structure
+* Navigating through G+Smo's modular system
 * G+Smo and Matlab interface
+* G+Smo inside Python, MATLAB and Julia
 * Spline models, parameterizations, point-cloud fitting
-* Isogeometric variational formulations implementations
+* Solving physics problems: Solid mechanics, fluid dynamics and phase-field problems
 * Parallelization using openMP and MPI
-* Adaptivity using hierarchical splines
+* Mesh adaptivity using hierarchical splines
 * Visualization
 * Optimization, solvers, etc..
 
