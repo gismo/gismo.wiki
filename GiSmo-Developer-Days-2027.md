@@ -40,7 +40,7 @@ TBA
 
 ### Registration
 
-There is no registration fee and no financial support for participants.
+There is no registration fee and no financial support for participants. However registration is mandatory [Here]()
 
 ### Sponsors
 
