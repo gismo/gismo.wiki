@@ -16,7 +16,8 @@ The developer days will include tutorials, short presentations, discussions and 
 
 ### Topics
 
-* Matlab interface
+* New modular structure
+* G+Smo and Matlab interface
 * Spline models, parameterizations, point-cloud fitting
 * Isogeometric variational formulations implementations
 * Parallelization using openMP and MPI
