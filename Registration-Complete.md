@@ -1,0 +1,1 @@
+Thank you for your registration. We are looking forward to meet you in Linz !
