@@ -39,7 +39,7 @@ The developer days will include tutorials, short presentations, discussions and 
 | 14:00-14:30 | Welcome | [G+Smo Tutorial 1](#tut) <br> ‖ Developer sessions (2 parallel) | [G+Smo Tutorial 3](#tut): Solid & Fluid mechanics (H. Verhelst, B. Bastl) <br> ‖ Developer sessions (2 parallel) | Round table / Developer meeting |
 | 14:30-15:00 | Participant Intro (1-min pitch) | *(cont.)* | *(cont.)* | *(cont.)* |
 | 15:00-15:30 | *Coffee break* | *Coffee break* | *Coffee break* | Closure |
-| 15:30-16:30 | Invited talk MATLAB | [G+Smo Tutorial 2](#tut) <br> ‖ Developer sessions (2 parallel) | [G+Smo Tutorial 4](#tut): Optimizers - Solvers (A. Mantzaflaris, H. Verhelst) <br> ‖ Developer sessions (2 parallel) | |
+| 15:30-16:30 | Invited talk MATLAB | [G+Smo Tutorial 2](#tut) <br> ‖ Developer sessions (2 parallel) | [G+Smo Tutorial 4](#tut): Optimizers - Solvers  <br> ‖ Developer sessions (2 parallel) | |
 | 16:30-17:30 | Highlights of new developments in G+Smo | Hands-on session | Hands-on session | |
 | 18:00-21:00 | | | Social dinner | |
 
