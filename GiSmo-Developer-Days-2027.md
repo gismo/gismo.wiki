@@ -88,11 +88,11 @@ There is no registration fee and no financial support for participants. However 
 
 To travel to Linz, Austria from anywhere in Europe or internationally, your best options are taking high-speed trains along Austria's main east–west rail corridor or flying into Vienna (VIE) or Munich (MUC) and connecting by direct train. There is also a regional airport, [Linz Airport (LNZ)](https://www.linz-airport.com/en), however with very few connections.
 
-• Train connections:
-	• Vienna: ~1 hour 15 minutes (frequent departures throughout the day).
-	• Salzburg: ~1 hour 10 minutes.
-	• Munich: ~2 hours 40 minutes.
-	• Prague: ~3 hours 45 minutes (direct EuroCity trains).
-	• Budapest: ~4 hours (direct Railjet trains).
-	• Zurich: ~6 hours 30 minutes (direct Railjet trains).
-• Overnight Sleeper Trains: [ÖBB Nightjet](https://www.nightjet.com/en/) connects Linz directly overnight with cities like Hamburg, Berlin, Amsterdam, Brussels, Zurich, and Rome.
+- Train connections:
+ - Vienna: ~1 hour 15 minutes (frequent departures throughout the day).
+ - Salzburg: ~1 hour 10 minutes.
+ - Munich: ~2 hours 40 minutes.
+ - Prague: ~3 hours 45 minutes (direct EuroCity trains).
+ - Budapest: ~4 hours (direct Railjet trains).
+ - Zurich: ~6 hours 30 minutes (direct Railjet trains).
+ - Overnight Sleeper Trains: [ÖBB Nightjet](https://www.nightjet.com/en/) connects Linz directly overnight with cities like Hamburg, Berlin, Amsterdam, Brussels, Zurich, and Rome.
