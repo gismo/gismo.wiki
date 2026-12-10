@@ -64,7 +64,7 @@ TBA
 
 There is no registration fee and no financial support for participants. However registration is mandatory [here](https://form.jotform.com/262514020408041).
 
-The social dinner will take place at
+The social dinner will take place on Wednesday evening at
 Zauner's Goldener Adler
 Hauptstraße 56
 4040 Linz
