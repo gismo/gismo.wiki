@@ -41,7 +41,8 @@ The developer days will include tutorials, short presentations, discussions and 
 | 15:00-15:30 | *Coffee break* | *Coffee break* | *Coffee break* | Closure |
 | 15:30-16:30 | Invited talk MATLAB | [G+Smo Tutorial 2](#tut) <br> ‖ Developer sessions (2 parallel) | [G+Smo Tutorial 4](#tut): Optimizers - Solvers  <br> ‖ Developer sessions (2 parallel) | |
 | 16:30-17:30 | Highlights of new developments in G+Smo | Hands-on session | Hands-on session | |
-| 18:00-21:00 | | | Social dinner | |
+| 18:00-21:00 | | | Social dinner at [Zauner's Goldener Adler](https://www.zauners-goldener-adler.at)| |
+
 
 ### <a name="tut"></a>G+Smo Tutorials
 
@@ -59,9 +60,15 @@ TBA
 
 TBA
 
-### Registration
+### Registration and social dinner
 
 There is no registration fee and no financial support for participants. However registration is mandatory [here](https://form.jotform.com/262514020408041).
+
+The social dinner will take place at
+Zauner's Goldener Adler
+Hauptstraße 56
+4040 Linz
+https://www.zauners-goldener-adler.at
 
 ### Sponsors
 
