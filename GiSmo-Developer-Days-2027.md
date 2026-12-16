@@ -6,6 +6,8 @@ A-4040 Linz, Austria
 
 The 10th edition of G+Smo developers days returns to its birthplace at [JKU Linz](https://www.jku.at/campus/der-jku-campus/gebaeude/science-park-2/), from Monday the 8th of February until Thursday the 11th of February 2027.
 
+**Registration deadline is pushed to January 15 ,2027 - register [here](https://form.jotform.com/262514020408041).**
+
 You can find the [G+Smo Days 2027 poster here.](https://files.inria.fr/gismo/dday/2027GSmoPoster.pdf)
 
 [GDays Files Folder](https://)
